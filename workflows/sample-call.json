@@ -1,0 +1,8 @@
+{
+  "call_id": "demo-call-001",
+  "company_id": "company-demo",
+  "business": "Example Company",
+  "direction": "outbound",
+  "duration_seconds": 115,
+  "transcript": "AI: Hello, I am calling on behalf of Example Company. Is now a good time to discuss your software needs?\nCustomer: We need a customer portal and an automated way to track enquiries.\nAI: I can note those requirements and request a consultation with the team.\nCustomer: Yes, please arrange a discussion next week.\nAI: Thank you. The team will contact you to confirm a suitable time."
+}

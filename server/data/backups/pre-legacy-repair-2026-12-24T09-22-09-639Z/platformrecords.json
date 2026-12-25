@@ -1,0 +1,1513 @@
+[
+  {
+    "_id": "6b2a782702955bfbdd644e96",
+    "kind": "workspace_admin_session",
+    "recordId": "1b45d27a-b3be-47df-bd2d-57849a18e294",
+    "companyId": "company-m2w",
+    "revision": 3,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-m2w",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "40564e6718eb2298e1dfdd60024c3ae8f0811a9dc402e6b985e4dd5aaabb48ad",
+      "status": "revoked",
+      "createdAt": "2026-12-22T13:16:23.476Z",
+      "lastActivityAt": "2026-12-22T13:17:23.815Z",
+      "expiresAt": "2026-12-22T14:16:23.476Z",
+      "revokedAt": "2026-12-22T13:18:58.292Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-22T13:18:58.331Z",
+    "createdAt": "2026-12-22T13:16:23.480Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2a783c02955bfbdd644e98",
+    "kind": "customer_account_integration",
+    "recordId": "acct-legacy-owner",
+    "companyId": "",
+    "revision": 14,
+    "value": {
+      "provider": "sarvam",
+      "sarvamMcpAuth": {
+        "oauthClients": {
+          "http://localhost:5173/api/integrations/sarvam-oauth/callback": {
+            "clientId": "b7ad3342-160f-41c7-bf0c-e4fea719c0dd",
+            "registeredAt": "2026-12-22T13:16:44.660Z"
+          }
+        },
+        "status": "connected",
+        "authMethod": "sarvam_oauth_pkce",
+        "mcpUrl": "https://mcp.sarvam.ai/voice-agents",
+        "accessToken": "sealed:v1:gl-rArfOo0tZ9SjU.xo8YpUQd7WQq0cohUGwN_A.wO069Ap6KTfBONeqzs14gnkf2fg23DBpNKef1LrFsnETHVZmAsPIR4N7J23X-dWyiVcO6VEB0rdQG8esqmqpwPgFpKioAJ9OrdTgogEyFynX7LUILZyzYzh7PpJT3CYucPb5ruOH9MstcKkO12bc7_VKzFJwKZKViXH_IgXKmNP_Cu9Kzz1OCpoQGZH-6nVOsjUnlA_SKyoH_ska8x8A8bDjGIlQxpvq80bicSZPS1cxQUvdw_z-uMoV5EnCbQyrvO-MRUUX9Y8NEr-_-lQO4hgcyeFqOVoVMVDMev8-NqBWmafFH7xpRTl-axoEb9XKBJpULzM4b5oKEfLmpBunuyPApVLNVlWCN9eVINVHhcZNtUiBUqLnuYAE-8-LhUUvDV3W7VksqTixyDMnMGgiorbCK0EKmSE6R6xdD5GkJO7bx9Ug_8KXOGAEy2nsqhf2eSBhd3mLG_pK_J0_L3mz1LVodpH7BRvgtfVBD76J9J1k3nC3etWUJ2g6dJEZOhjvPE-PMQ6VsFG84x81OoezveMMyYnMqCZ30BDVLUfyTLP8rGOOJj1RcjaQDmCNhfyMBpL0YCpuRFtcOcVb0uBpgSu4X-pAdw4O0U5jM5l1bYgPrTUloEexX9fAhVa_UF36zEZr3-CgYVz5ycuK4jB8dP-5N41NHIWkf2p3VhWHKwn_zgxUXhoavz2-thw0TMhEILRkfu_alvRtTwfmYL4yJzALqIruRAo0zQUrpFKjPd0OgYjABXv7bXWHfB6269G2k51V0kGHOmxnZU8pLGW93OAtjQYolEOhnE5DM1Ik75rJKm6WBJD97RvrC-ki0Az2m6ljLJPRK3R2BsZsJLz0I2GeHWy9R_P8oagjpwWd0A8OPp2NJSVB6RLBXPxcJYR56SOiKHeGg-q-2Zsrvk6uMI00exbOZZM6B9M0LI4hY7GfYoIZTvw4",
+        "refreshToken": "sealed:v1:PJ0Gx-7hHPUg7BNk.PUnRyW4Qlqbur6J_gLIbOA.rwFuNXweG6bh-ROKlwcsMM4t_p5V5a_hE0WbziexygJ6seYndZ__JULxRw",
+        "tokenType": "Bearer",
+        "clientId": "b7ad3342-160f-41c7-bf0c-e4fea719c0dd",
+        "redirectUri": "http://localhost:5173/api/integrations/sarvam-oauth/callback",
+        "obtainedAt": "2026-12-24T06:07:29.037Z",
+        "expiresAt": "2026-12-25T06:07:27.037Z",
+        "lastVerifiedAt": "2026-12-24T06:07:29.037Z",
+        "lastError": "This operation was aborted",
+        "verifiedWorkspace": {
+          "ok": false,
+          "error": "This operation was aborted"
+        }
+      },
+      "updatedAt": "2026-12-24T08:49:25.838Z",
+      "createdAt": "2026-12-22T13:16:44.709Z",
+      "telephonyConfig": {},
+      "voiceApiKey": "",
+      "modelApiKey": "",
+      "sarvamBillingStatus": {
+        "state": "available",
+        "httpStatus": 200,
+        "errorCategory": "",
+        "observedAt": "2026-11-27T09:15:22.000Z",
+        "checkedAt": "2026-12-24T08:49:25.402Z",
+        "clearedAt": "2026-12-24T08:49:25.402Z",
+        "source": "provider_outbound_succeeded_after_402",
+        "evidenceCallId": "out-8dcb6823-d",
+        "evidenceAttemptId": "235e2238-99f8-46d5-96b1-931931bf123f",
+        "evidenceInteractionId": "20261127/0a76139a-14:45:22-aw106603",
+        "lastError": ""
+      }
+    },
+    "updatedAt": "2026-12-24T08:49:25.839Z",
+    "createdAt": "2026-12-22T13:16:44.711Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2a784c02955bfbdd644e9a",
+    "kind": "workspace_admin_session",
+    "recordId": "4a522651-b45d-43b8-a957-10127c98b3aa",
+    "companyId": "company-m2w",
+    "revision": 3,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-m2w",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "40564e6718eb2298e1dfdd60024c3ae8f0811a9dc402e6b985e4dd5aaabb48ad",
+      "status": "revoked",
+      "createdAt": "2026-12-22T13:17:00.580Z",
+      "lastActivityAt": "2026-12-22T13:18:00.893Z",
+      "expiresAt": "2026-12-22T14:17:00.580Z",
+      "revokedAt": "2026-12-22T13:18:58.292Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-22T13:18:58.293Z",
+    "createdAt": "2026-12-22T13:17:00.581Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2a78c902955bfbdd644e9c",
+    "kind": "workspace_admin_session",
+    "recordId": "8487df42-f86a-485a-9c06-f10b6be4684e",
+    "companyId": "company-m2w",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-m2w",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "40564e6718eb2298e1dfdd60024c3ae8f0811a9dc402e6b985e4dd5aaabb48ad",
+      "status": "revoked",
+      "createdAt": "2026-12-22T13:19:05.531Z",
+      "lastActivityAt": "2026-12-22T13:19:05.531Z",
+      "expiresAt": "2026-12-22T14:19:05.531Z",
+      "revokedAt": "2026-12-22T13:19:51.433Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-22T13:19:51.433Z",
+    "createdAt": "2026-12-22T13:19:05.533Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2a794802955bfbdd644e9e",
+    "kind": "workspace_admin_session",
+    "recordId": "68abd973-38a7-4649-af58-f94220498713",
+    "companyId": "company-m2w",
+    "revision": 3,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-m2w",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "40564e6718eb2298e1dfdd60024c3ae8f0811a9dc402e6b985e4dd5aaabb48ad",
+      "status": "revoked",
+      "createdAt": "2026-12-22T13:21:12.213Z",
+      "lastActivityAt": "2026-12-22T13:22:12.817Z",
+      "expiresAt": "2026-12-22T14:21:12.213Z",
+      "revokedAt": "2026-12-22T13:23:26.366Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-22T13:23:26.367Z",
+    "createdAt": "2026-12-22T13:21:12.215Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2a7afd02955bfbdd644ea0",
+    "kind": "workspace_admin_session",
+    "recordId": "c62c9266-37c6-430c-a175-7c7fc261e450",
+    "companyId": "company-pr-sparkz-oqdf",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-pr-sparkz-oqdf",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "40564e6718eb2298e1dfdd60024c3ae8f0811a9dc402e6b985e4dd5aaabb48ad",
+      "status": "active",
+      "createdAt": "2026-12-22T13:28:29.793Z",
+      "lastActivityAt": "2026-12-22T13:29:30.815Z",
+      "expiresAt": "2026-12-22T14:28:29.793Z"
+    },
+    "updatedAt": "2026-12-22T13:29:30.815Z",
+    "createdAt": "2026-12-22T13:28:29.795Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2a8d9e34995c4620168d0d",
+    "kind": "workspace_admin_session",
+    "recordId": "e904f2ea-6722-4b57-b213-5ddc5bc0d1f6",
+    "companyId": "company-m2w",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-m2w",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "3924922b1bc690ee594e90c8600de018cbc29656327523d86c62fc4413197435",
+      "status": "revoked",
+      "createdAt": "2026-12-22T14:47:58.306Z",
+      "lastActivityAt": "2026-12-22T14:47:58.306Z",
+      "expiresAt": "2026-12-22T15:47:58.306Z",
+      "revokedAt": "2026-12-22T14:48:07.464Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-22T14:48:07.464Z",
+    "createdAt": "2026-12-22T14:47:58.310Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2a9cf438bdfbc85d345989",
+    "kind": "customer_account",
+    "recordId": "acct-oops-almost-target",
+    "companyId": "",
+    "revision": 3,
+    "value": {
+      "customerAccountId": "acct-oops-almost-target",
+      "name": "Oops! We Did It and Almost Done",
+      "status": "active",
+      "ownerUserId": "usr-ff4cf706",
+      "memberIds": [
+        "usr-ff4cf706"
+      ],
+      "companyIds": [
+        "company-oops-we-did-it-2f99dd6d",
+        "company-almost-done-e8e2cb98",
+        "company-m2w",
+        "company-pr-sparkz-oqdf"
+      ],
+      "createdAt": "2026-12-22T15:53:24.223Z",
+      "updatedAt": "2026-12-24T07:49:24.546Z"
+    },
+    "createdAt": "2026-12-22T15:53:24.230Z",
+    "updatedAt": "2026-12-24T07:49:24.547Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2aa815587f5c4dd27d870a",
+    "kind": "workspace_admin_session",
+    "recordId": "633c0ee3-cbae-4f14-ad20-597a52f82139",
+    "companyId": "company-oops-we-did-it-2f99dd6d",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-oops-we-did-it-2f99dd6d",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "3924922b1bc690ee594e90c8600de018cbc29656327523d86c62fc4413197435",
+      "status": "revoked",
+      "createdAt": "2026-12-22T16:40:53.841Z",
+      "lastActivityAt": "2026-12-22T16:40:53.841Z",
+      "expiresAt": "2026-12-22T17:40:53.841Z",
+      "revokedAt": "2026-12-22T16:40:59.150Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-22T16:40:59.150Z",
+    "createdAt": "2026-12-22T16:40:53.845Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2aabca8cf813653dfe7b60",
+    "kind": "workspace_admin_session",
+    "recordId": "61163631-ebfe-4b13-97ff-2442c91ddc54",
+    "companyId": "company-oops-we-did-it-2f99dd6d",
+    "revision": 3,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-oops-we-did-it-2f99dd6d",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "3924922b1bc690ee594e90c8600de018cbc29656327523d86c62fc4413197435",
+      "status": "revoked",
+      "createdAt": "2026-12-22T16:56:42.484Z",
+      "lastActivityAt": "2026-12-22T16:57:42.768Z",
+      "expiresAt": "2026-12-22T17:56:42.484Z",
+      "revokedAt": "2026-12-22T16:58:20.851Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-22T16:58:21.019Z",
+    "createdAt": "2026-12-22T16:56:42.487Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2aabda8cf813653dfe7b63",
+    "kind": "customer_account_integration",
+    "recordId": "acct-oops-almost-target",
+    "companyId": "",
+    "revision": 687,
+    "value": {
+      "provider": "sarvam",
+      "sarvamMcpAuth": {
+        "oauthClients": {
+          "http://localhost:5173/api/integrations/sarvam-oauth/callback": {
+            "clientId": "7fa06c2e-81cf-4423-801b-cc4d43cc37a5",
+            "registeredAt": "2026-12-22T16:56:58.444Z"
+          }
+        },
+        "status": "connected",
+        "authMethod": "sarvam_oauth_pkce",
+        "mcpUrl": "https://mcp.sarvam.ai/voice-agents",
+        "accessToken": "sealed:v1:YOTlzmOSj8Peb8LX.8Gk_eF8PK1ncCQTeelFaAA.avIfjRIPd75ohi2cgNnAp_mgHZ2jw_L-aapcdcOXR0U9cS2FZAieJEjY4jOYlAu1kneDApeTL0sXJkbaWVy1WcuUgXAPvnodbrz_dc8ijqLLbR5VnjLWnaFClbp2SGHYic6I0wySOd8ojMdDGySQyXge8VfKl40j6S35y9nWurWCHGVMY0UtsoVGMTmWRM7wsDBXXqFwgIgor5Jc0fT66HGE6n7veYOvpDFKsehZpenXZBYnZihx76ULfy7kBT3io229Gg3_KyN_TYSzwRxsU5SMOUmmZqcRWcfEZTRZYmlr3ZRqvjwi68pUoxM2fVjIAEK8nFzxx2U-8hGsYrTT00yuwWy_xqbH2Fh3WHHagQanQuBpx70Bsh8pU2somAhvG7hGEwjUZnWGwso-k9M1LkT3WytC2VTOR-5fY0AAXgGAHBEvRvXHy8p-6H5ox-cuTGIHD_gXyechkHnT1zWVHNisd4RNaDw9jgajPAedhioGA64ml_08QN10RMkNlqEAkItBjjJjNuVXHA_mXk6keWhrEFWVNoRoL4FaSK6GDRUB_1DN5SaD76Pd05zWQVV_zZFJHylaMNJNoXMfWq7UdsG39UpdT6f9e4A_C_dDIBBaqQoZNJ5OPV9sb7lugIoddWYNkJfZyKUGra5ZXBOsd5zhrBXhA1rUab1rlRPsDsNW_lLf2Zpf90-YKxuaKrrkVJok08LdzSu_ISJVWtPJ_1wzdf62eGMhznl5Hwm4wgpw0M0qw6eJsJ4E87uBLJfEREt7ZGXbsEp0tbIWbITuQZA5L7DKM9cZHDwqbsdp5fjALS86W6NgWCPEGpVGjrmNgXDnT2aOwup9Asm8f2k0nz4Sfri4kqVczxd7UOvCIeFn9s1c3DJSDGbR3KoVcwzrk3_NXkNJj6_ExzdCV9htotfOquXiFJvKxrQsTYfK9t_TB2ehw4T0",
+        "refreshToken": "sealed:v1:NM2ibZ6tBO5Eib69.CMhe3bHEs_MLggbFj9wYCw.VxBJL-9w4Uzbg1WY5jqNnfwnlfNKHBeRuS8ltO-WSs-OnjcO75JVymaZZw",
+        "tokenType": "Bearer",
+        "clientId": "7fa06c2e-81cf-4423-801b-cc4d43cc37a5",
+        "redirectUri": "http://localhost:5173/api/integrations/sarvam-oauth/callback",
+        "obtainedAt": "2026-12-24T06:10:05.028Z",
+        "expiresAt": "2026-12-25T06:10:03.028Z",
+        "lastVerifiedAt": "2026-12-24T08:09:06.719Z",
+        "lastError": "",
+        "verifiedWorkspace": {
+          "orgId": "01a29dd3-74bf-7f76-ae03-4b266d2a3c1b",
+          "workspaceId": "01a29dd3-74c4-78ff-89f8-ffa8f6cd7a2b",
+          "appId": "Oops-We-Did-42f53e52-3eee",
+          "agentName": "Oops We Did It - Priya",
+          "agentFound": true,
+          "toolNames": [
+            "agents",
+            "configure_app_tool",
+            "configure_agent",
+            "configure_voicemail",
+            "configure_silence_nudges",
+            "create_api_tool",
+            "create_validator_tool",
+            "create_verifier_tool",
+            "upload_agent_code",
+            "integrations",
+            "configure_integration",
+            "configure_integration_binding",
+            "run_integration_tool",
+            "evals",
+            "configure_test_suite",
+            "configure_scenario",
+            "run_eval",
+            "telephony",
+            "configure_deployment",
+            "configure_connection",
+            "configure_endpoint",
+            "configure_group",
+            "verify_phone_number",
+            "place_test_call",
+            "experiments",
+            "create_experiment",
+            "campaigns",
+            "configure_campaign",
+            "stream_cohort_users",
+            "exclude_cohort",
+            "upload_cohort",
+            "dnd",
+            "knowledge_base",
+            "configure_kb",
+            "kb_file_upload_begin",
+            "kb_file_upload_commit",
+            "delete_kb_file",
+            "delete_kb",
+            "secrets",
+            "configure_secret",
+            "webhooks",
+            "configure_webhook",
+            "analytics",
+            "send_chat",
+            "boards",
+            "configure_board",
+            "configure_board_tab",
+            "configure_board_widget",
+            "configure_board_filter",
+            "configure_board_layout",
+            "configure_board_schedule",
+            "run_board_widget",
+            "export_board_widget"
+          ],
+          "liveVersionNumber": 6,
+          "draftVersionNumber": 7,
+          "committedVersions": [
+            {
+              "appVersion": 6,
+              "status": "committed",
+              "description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+              "createdAt": "2026-12-24T06:10:45.286142Z",
+              "updatedAt": "2026-12-24T06:11:39.777397Z",
+              "createdBy": "shreyash55661@gmail.com",
+              "updatedBy": "shreyash55661@gmail.com"
+            },
+            {
+              "appVersion": 5,
+              "status": "committed",
+              "description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+              "createdAt": "2026-12-22T19:29:37.576556Z",
+              "updatedAt": "2026-12-24T06:10:45.284465Z",
+              "createdBy": "shreyash55661@gmail.com",
+              "updatedBy": "shreyash55661@gmail.com"
+            },
+            {
+              "appVersion": 4,
+              "status": "committed",
+              "description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+              "createdAt": "2026-12-22T19:09:34.030275Z",
+              "updatedAt": "2026-12-22T19:29:37.575182Z",
+              "createdBy": "shreyash55661@gmail.com",
+              "updatedBy": "shreyash55661@gmail.com"
+            },
+            {
+              "appVersion": 3,
+              "status": "committed",
+              "description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+              "createdAt": "2026-12-22T17:05:21.643363Z",
+              "updatedAt": "2026-12-22T19:09:33.998953Z",
+              "createdBy": "shreyash55661@gmail.com",
+              "updatedBy": "shreyash55661@gmail.com"
+            },
+            {
+              "appVersion": 2,
+              "status": "committed",
+              "description": "Committed from deploy dialog",
+              "createdAt": "2026-12-22T16:29:54.035374Z",
+              "updatedAt": "2026-12-22T17:05:21.641808Z",
+              "createdBy": "shreyash55661@gmail.com",
+              "updatedBy": "shreyash55661@gmail.com"
+            },
+            {
+              "appVersion": 1,
+              "status": "committed",
+              "description": "Initial Oops We Did It Priya agent configuration: Hinglish prompt, approved business facts, safe fallback, and Hindi support voice.",
+              "createdAt": "2026-12-22T16:24:39.681841Z",
+              "updatedAt": "2026-12-22T16:29:54.033304Z",
+              "createdBy": "shreyash55661@gmail.com",
+              "updatedBy": "shreyash55661@gmail.com"
+            }
+          ],
+          "checkedAt": "2026-12-24T08:09:06.719Z"
+        }
+      },
+      "updatedAt": "2026-12-24T09:22:07.599Z",
+      "createdAt": "2026-12-22T16:56:58.474Z",
+      "telephonyConfig": {},
+      "voiceApiKey": "sealed:v1:SYwMKR3GfxaFYsst.u9aQF-mlBGsftyDzJVS7xw.fbsNdXStK0tNqdDboknYO1ADnyr8muDq-w0aEvKvPoiEYNhj0-krW3ReGig",
+      "modelApiKey": "sealed:v1:KeHYb87qRb-TxeL2.RJz50cQUlsk4xhPghV0B1A.qi92S5CdU6EfMQoOWVOAGzOnt5ypvJ6cttXMX48rORWnc8Zm",
+      "voiceConfiguration": {
+        "orgId": "01a29dd3-74bf-7f76-ae03-4b266d2a3c1b",
+        "workspaceId": "01a29dd3-74c4-78ff-89f8-ffa8f6cd7a2b",
+        "deploymentId": "Oops-We-Did-642277f3-721c",
+        "deploymentName": "Oops We Did It Priya - Inbound",
+        "appId": "Oops-We-Did-42f53e52-3eee",
+        "appVersion": 3,
+        "connectionId": "b0c40a99-b3-fdc72cd1-b4df",
+        "callingNumber": "+917965864612",
+        "deploymentOwnerCompanyId": "company-oops-we-did-it-2f99dd6d",
+        "deploymentStatus": "active",
+        "phoneNumbers": [
+          "+917965864612"
+        ]
+      },
+      "status": "verified",
+      "sarvamModelStatus": {
+        "verified": true,
+        "checkedAt": "2026-12-22T19:03:09.623Z",
+        "lastError": ""
+      },
+      "lastVerifiedAt": "2026-12-24T08:39:12.641Z",
+      "lastError": "",
+      "sarvamBillingStatus": {
+        "state": "available",
+        "httpStatus": 200,
+        "observedAt": "2026-12-24T09:01:42.576Z",
+        "source": "live_outbound_accepted",
+        "errorCategory": "",
+        "checkedAt": "2026-12-24T09:01:42.576Z",
+        "clearedAt": "2026-12-24T08:50:05.514Z",
+        "evidenceCallId": "out-5b2051f5-e",
+        "evidenceAttemptId": "dda52c96-f482-4a5b-8acd-7dd475e43171",
+        "evidenceInteractionId": "20261224/30144248-13:03:49-aw1070a6",
+        "lastError": ""
+      },
+      "sarvamVoiceStatus": {
+        "verified": true,
+        "verifiedAt": "2026-12-24T09:01:41.116Z",
+        "checkedAt": "2026-12-24T09:01:41.116Z",
+        "appId": "Oops-We-Did-42f53e52-3eee",
+        "agentName": "AI Voice Agent",
+        "appVersion": 3,
+        "deploymentId": "Oops-We-Did-642277f3-721c",
+        "deploymentName": "Oops We Did It Priya - Inbound",
+        "deploymentStatus": "active",
+        "phoneNumbers": [
+          "+917965864612"
+        ],
+        "agentPhoneNumber": "+917965864612",
+        "connectionId": "b0c40a99-b3-fdc72cd1-b4df",
+        "isPhoneMatched": true,
+        "isOutboundAvailable": true,
+        "outboundReady": true,
+        "lastHttpStatus": 200,
+        "lastError": "",
+        "lastSyncedAt": "2026-12-24T09:22:03.703Z",
+        "lastProviderReconciliationAt": "2026-12-24T09:22:07.099Z",
+        "lastAttemptsSyncedAt": "2026-12-24T09:22:07.099Z"
+      }
+    },
+    "updatedAt": "2026-12-24T09:22:07.599Z",
+    "createdAt": "2026-12-22T16:56:58.476Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2aabea8cf813653dfe7b65",
+    "kind": "workspace_admin_session",
+    "recordId": "bc1f3e8a-daf8-493b-9c11-1b1cf4ba5785",
+    "companyId": "company-oops-we-did-it-2f99dd6d",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-oops-we-did-it-2f99dd6d",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "3924922b1bc690ee594e90c8600de018cbc29656327523d86c62fc4413197435",
+      "status": "revoked",
+      "createdAt": "2026-12-22T16:57:14.150Z",
+      "lastActivityAt": "2026-12-22T16:57:14.150Z",
+      "expiresAt": "2026-12-22T17:57:14.150Z",
+      "revokedAt": "2026-12-22T16:58:20.851Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-22T16:58:20.914Z",
+    "createdAt": "2026-12-22T16:57:14.150Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2aabf68cf813653dfe7b67",
+    "kind": "workspace_admin_session",
+    "recordId": "a33bdf69-1134-4b7a-af89-27680ce8768a",
+    "companyId": "company-oops-we-did-it-2f99dd6d",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-oops-we-did-it-2f99dd6d",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "3924922b1bc690ee594e90c8600de018cbc29656327523d86c62fc4413197435",
+      "status": "revoked",
+      "createdAt": "2026-12-22T16:57:26.060Z",
+      "lastActivityAt": "2026-12-22T16:57:26.060Z",
+      "expiresAt": "2026-12-22T17:57:26.060Z",
+      "revokedAt": "2026-12-22T16:58:20.851Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-22T16:58:20.851Z",
+    "createdAt": "2026-12-22T16:57:26.061Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2ab0adc8ca8bd3143e1775",
+    "kind": "workspace_admin_session",
+    "recordId": "23c09ade-258d-495c-8b40-fe9794571184",
+    "companyId": "company-oops-we-did-it-2f99dd6d",
+    "revision": 3,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-oops-we-did-it-2f99dd6d",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "3924922b1bc690ee594e90c8600de018cbc29656327523d86c62fc4413197435",
+      "status": "revoked",
+      "createdAt": "2026-12-22T17:17:33.112Z",
+      "lastActivityAt": "2026-12-22T17:18:33.768Z",
+      "expiresAt": "2026-12-22T18:17:33.112Z",
+      "revokedAt": "2026-12-22T17:35:50.371Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-22T17:35:50.406Z",
+    "createdAt": "2026-12-22T17:17:33.116Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2ab27f414538c8de159c7f",
+    "kind": "workspace_admin_session",
+    "recordId": "93b23915-12f1-42e2-b6c8-981e70bec201",
+    "companyId": "company-m2w",
+    "revision": 3,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-m2w",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "3924922b1bc690ee594e90c8600de018cbc29656327523d86c62fc4413197435",
+      "status": "revoked",
+      "createdAt": "2026-12-22T17:25:19.955Z",
+      "lastActivityAt": "2026-12-22T17:26:20.769Z",
+      "expiresAt": "2026-12-22T18:25:19.955Z",
+      "revokedAt": "2026-12-22T17:35:50.371Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-22T17:35:50.372Z",
+    "createdAt": "2026-12-22T17:25:19.959Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2ab50af6b215a03cb40f37",
+    "kind": "workspace_admin_session",
+    "recordId": "c70c1342-ddea-4b2e-8c69-4153d1c3813d",
+    "companyId": "company-pr-sparkz-oqdf",
+    "revision": 5,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-pr-sparkz-oqdf",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "3924922b1bc690ee594e90c8600de018cbc29656327523d86c62fc4413197435",
+      "status": "revoked",
+      "createdAt": "2026-12-22T17:36:10.045Z",
+      "lastActivityAt": "2026-12-22T17:39:40.763Z",
+      "expiresAt": "2026-12-22T18:36:10.045Z",
+      "revokedAt": "2026-12-22T17:39:55.257Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-22T17:39:55.290Z",
+    "createdAt": "2026-12-22T17:36:10.049Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2ab516f6b215a03cb40f3b",
+    "kind": "operation_lease",
+    "recordId": "shared_voice_line",
+    "companyId": "",
+    "revision": 104,
+    "value": {
+      "holder": "98337b22-4c62-48ff-991c-885064c50096",
+      "expiresAt": ""
+    },
+    "updatedAt": "2026-12-24T08:39:13.569Z",
+    "createdAt": "2026-12-22T17:36:22.832Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2ab5d1f6b215a03cb40f5d",
+    "kind": "workspace_admin_session",
+    "recordId": "c7927d57-5d1c-42bd-a490-25cf90689a42",
+    "companyId": "company-pr-sparkz-oqdf",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-pr-sparkz-oqdf",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "3924922b1bc690ee594e90c8600de018cbc29656327523d86c62fc4413197435",
+      "status": "revoked",
+      "createdAt": "2026-12-22T17:39:29.020Z",
+      "lastActivityAt": "2026-12-22T17:39:29.020Z",
+      "expiresAt": "2026-12-22T18:39:29.020Z",
+      "revokedAt": "2026-12-22T17:39:55.257Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-22T17:39:55.258Z",
+    "createdAt": "2026-12-22T17:39:29.020Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2ab5f1f6b215a03cb40f5f",
+    "kind": "workspace_admin_session",
+    "recordId": "b06840a7-3b97-4947-905f-da1ad992707d",
+    "companyId": "company-oops-we-did-it-2f99dd6d",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-oops-we-did-it-2f99dd6d",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "3924922b1bc690ee594e90c8600de018cbc29656327523d86c62fc4413197435",
+      "status": "revoked",
+      "createdAt": "2026-12-22T17:40:01.363Z",
+      "lastActivityAt": "2026-12-22T17:40:01.363Z",
+      "expiresAt": "2026-12-22T18:40:01.363Z",
+      "revokedAt": "2026-12-22T17:41:05.779Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-22T17:41:05.779Z",
+    "createdAt": "2026-12-22T17:40:01.363Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2ab6bcf6b215a03cb40f61",
+    "kind": "workspace_admin_session",
+    "recordId": "747f0734-0799-4451-819e-4a2a99a0d7d6",
+    "companyId": "company-oops-we-did-it-2f99dd6d",
+    "revision": 5,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-oops-we-did-it-2f99dd6d",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "3924922b1bc690ee594e90c8600de018cbc29656327523d86c62fc4413197435",
+      "status": "revoked",
+      "createdAt": "2026-12-22T17:43:24.848Z",
+      "lastActivityAt": "2026-12-22T17:54:01.214Z",
+      "expiresAt": "2026-12-22T18:43:24.848Z",
+      "revokedAt": "2026-12-22T17:54:05.776Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-22T17:54:05.777Z",
+    "createdAt": "2026-12-22T17:43:24.848Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2ab94cf6b215a03cb40f63",
+    "kind": "workspace_admin_session",
+    "recordId": "d7bd259c-5f1d-4ffd-a100-60bcacbced7d",
+    "companyId": "company-oops-we-did-it-2f99dd6d",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-oops-we-did-it-2f99dd6d",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "3924922b1bc690ee594e90c8600de018cbc29656327523d86c62fc4413197435",
+      "status": "revoked",
+      "createdAt": "2026-12-22T17:54:20.923Z",
+      "lastActivityAt": "2026-12-22T17:54:20.923Z",
+      "expiresAt": "2026-12-22T18:54:20.923Z",
+      "revokedAt": "2026-12-22T18:16:05.772Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-22T18:16:05.805Z",
+    "createdAt": "2026-12-22T17:54:20.924Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2ab984f6b215a03cb40f66",
+    "kind": "workspace_admin_session",
+    "recordId": "5d94e4bd-5af0-48b0-96c0-f2bba3abd76b",
+    "companyId": "company-oops-we-did-it-2f99dd6d",
+    "revision": 5,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-oops-we-did-it-2f99dd6d",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "3924922b1bc690ee594e90c8600de018cbc29656327523d86c62fc4413197435",
+      "status": "revoked",
+      "createdAt": "2026-12-22T17:55:16.150Z",
+      "lastActivityAt": "2026-12-22T18:01:16.764Z",
+      "expiresAt": "2026-12-22T18:55:16.150Z",
+      "revokedAt": "2026-12-22T18:16:05.772Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-22T18:16:05.773Z",
+    "createdAt": "2026-12-22T17:55:16.151Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2ac95de0dbacb9057e5fe0",
+    "kind": "workspace_admin_session",
+    "recordId": "21c5ea1c-6e01-4e0a-9359-2275600d55c2",
+    "companyId": "company-oops-we-did-it-2f99dd6d",
+    "revision": 9,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-oops-we-did-it-2f99dd6d",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "3924922b1bc690ee594e90c8600de018cbc29656327523d86c62fc4413197435",
+      "status": "revoked",
+      "createdAt": "2026-12-22T19:02:53.875Z",
+      "lastActivityAt": "2026-12-22T19:11:24.765Z",
+      "expiresAt": "2026-12-22T20:02:53.875Z",
+      "revokedAt": "2026-12-22T19:12:13.289Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-22T19:12:13.289Z",
+    "createdAt": "2026-12-22T19:02:53.879Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2acc2243d2137724920d5e",
+    "kind": "workspace_admin_session",
+    "recordId": "76ff61f5-2dca-449b-a9d5-2b2ac741e3e4",
+    "companyId": "company-m2w",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-m2w",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "3924922b1bc690ee594e90c8600de018cbc29656327523d86c62fc4413197435",
+      "status": "revoked",
+      "createdAt": "2026-12-22T19:14:42.703Z",
+      "lastActivityAt": "2026-12-22T19:14:42.703Z",
+      "expiresAt": "2026-12-22T20:14:42.703Z",
+      "revokedAt": "2026-12-22T19:15:28.003Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-22T19:15:28.004Z",
+    "createdAt": "2026-12-22T19:14:42.707Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2acda93a46e86e23766392",
+    "kind": "workspace_admin_session",
+    "recordId": "f34a9693-eb50-4fb5-8900-5e64ec542965",
+    "companyId": "company-m2w",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-m2w",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "3924922b1bc690ee594e90c8600de018cbc29656327523d86c62fc4413197435",
+      "status": "revoked",
+      "createdAt": "2026-12-22T19:21:13.085Z",
+      "lastActivityAt": "2026-12-22T19:21:13.085Z",
+      "expiresAt": "2026-12-22T20:21:13.085Z",
+      "revokedAt": "2026-12-22T19:21:28.891Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-22T19:21:28.892Z",
+    "createdAt": "2026-12-22T19:21:13.089Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2acf7a2c61cc6f8995ddb5",
+    "kind": "workspace_admin_session",
+    "recordId": "cc8bc7f9-72c3-4406-a117-7a97d9ac9f72",
+    "companyId": "company-almost-done-e8e2cb98",
+    "revision": 3,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-almost-done-e8e2cb98",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "3924922b1bc690ee594e90c8600de018cbc29656327523d86c62fc4413197435",
+      "status": "revoked",
+      "createdAt": "2026-12-22T19:28:58.223Z",
+      "lastActivityAt": "2026-12-22T19:29:58.406Z",
+      "expiresAt": "2026-12-22T20:28:58.223Z",
+      "revokedAt": "2026-12-22T19:30:00.944Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-22T19:30:00.944Z",
+    "createdAt": "2026-12-22T19:28:58.227Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2acff32c61cc6f8995ddd7",
+    "kind": "workspace_admin_session",
+    "recordId": "378eab8b-5176-4182-bdbb-cb0e01de59e1",
+    "companyId": "company-m2w",
+    "revision": 1,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-m2w",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "3924922b1bc690ee594e90c8600de018cbc29656327523d86c62fc4413197435",
+      "status": "active",
+      "createdAt": "2026-12-22T19:30:59.770Z",
+      "lastActivityAt": "2026-12-22T19:30:59.770Z",
+      "expiresAt": "2026-12-22T20:30:59.770Z"
+    },
+    "updatedAt": "2026-12-22T19:30:59.770Z",
+    "createdAt": "2026-12-22T19:30:59.770Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2cb31f2c61cc6f8995de4d",
+    "kind": "workspace_admin_session",
+    "recordId": "e81d9764-4698-4c24-a63b-3a65ca0c1296",
+    "companyId": "company-pr-sparkz-oqdf",
+    "revision": 3,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-pr-sparkz-oqdf",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "f1613a642c845169633e7e96618afb9fb0f6411f543a39c4eb0f05e7e5e9bfce",
+      "status": "revoked",
+      "createdAt": "2026-12-24T05:52:31.694Z",
+      "lastActivityAt": "2026-12-24T05:53:32.863Z",
+      "expiresAt": "2026-12-24T06:52:31.694Z",
+      "revokedAt": "2026-12-24T05:53:45.616Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-24T05:53:45.616Z",
+    "createdAt": "2026-12-24T05:52:31.695Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2cb6942c61cc6f8995de5f",
+    "kind": "workspace_admin_session",
+    "recordId": "2471a20d-4dcd-40e5-bd26-d5396a9843ad",
+    "companyId": "company-m2w",
+    "revision": 3,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-m2w",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "f1613a642c845169633e7e96618afb9fb0f6411f543a39c4eb0f05e7e5e9bfce",
+      "status": "revoked",
+      "createdAt": "2026-12-24T06:07:16.485Z",
+      "lastActivityAt": "2026-12-24T06:08:16.854Z",
+      "expiresAt": "2026-12-24T07:07:16.485Z",
+      "revokedAt": "2026-12-24T06:09:17.054Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-24T06:09:17.085Z",
+    "createdAt": "2026-12-24T06:07:16.486Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2cb6b82c61cc6f8995de62",
+    "kind": "workspace_admin_session",
+    "recordId": "90f8c6a9-6ca0-4ba4-badb-471b1b04afab",
+    "companyId": "company-m2w",
+    "revision": 3,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-m2w",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "f1613a642c845169633e7e96618afb9fb0f6411f543a39c4eb0f05e7e5e9bfce",
+      "status": "revoked",
+      "createdAt": "2026-12-24T06:07:52.550Z",
+      "lastActivityAt": "2026-12-24T06:08:52.726Z",
+      "expiresAt": "2026-12-24T07:07:52.550Z",
+      "revokedAt": "2026-12-24T06:09:17.054Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-24T06:09:17.054Z",
+    "createdAt": "2026-12-24T06:07:52.551Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2cb7112c61cc6f8995de64",
+    "kind": "workspace_admin_session",
+    "recordId": "f1ba86b7-e2c1-453e-bf51-09193b6dce74",
+    "companyId": "company-pr-sparkz-oqdf",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-pr-sparkz-oqdf",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "f1613a642c845169633e7e96618afb9fb0f6411f543a39c4eb0f05e7e5e9bfce",
+      "status": "revoked",
+      "createdAt": "2026-12-24T06:09:21.894Z",
+      "lastActivityAt": "2026-12-24T06:09:21.894Z",
+      "expiresAt": "2026-12-24T07:09:21.894Z",
+      "revokedAt": "2026-12-24T06:09:48.279Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-24T06:09:48.280Z",
+    "createdAt": "2026-12-24T06:09:21.894Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2cb7312c61cc6f8995de6a",
+    "kind": "workspace_admin_session",
+    "recordId": "3f335bc4-5472-444e-9ec2-d5d7f0cb6c75",
+    "companyId": "company-oops-we-did-it-2f99dd6d",
+    "revision": 3,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-oops-we-did-it-2f99dd6d",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "f1613a642c845169633e7e96618afb9fb0f6411f543a39c4eb0f05e7e5e9bfce",
+      "status": "revoked",
+      "createdAt": "2026-12-24T06:09:53.748Z",
+      "lastActivityAt": "2026-12-24T06:10:54.852Z",
+      "expiresAt": "2026-12-24T07:09:53.748Z",
+      "revokedAt": "2026-12-24T06:11:07.070Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-24T06:11:07.102Z",
+    "createdAt": "2026-12-24T06:09:53.748Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2cb7482c61cc6f8995de6d",
+    "kind": "workspace_admin_session",
+    "recordId": "2afcd736-e6c3-4b67-b322-fef9dd0c3bad",
+    "companyId": "company-oops-we-did-it-2f99dd6d",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-oops-we-did-it-2f99dd6d",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "f1613a642c845169633e7e96618afb9fb0f6411f543a39c4eb0f05e7e5e9bfce",
+      "status": "revoked",
+      "createdAt": "2026-12-24T06:10:16.995Z",
+      "lastActivityAt": "2026-12-24T06:10:16.995Z",
+      "expiresAt": "2026-12-24T07:10:16.995Z",
+      "revokedAt": "2026-12-24T06:11:07.070Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-24T06:11:07.070Z",
+    "createdAt": "2026-12-24T06:10:16.995Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2cb7802c61cc6f8995de79",
+    "kind": "workspace_admin_session",
+    "recordId": "76499df4-6085-4857-a9b9-6c2e519484a3",
+    "companyId": "company-almost-done-e8e2cb98",
+    "revision": 5,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-almost-done-e8e2cb98",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "f1613a642c845169633e7e96618afb9fb0f6411f543a39c4eb0f05e7e5e9bfce",
+      "status": "revoked",
+      "createdAt": "2026-12-24T06:11:12.169Z",
+      "lastActivityAt": "2026-12-24T06:14:42.863Z",
+      "expiresAt": "2026-12-24T07:11:12.169Z",
+      "revokedAt": "2026-12-24T06:17:59.240Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-24T06:17:59.240Z",
+    "createdAt": "2026-12-24T06:11:12.170Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2cc0858c98a6981e60a31a",
+    "kind": "workspace_admin_session",
+    "recordId": "af56e0ee-7837-459c-ac11-e4a69fe99efb",
+    "companyId": "company-oops-we-did-it-2f99dd6d",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-oops-we-did-it-2f99dd6d",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "f1613a642c845169633e7e96618afb9fb0f6411f543a39c4eb0f05e7e5e9bfce",
+      "status": "revoked",
+      "createdAt": "2026-12-24T06:49:41.650Z",
+      "lastActivityAt": "2026-12-24T06:49:41.650Z",
+      "expiresAt": "2026-12-24T07:49:41.650Z",
+      "revokedAt": "2026-12-24T06:53:37.705Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-24T06:53:37.706Z",
+    "createdAt": "2026-12-24T06:49:41.651Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2cc1930b157f0b2f174594",
+    "kind": "workspace_admin_session",
+    "recordId": "6cd0d43f-1967-4bf2-8d71-1dae2e9cc881",
+    "companyId": "company-m2w",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-m2w",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "f1613a642c845169633e7e96618afb9fb0f6411f543a39c4eb0f05e7e5e9bfce",
+      "status": "revoked",
+      "createdAt": "2026-12-24T06:54:11.661Z",
+      "lastActivityAt": "2026-12-24T06:54:11.661Z",
+      "expiresAt": "2026-12-24T07:54:11.661Z",
+      "revokedAt": "2026-12-24T06:54:28.397Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-24T06:54:28.397Z",
+    "createdAt": "2026-12-24T06:54:11.663Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2cc1aa0b157f0b2f174596",
+    "kind": "workspace_admin_session",
+    "recordId": "b546748a-470f-4aad-acc3-d6d890509263",
+    "companyId": "company-pr-sparkz-oqdf",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-pr-sparkz-oqdf",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "f1613a642c845169633e7e96618afb9fb0f6411f543a39c4eb0f05e7e5e9bfce",
+      "status": "revoked",
+      "createdAt": "2026-12-24T06:54:34.427Z",
+      "lastActivityAt": "2026-12-24T06:54:34.427Z",
+      "expiresAt": "2026-12-24T07:54:34.427Z",
+      "revokedAt": "2026-12-24T06:54:55.511Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-24T06:54:55.512Z",
+    "createdAt": "2026-12-24T06:54:34.427Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2cc1c40b157f0b2f174599",
+    "kind": "workspace_admin_session",
+    "recordId": "05fc3edc-a0ee-407a-a21b-8715894df886",
+    "companyId": "company-almost-done-e8e2cb98",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-almost-done-e8e2cb98",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "f1613a642c845169633e7e96618afb9fb0f6411f543a39c4eb0f05e7e5e9bfce",
+      "status": "revoked",
+      "createdAt": "2026-12-24T06:55:00.820Z",
+      "lastActivityAt": "2026-12-24T06:55:00.820Z",
+      "expiresAt": "2026-12-24T07:55:00.820Z",
+      "revokedAt": "2026-12-24T06:55:04.198Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-24T06:55:04.198Z",
+    "createdAt": "2026-12-24T06:55:00.820Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2cc1e80b157f0b2f17459f",
+    "kind": "workspace_admin_session",
+    "recordId": "b80599e0-b73e-4025-a80b-c39c883adeed",
+    "companyId": "company-m2w",
+    "revision": 3,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-m2w",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "f1613a642c845169633e7e96618afb9fb0f6411f543a39c4eb0f05e7e5e9bfce",
+      "status": "revoked",
+      "createdAt": "2026-12-24T06:55:36.574Z",
+      "lastActivityAt": "2026-12-24T06:56:36.771Z",
+      "expiresAt": "2026-12-24T07:55:36.574Z",
+      "revokedAt": "2026-12-24T06:57:00.372Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-24T06:57:00.372Z",
+    "createdAt": "2026-12-24T06:55:36.575Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2cc4730b157f0b2f1745a1",
+    "kind": "workspace_admin_session",
+    "recordId": "71a8a77c-8b50-4b42-8017-c17faa23894c",
+    "companyId": "company-m2w",
+    "revision": 4,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-m2w",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "f1613a642c845169633e7e96618afb9fb0f6411f543a39c4eb0f05e7e5e9bfce",
+      "status": "revoked",
+      "createdAt": "2026-12-24T07:06:27.256Z",
+      "lastActivityAt": "2026-12-24T07:09:49.350Z",
+      "expiresAt": "2026-12-24T08:06:27.256Z",
+      "revokedAt": "2026-12-24T07:19:53.212Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-24T07:19:53.462Z",
+    "createdAt": "2026-12-24T07:06:27.257Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2cc6df0b157f0b2f1745a3",
+    "kind": "workspace_admin_session",
+    "recordId": "05e11492-2279-47b1-941f-6d6eff847d3c",
+    "companyId": "company-m2w",
+    "revision": 3,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-m2w",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "f1613a642c845169633e7e96618afb9fb0f6411f543a39c4eb0f05e7e5e9bfce",
+      "status": "revoked",
+      "createdAt": "2026-12-24T07:16:47.780Z",
+      "lastActivityAt": "2026-12-24T07:17:48.860Z",
+      "expiresAt": "2026-12-24T08:16:47.780Z",
+      "revokedAt": "2026-12-24T07:19:53.212Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-24T07:19:53.349Z",
+    "createdAt": "2026-12-24T07:16:47.781Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2cc7870b157f0b2f1745a5",
+    "kind": "workspace_admin_session",
+    "recordId": "f6bf5fa8-8db1-47a1-9f6e-552ee5cdc93d",
+    "companyId": "company-m2w",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-m2w",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "f1613a642c845169633e7e96618afb9fb0f6411f543a39c4eb0f05e7e5e9bfce",
+      "status": "revoked",
+      "createdAt": "2026-12-24T07:19:35.806Z",
+      "lastActivityAt": "2026-12-24T07:19:35.806Z",
+      "expiresAt": "2026-12-24T08:19:35.806Z",
+      "revokedAt": "2026-12-24T07:19:53.212Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-24T07:19:53.213Z",
+    "createdAt": "2026-12-24T07:19:35.807Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2ccab5715453e4c4e1e603",
+    "kind": "workspace_admin_session",
+    "recordId": "fa59b21a-91bd-4889-bcb1-f82728460686",
+    "companyId": "company-oops-we-did-it-2f99dd6d",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-oops-we-did-it-2f99dd6d",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "f1613a642c845169633e7e96618afb9fb0f6411f543a39c4eb0f05e7e5e9bfce",
+      "status": "revoked",
+      "createdAt": "2026-12-24T07:33:09.673Z",
+      "lastActivityAt": "2026-12-24T07:33:09.673Z",
+      "expiresAt": "2026-12-24T08:33:09.673Z",
+      "revokedAt": "2026-12-24T07:33:37.169Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-24T07:33:37.169Z",
+    "createdAt": "2026-12-24T07:33:09.677Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2ccab6715453e4c4e1e605",
+    "kind": "inbound_calling_route",
+    "recordId": "phone:+917965864612",
+    "companyId": "company-oops-we-did-it-2f99dd6d",
+    "revision": 2,
+    "value": {
+      "routeId": "phone:+917965864612",
+      "defaultCompanyId": "company-oops-we-did-it-2f99dd6d",
+      "defaultCompanyName": "Oops! We Did It",
+      "providerAccountId": "acct-oops-almost-target",
+      "orgId": "01a29dd3-74bf-7f76-ae03-4b266d2a3c1b",
+      "workspaceId": "01a29dd3-74c4-78ff-89f8-ffa8f6cd7a2b",
+      "appId": "Oops-We-Did-42f53e52-3eee",
+      "deploymentId": "Oops-We-Did-642277f3-721c",
+      "connectionId": "b0c40a99-b3-fdc72cd1-b4df",
+      "callingNumber": "+917965864612",
+      "activeAgentId": "agent-oops-we-did-it-2f99dd6d",
+      "activeAssistantName": "Priya",
+      "scriptVersionId": "ver-a7400d25",
+      "scriptLabel": "Oops! We Did It — Primary Calling Script (Draft)",
+      "scriptNumber": 3,
+      "verifiedAppVersion": 3,
+      "verifiedDeploymentStatus": "active",
+      "authorizedCompanyIds": [],
+      "previousDefaultCompanyId": "company-almost-done-e8e2cb98",
+      "previousAppVersion": 4,
+      "activatedAt": "2026-12-24T08:39:12.641Z",
+      "activatedBy": "thakursumit498@gmail.com",
+      "lastVerifiedAt": "2026-12-24T08:39:12.641Z",
+      "lastReconciledAt": "2026-12-24T08:39:12.641Z",
+      "lastError": "",
+      "status": "verified"
+    },
+    "updatedAt": "2026-12-24T08:39:12.642Z",
+    "createdAt": "2026-12-24T07:33:10.617Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2ccbbd843ea05810b67322",
+    "kind": "workspace_admin_session",
+    "recordId": "7f41b04c-b72a-455c-ac62-ca9626a93555",
+    "companyId": "company-m2w",
+    "revision": 3,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-m2w",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "f1613a642c845169633e7e96618afb9fb0f6411f543a39c4eb0f05e7e5e9bfce",
+      "status": "revoked",
+      "createdAt": "2026-12-24T07:37:33.327Z",
+      "lastActivityAt": "2026-12-24T07:38:33.515Z",
+      "expiresAt": "2026-12-24T08:37:33.327Z",
+      "revokedAt": "2026-12-24T07:38:40.399Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-24T07:38:40.399Z",
+    "createdAt": "2026-12-24T07:37:33.331Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2ccfb31b8347d502543ab2",
+    "kind": "workspace_admin_session",
+    "recordId": "b51731ae-a59b-48a9-913f-a924a77dd4f1",
+    "companyId": "company-almost-done-e8e2cb98",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-almost-done-e8e2cb98",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "f1613a642c845169633e7e96618afb9fb0f6411f543a39c4eb0f05e7e5e9bfce",
+      "status": "revoked",
+      "createdAt": "2026-12-24T07:54:27.978Z",
+      "lastActivityAt": "2026-12-24T07:54:27.978Z",
+      "expiresAt": "2026-12-24T08:54:27.978Z",
+      "revokedAt": "2026-12-24T07:54:36.561Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-24T07:54:36.562Z",
+    "createdAt": "2026-12-24T07:54:27.981Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2ccfc21b8347d502543ab7",
+    "kind": "workspace_admin_session",
+    "recordId": "455c5467-04fc-4f0d-8e78-3b0c7b91e4ca",
+    "companyId": "company-m2w",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-m2w",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "f1613a642c845169633e7e96618afb9fb0f6411f543a39c4eb0f05e7e5e9bfce",
+      "status": "revoked",
+      "createdAt": "2026-12-24T07:54:42.350Z",
+      "lastActivityAt": "2026-12-24T07:54:42.350Z",
+      "expiresAt": "2026-12-24T08:54:42.350Z",
+      "revokedAt": "2026-12-24T07:54:57.905Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-24T07:54:57.905Z",
+    "createdAt": "2026-12-24T07:54:42.351Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2ccfd71b8347d502543abc",
+    "kind": "workspace_admin_session",
+    "recordId": "ebca1651-b19d-480b-b8d7-179f986b35a1",
+    "companyId": "company-pr-sparkz-oqdf",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-pr-sparkz-oqdf",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "f1613a642c845169633e7e96618afb9fb0f6411f543a39c4eb0f05e7e5e9bfce",
+      "status": "revoked",
+      "createdAt": "2026-12-24T07:55:03.309Z",
+      "lastActivityAt": "2026-12-24T07:55:03.309Z",
+      "expiresAt": "2026-12-24T08:55:03.309Z",
+      "revokedAt": "2026-12-24T07:55:16.842Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-24T07:55:16.843Z",
+    "createdAt": "2026-12-24T07:55:03.310Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2cd31c489c592b47c552de",
+    "kind": "workspace_admin_session",
+    "recordId": "f4d7acbb-8206-42be-9b45-b5ba61e3c1e6",
+    "companyId": "company-m2w",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-m2w",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "f1613a642c845169633e7e96618afb9fb0f6411f543a39c4eb0f05e7e5e9bfce",
+      "status": "revoked",
+      "createdAt": "2026-12-24T08:09:00.039Z",
+      "lastActivityAt": "2026-12-24T08:09:00.039Z",
+      "expiresAt": "2026-12-24T09:09:00.039Z",
+      "revokedAt": "2026-12-24T08:09:14.743Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-24T08:09:14.743Z",
+    "createdAt": "2026-12-24T08:09:00.040Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2cda2fcb2a4130a7ba1ce0",
+    "kind": "workspace_admin_session",
+    "recordId": "4a1c170f-3cb6-4124-8f65-5f55ddcf47d6",
+    "companyId": "company-almost-done-e8e2cb98",
+    "revision": 2,
+    "value": {
+      "userId": "usr-ff4cf706",
+      "companyId": "company-almost-done-e8e2cb98",
+      "sessionVersion": 0,
+      "crmSessionFingerprint": "f1613a642c845169633e7e96618afb9fb0f6411f543a39c4eb0f05e7e5e9bfce",
+      "status": "revoked",
+      "createdAt": "2026-12-24T08:39:11.706Z",
+      "lastActivityAt": "2026-12-24T08:39:11.706Z",
+      "expiresAt": "2026-12-24T09:39:11.706Z",
+      "revokedAt": "2026-12-24T08:45:41.091Z",
+      "revokedReason": "manual_lock_or_logout"
+    },
+    "updatedAt": "2026-12-24T08:45:41.091Z",
+    "createdAt": "2026-12-24T08:39:11.710Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b2cdf05cda4506bf8469c77",
+    "kind": "migration",
+    "recordId": "007_repair_legacy_company_configurations",
+    "companyId": "",
+    "revision": 2,
+    "value": {
+      "migrationId": "007_repair_legacy_company_configurations",
+      "appliedAt": "2026-12-24T09:01:18.071Z",
+      "backupPath": "/Users/sumitthakur/Desktop/oops calling voice agent ye hai mera final walaa updated/server/data/backups/migration-007-2026-12-24T09-01-18-071Z.json",
+      "totalChanges": 1,
+      "preCounts": {
+        "company-m2w": {
+          "calls": 160,
+          "leads": 504,
+          "customers": 20,
+          "appointments": 9,
+          "transcripts": 136,
+          "recordings": 137
+        },
+        "company-pr-sparkz-oqdf": {
+          "calls": 10,
+          "leads": 2,
+          "customers": 2,
+          "appointments": 0,
+          "transcripts": 10,
+          "recordings": 10
+        },
+        "company-oops-we-did-it-2f99dd6d": {
+          "calls": 22,
+          "leads": 1,
+          "customers": 1,
+          "appointments": 0,
+          "transcripts": 12,
+          "recordings": 12
+        },
+        "company-almost-done-e8e2cb98": {
+          "calls": 6,
+          "leads": 1,
+          "customers": 1,
+          "appointments": 0,
+          "transcripts": 2,
+          "recordings": 2
+        }
+      },
+      "postCounts": {
+        "company-m2w": {
+          "calls": 160,
+          "leads": 504,
+          "customers": 20,
+          "appointments": 9,
+          "transcripts": 136,
+          "recordings": 137
+        },
+        "company-pr-sparkz-oqdf": {
+          "calls": 10,
+          "leads": 2,
+          "customers": 2,
+          "appointments": 0,
+          "transcripts": 10,
+          "recordings": 10
+        },
+        "company-oops-we-did-it-2f99dd6d": {
+          "calls": 22,
+          "leads": 1,
+          "customers": 1,
+          "appointments": 0,
+          "transcripts": 12,
+          "recordings": 12
+        },
+        "company-almost-done-e8e2cb98": {
+          "calls": 6,
+          "leads": 1,
+          "customers": 1,
+          "appointments": 0,
+          "transcripts": 2,
+          "recordings": 2
+        }
+      },
+      "actionsApplied": {
+        "clearRootVoiceStatus": true,
+        "companySettingsToClean": [],
+        "companyProviderToStandardize": [],
+        "companyAccountToAlign": [],
+        "scriptVerificationsToClear": [],
+        "duplicateCallScriptsToArchive": [],
+        "manualReviewFindings": [
+          {
+            "companyId": "company-m2w",
+            "companyName": "M2W Realty",
+            "type": "assistant_identity_mismatch",
+            "expectedAssistantName": "Priya",
+            "actualAssistantName": "",
+            "greetingAssistantMismatch": {
+              "expected": "Priya",
+              "found": "Geetakshi"
+            },
+            "reasons": [
+              "The greeting introduces \"Geetakshi\", while the workspace assistant is \"Priya\"."
+            ]
+          },
+          {
+            "companyId": "company-m2w",
+            "companyName": "M2W Realty",
+            "type": "requires_republish_to_shared_app",
+            "versionId": "ver-8332ef62",
+            "legacyAppId": "M2w-real-es-1ca006c2-df81",
+            "legacyAppVersion": 46,
+            "sharedAppId": "Oops-We-Did-42f53e52-3eee"
+          },
+          {
+            "companyId": "company-pr-sparkz-oqdf",
+            "companyName": "PR Sparkz",
+            "type": "requires_republish_to_shared_app",
+            "versionId": "ver-825917d0",
+            "legacyAppId": "M2w-real-es-1ca006c2-df81",
+            "legacyAppVersion": 59,
+            "sharedAppId": "Oops-We-Did-42f53e52-3eee"
+          },
+          {
+            "companyId": "company-pr-sparkz-oqdf",
+            "companyName": "PR Sparkz",
+            "type": "greeting_company_phrase_review",
+            "detail": "Outbound greeting says \"Sumit\" instead of \"PR Sparkz\". Update intentionally in AI Assistant before republishing."
+          }
+        ]
+      },
+      "manualReviewFindings": [
+        {
+          "companyId": "company-m2w",
+          "companyName": "M2W Realty",
+          "type": "assistant_identity_mismatch",
+          "expectedAssistantName": "Priya",
+          "actualAssistantName": "",
+          "greetingAssistantMismatch": {
+            "expected": "Priya",
+            "found": "Geetakshi"
+          },
+          "reasons": [
+            "The greeting introduces \"Geetakshi\", while the workspace assistant is \"Priya\"."
+          ]
+        },
+        {
+          "companyId": "company-m2w",
+          "companyName": "M2W Realty",
+          "type": "requires_republish_to_shared_app",
+          "versionId": "ver-8332ef62",
+          "legacyAppId": "M2w-real-es-1ca006c2-df81",
+          "legacyAppVersion": 46,
+          "sharedAppId": "Oops-We-Did-42f53e52-3eee"
+        },
+        {
+          "companyId": "company-pr-sparkz-oqdf",
+          "companyName": "PR Sparkz",
+          "type": "requires_republish_to_shared_app",
+          "versionId": "ver-825917d0",
+          "legacyAppId": "M2w-real-es-1ca006c2-df81",
+          "legacyAppVersion": 59,
+          "sharedAppId": "Oops-We-Did-42f53e52-3eee"
+        },
+        {
+          "companyId": "company-pr-sparkz-oqdf",
+          "companyName": "PR Sparkz",
+          "type": "greeting_company_phrase_review",
+          "detail": "Outbound greeting says \"Sumit\" instead of \"PR Sparkz\". Update intentionally in AI Assistant before republishing."
+        }
+      ]
+    },
+    "updatedAt": "2026-12-24T09:01:19.882Z",
+    "createdAt": "2026-12-24T08:59:49.718Z",
+    "__v": 0
+  }
+]

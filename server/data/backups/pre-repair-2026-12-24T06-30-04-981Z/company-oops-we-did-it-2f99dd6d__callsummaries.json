@@ -1,0 +1,159 @@
+[
+  {
+    "_id": "6b2acd39fd5ecb83b565e6c6",
+    "summaryId": "sum-b96593ee",
+    "callId": "out-241fc869-f",
+    "interactionId": "20261223/30144248-00:49:05-aw11b3dd",
+    "customerId": "cust-cf499042",
+    "leadId": "lead-2dcb961f",
+    "transcript": "AI Agent: Namaste ji, main Priya, Oops! We Did It se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+    "transcriptTurns": [
+      {
+        "speaker": "assistant",
+        "text": "Namaste ji, main Priya, Oops! We Did It se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+        "timestamp": "2026-12-22T19:19:05.000Z",
+        "language": ""
+      }
+    ],
+    "transcriptStatus": "partial",
+    "summaryText": "Transcript is incomplete or dropped before the customer shared any requirements.",
+    "originalAiOutput": {
+      "summaryText": "Transcript is incomplete or dropped before the customer shared any requirements.",
+      "interestLevel": "UNKNOWN",
+      "sentiment": "Unavailable",
+      "callOutcome": "Transcript Unavailable / Incomplete",
+      "objections": [],
+      "nextActions": [
+        "Verify call audio/transcript availability manually before follow-up"
+      ],
+      "pendingTeamActions": [
+        "Review missing or incomplete transcript in Call Details"
+      ],
+      "structuredLeadData": {
+        "customer": {
+          "customerName": null,
+          "phone": "+919267970341",
+          "customerLocation": null,
+          "existingOrNewCustomer": "unknown",
+          "preferredLanguage": null
+        },
+        "property": {
+          "propertyType": null,
+          "preferredPropertyLocation": null,
+          "requiredPlotSize": null,
+          "buyingPurpose": "not_discussed",
+          "budgetMin": null,
+          "budgetMax": null,
+          "budgetCurrency": null,
+          "budgetText": null,
+          "rateQuoted": null,
+          "rateUnit": null,
+          "rateSource": null,
+          "purchaseTimeline": null,
+          "referralSource": null,
+          "referredBy": null,
+          "propertyReferenceId": null,
+          "amenitiesOrFeaturesRequested": []
+        },
+        "legacyCommercialFieldsEnabled": false,
+        "qualification": {},
+        "sales": {
+          "interestLevel": "UNKNOWN",
+          "sentiment": "Unavailable",
+          "objections": [],
+          "questionsAsked": [],
+          "siteVisitRequested": false,
+          "preferredSiteVisitDateTime": null,
+          "siteVisitConfirmed": false,
+          "callbackRequested": false,
+          "preferredCallbackDateTime": null,
+          "whatsappConsent": false,
+          "brochureRequested": false,
+          "humanExecutiveRequested": false,
+          "doNotCall": false,
+          "callOutcome": "Transcript Unavailable / Incomplete",
+          "nextActions": [
+            "Verify call audio/transcript availability manually before follow-up"
+          ],
+          "pendingTeamActions": [
+            "Review missing or incomplete transcript in Call Details"
+          ]
+        }
+      }
+    },
+    "structuredLeadData": {
+      "customer": {
+        "customerName": null,
+        "phone": "+919267970341",
+        "customerLocation": null,
+        "existingOrNewCustomer": "unknown",
+        "preferredLanguage": null
+      },
+      "property": {
+        "propertyType": null,
+        "preferredPropertyLocation": null,
+        "requiredPlotSize": null,
+        "buyingPurpose": "not_discussed",
+        "budgetMin": null,
+        "budgetMax": null,
+        "budgetCurrency": null,
+        "budgetText": null,
+        "rateQuoted": null,
+        "rateUnit": null,
+        "rateSource": null,
+        "purchaseTimeline": null,
+        "referralSource": null,
+        "referredBy": null,
+        "propertyReferenceId": null,
+        "amenitiesOrFeaturesRequested": []
+      },
+      "legacyCommercialFieldsEnabled": false,
+      "qualification": {},
+      "sales": {
+        "interestLevel": "UNKNOWN",
+        "sentiment": "Unavailable",
+        "objections": [],
+        "questionsAsked": [],
+        "siteVisitRequested": false,
+        "preferredSiteVisitDateTime": null,
+        "siteVisitConfirmed": false,
+        "callbackRequested": false,
+        "preferredCallbackDateTime": null,
+        "whatsappConsent": false,
+        "brochureRequested": false,
+        "humanExecutiveRequested": false,
+        "doNotCall": false,
+        "callOutcome": "Transcript Unavailable / Incomplete",
+        "nextActions": [
+          "Verify call audio/transcript availability manually before follow-up"
+        ],
+        "pendingTeamActions": [
+          "Review missing or incomplete transcript in Call Details"
+        ]
+      }
+    },
+    "correctionHistory": [],
+    "adminEdited": false,
+    "interestLevel": "UNKNOWN",
+    "sentiment": "Unavailable",
+    "callOutcome": "Transcript Unavailable / Incomplete",
+    "objections": [],
+    "questionsAsked": [],
+    "nextActions": [
+      "Verify call audio/transcript availability manually before follow-up"
+    ],
+    "pendingTeamActions": [
+      "Review missing or incomplete transcript in Call Details"
+    ],
+    "analysisStatus": "Transcript Unavailable",
+    "analysisSource": "samvaad_ai_extracted",
+    "modelVersion": "none",
+    "lastError": "",
+    "retryCount": 0,
+    "analyzedAt": "2026-12-22T19:19:21.172Z",
+    "isSample": false,
+    "createdAt": "2026-12-22T19:19:21.235Z",
+    "updatedAt": "2026-12-22T19:19:21.235Z",
+    "__v": 0
+  }
+]

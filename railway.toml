@@ -1,0 +1,15 @@
+# Split-host deployment: Railway runs the Express backend API + WebSockets (/api/*, /ws/*).
+# Deploy the React/Vite frontend separately on Vercel (client/vercel.json) with VITE_API_BASE_URL.
+# Mount a Railway persistent volume at /app/data and set RECORDINGS_DIR=/app/data/recordings
+# so call recordings survive container redeploys.
+[build]
+builder = "NIXPACKS"
+buildCommand = "npm ci --omit=dev"
+
+[deploy]
+startCommand = "npm run start -w server"
+healthcheckPath = "/health"
+healthcheckTimeout = 60
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 5
+

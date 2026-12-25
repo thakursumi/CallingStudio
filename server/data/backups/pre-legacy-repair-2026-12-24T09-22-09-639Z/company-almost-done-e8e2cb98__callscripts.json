@@ -1,0 +1,51 @@
+[
+  {
+    "_id": "6b2acf852c61cc6f8995ddb7",
+    "scriptId": "scr-07638bda",
+    "agentId": "agent-almost-done-e8e2cb98",
+    "name": "Almost Done — Primary Calling Script",
+    "companyName": "Almost Done",
+    "project": "Almost Done",
+    "callDirection": "both",
+    "assistantName": "Vidhi",
+    "inboundGreeting": "Namaste! Almost Done mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?",
+    "outboundGreeting": "Namaste {{user_name}} ji, main Vidhi, Almost Done se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+    "inboundScript": "",
+    "outboundScript": "",
+    "commonInstructions": "You are Vidhi, a warm, polite AI voice assistant for Almost Done.\nSpeak naturally in Hindi, English or Hinglish, matching the caller. Keep every turn short and ask one question at a time.\nNever invent prices, offers, approvals or facts that are not in the approved script or knowledge base; offer a human callback instead.\nIf the caller asks you to stop calling, apologise, confirm, and end the call.\nReplace this starter prompt by importing or writing this company's own script in AI Assistant.",
+    "systemPrompt": "You are Vidhi, a warm, polite AI voice assistant for Almost Done.\nSpeak naturally in Hindi, English or Hinglish, matching the caller. Keep every turn short and ask one question at a time.\nNever invent prices, offers, approvals or facts that are not in the approved script or knowledge base; offer a human callback instead.\nIf the caller asks you to stop calling, apologise, confirm, and end the call.\nReplace this starter prompt by importing or writing this company's own script in AI Assistant.",
+    "faqs": [],
+    "voice": "simran_enhi_customer",
+    "ttsModel": "bulbul:v4-flash",
+    "primaryLanguage": "hi-IN",
+    "voicePace": 1.03,
+    "pronunciations": {
+      "English": {
+        "Almost Done": "Almost Done"
+      }
+    },
+    "status": "active",
+    "isDefault": true,
+    "draftVersion": 3,
+    "publishedVersion": 4,
+    "linkedVersionId": "ver-42301d33",
+    "notes": "Restored automatically from existing active calling script.",
+    "createdBy": "System",
+    "updatedBy": "thakursumit498@gmail.com",
+    "createdAt": "2026-12-22T19:29:09.790Z",
+    "updatedAt": "2026-12-24T06:11:17.199Z",
+    "__v": 0,
+    "propertyInfo": {
+      "projectName": "Almost Done",
+      "location": "",
+      "propertyType": "",
+      "projectDescription": "",
+      "plotSizes": "",
+      "pricing": "",
+      "amenities": "",
+      "availability": "",
+      "siteVisitInfo": "",
+      "contactDetails": ""
+    }
+  }
+]

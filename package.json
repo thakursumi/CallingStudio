@@ -1,0 +1,34 @@
+{
+  "name": "multi-company-ai-voice-crm",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c green,cyan \"npm run dev -w server\" \"npm run dev -w client\"",
+    "start": "npm run start -w server",
+    "n8n:up": "docker compose up -d n8n",
+    "n8n:down": "docker compose stop n8n",
+    "n8n:logs": "docker compose logs -f --tail=50 n8n",
+    "check": "node --check server/src/index.js",
+    "check:workflow": "node scripts/validate-workflow.mjs",
+    "migrate:mongo": "node server/src/db/migrateLocalToMongo.js",
+    "db:diagnose": "node server/scripts/diagnoseMongo.js",
+    "db:cleanup-practice": "node server/scripts/cleanupPracticeData.js",
+    "migrate:archive-legacy": "node server/src/db/migrations/003_archive_legacy_company_history.js",
+    "migrate:archive-campaigns": "node server/src/db/migrations/004_archive_legacy_campaigns.js",
+    "migrate:repair-agents": "node server/src/db/migrations/005_repair_agent_configuration.js",
+    "migrate:customer-accounts": "node server/src/db/migrations/006_customer_accounts.js",
+    "test": "node --test server/test/*.test.js",
+    "build": "npm run build -w client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}

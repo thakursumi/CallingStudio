@@ -1,0 +1,1655 @@
+[
+  {
+    "_id": "6b094bd566abcde75dd9f1eb",
+    "summaryId": "sum-d180b889",
+    "callId": "samvaad-36007fff-7",
+    "interactionId": "20261127/0a76139a-14:50:24-aw1c5908",
+    "customerId": "cust-7ccc0c1b",
+    "leadId": "lead-b36d8904",
+    "transcript": "AI Agent: Namaste! PR Sparkz mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?\nCustomer: मुझे डिजिटल मार्केटिंग की सर्विसेस चाहिए।\nAI Agent: जी, बिल्कुल। हम इसमें आपकी पूरी help कर सकते हैं। वैसे, क्या आप मुझे अपने business या brand का नाम बता सकते हैं?\nCustomer: ऑलमोस्ट डन।\nAI Agent: अच्छा, ऑलमोस्ट डन। काफी interesting नाम है। वैसे, क्या आपकी brand की अभी कोई website या social media presence है, या फिर हम एकदम zero से start करेंगे?\nCustomer: नहीं, अभी नहीं है।\nAI Agent: जी, कोई बात नहीं। हम इसे zero से start करके एक बढ़िया brand build कर सकते हैं। आपकी requirements के हिसाब से हमारे senior strategist आपसे बात करेंगे और एक tailored proposal share करेंगे। क्या मैं आपका शुभ नाम जान सकती हूँ?\nCustomer: श्योर।\nAI Agent: जी, तो आपका नाम क्या है?\nCustomer: चौर्य।\nAI Agent: धन्यवाद चौर्य जी। अब आप बस यह बता दीजिए कि हमारे senior strategist आपको callback करने के लिए कौन सा time prefer करेंगे?\nCustomer: आज शाम को।\nAI Agent: जी, बिल्कुल। आज शाम को हमारे senior strategist आपसे connect कर लेंगे। आपसे बात करके बहुत अच्छा लगा। धन्यवाद!",
+    "transcriptTurns": [
+      {
+        "speaker": "assistant",
+        "text": "Namaste! PR Sparkz mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?",
+        "timestamp": "2026-11-27T09:20:24.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "मुझे डिजिटल मार्केटिंग की सर्विसेस चाहिए।",
+        "timestamp": "2026-11-27T09:20:24.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "जी, बिल्कुल। हम इसमें आपकी पूरी help कर सकते हैं। वैसे, क्या आप मुझे अपने business या brand का नाम बता सकते हैं?",
+        "timestamp": "2026-11-27T09:20:24.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "ऑलमोस्ट डन।",
+        "timestamp": "2026-11-27T09:20:24.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "अच्छा, ऑलमोस्ट डन। काफी interesting नाम है। वैसे, क्या आपकी brand की अभी कोई website या social media presence है, या फिर हम एकदम zero से start करेंगे?",
+        "timestamp": "2026-11-27T09:20:24.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "नहीं, अभी नहीं है।",
+        "timestamp": "2026-11-27T09:20:24.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "जी, कोई बात नहीं। हम इसे zero से start करके एक बढ़िया brand build कर सकते हैं। आपकी requirements के हिसाब से हमारे senior strategist आपसे बात करेंगे और एक tailored proposal share करेंगे। क्या मैं आपका शुभ नाम जान सकती हूँ?",
+        "timestamp": "2026-11-27T09:20:24.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "श्योर।",
+        "timestamp": "2026-11-27T09:20:24.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "जी, तो आपका नाम क्या है?",
+        "timestamp": "2026-11-27T09:20:24.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "चौर्य।",
+        "timestamp": "2026-11-27T09:20:24.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "धन्यवाद चौर्य जी। अब आप बस यह बता दीजिए कि हमारे senior strategist आपको callback करने के लिए कौन सा time prefer करेंगे?",
+        "timestamp": "2026-11-27T09:20:24.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "आज शाम को।",
+        "timestamp": "2026-11-27T09:20:24.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "जी, बिल्कुल। आज शाम को हमारे senior strategist आपसे connect कर लेंगे। आपसे बात करके बहुत अच्छा लगा। धन्यवाद!",
+        "timestamp": "2026-11-27T09:20:24.000Z",
+        "language": ""
+      }
+    ],
+    "transcriptStatus": "available",
+    "summaryText": "The transcript is incomplete and lacks substance regarding real estate. The customer inquired about digital marketing services for their almost-done brand, which has no website or social media presence yet. The agent scheduled a callback with a senior strategist for today evening. No real estate details were discussed.",
+    "originalAiOutput": {
+      "summaryText": "The transcript is incomplete and lacks substance regarding real estate. The customer inquired about digital marketing services for their almost-done brand, which has no website or social media presence yet. The agent scheduled a callback with a senior strategist for today evening. No real estate details were discussed.",
+      "interestLevel": "WARM",
+      "sentiment": "Neutral",
+      "callOutcome": "Callback scheduled",
+      "objections": [],
+      "nextActions": [
+        "Senior strategist to call the customer back today evening."
+      ],
+      "pendingTeamActions": [
+        "Schedule sales executive callback (आज शाम को)",
+        "Assign senior advisor for human executive follow-up",
+        "Senior strategist to call the customer back today evening."
+      ],
+      "structuredLeadData": {
+        "customer": {
+          "customerName": "चौर्य",
+          "phone": "+917217841790",
+          "customerLocation": null,
+          "existingOrNewCustomer": "unknown",
+          "preferredLanguage": null
+        },
+        "property": {
+          "propertyType": null,
+          "preferredPropertyLocation": null,
+          "requiredPlotSize": null,
+          "buyingPurpose": "not_discussed",
+          "budgetMin": null,
+          "budgetMax": null,
+          "budgetCurrency": null,
+          "budgetText": null,
+          "rateQuoted": null,
+          "rateUnit": null,
+          "rateSource": null,
+          "purchaseTimeline": null,
+          "referralSource": null,
+          "referredBy": null,
+          "propertyReferenceId": null,
+          "amenitiesOrFeaturesRequested": []
+        },
+        "sales": {
+          "interestLevel": "WARM",
+          "sentiment": "Neutral",
+          "objections": [],
+          "questionsAsked": [],
+          "siteVisitRequested": false,
+          "preferredSiteVisitDateTime": null,
+          "siteVisitConfirmed": false,
+          "callbackRequested": true,
+          "preferredCallbackDateTime": "आज शाम को",
+          "whatsappConsent": false,
+          "brochureRequested": false,
+          "humanExecutiveRequested": true,
+          "doNotCall": false,
+          "callOutcome": "Callback scheduled",
+          "nextActions": [
+            "Senior strategist to call the customer back today evening."
+          ],
+          "pendingTeamActions": [
+            "Schedule sales executive callback (आज शाम को)",
+            "Assign senior advisor for human executive follow-up",
+            "Senior strategist to call the customer back today evening."
+          ]
+        }
+      }
+    },
+    "structuredLeadData": {
+      "customer": {
+        "customerName": "चौर्य",
+        "phone": "+917217841790",
+        "customerLocation": null,
+        "existingOrNewCustomer": "unknown",
+        "preferredLanguage": null
+      },
+      "property": {
+        "propertyType": null,
+        "preferredPropertyLocation": null,
+        "requiredPlotSize": null,
+        "buyingPurpose": "not_discussed",
+        "budgetMin": null,
+        "budgetMax": null,
+        "budgetCurrency": null,
+        "budgetText": null,
+        "rateQuoted": null,
+        "rateUnit": null,
+        "rateSource": null,
+        "purchaseTimeline": null,
+        "referralSource": null,
+        "referredBy": null,
+        "propertyReferenceId": null,
+        "amenitiesOrFeaturesRequested": []
+      },
+      "sales": {
+        "interestLevel": "WARM",
+        "sentiment": "Neutral",
+        "objections": [],
+        "questionsAsked": [],
+        "siteVisitRequested": false,
+        "preferredSiteVisitDateTime": null,
+        "siteVisitConfirmed": false,
+        "callbackRequested": true,
+        "preferredCallbackDateTime": "आज शाम को",
+        "whatsappConsent": false,
+        "brochureRequested": false,
+        "humanExecutiveRequested": true,
+        "doNotCall": false,
+        "callOutcome": "Callback scheduled",
+        "nextActions": [
+          "Senior strategist to call the customer back today evening."
+        ],
+        "pendingTeamActions": [
+          "Schedule sales executive callback (आज शाम को)",
+          "Assign senior advisor for human executive follow-up",
+          "Senior strategist to call the customer back today evening."
+        ]
+      }
+    },
+    "correctionHistory": [],
+    "adminEdited": false,
+    "interestLevel": "WARM",
+    "sentiment": "Neutral",
+    "callOutcome": "Callback scheduled",
+    "objections": [],
+    "questionsAsked": [],
+    "nextActions": [
+      "Senior strategist to call the customer back today evening."
+    ],
+    "pendingTeamActions": [
+      "Schedule sales executive callback (आज शाम को)",
+      "Assign senior advisor for human executive follow-up",
+      "Senior strategist to call the customer back today evening."
+    ],
+    "analysisStatus": "Summary Ready",
+    "analysisSource": "samvaad_ai_extracted",
+    "modelVersion": "sarvam-105b-conversations",
+    "lastError": "",
+    "retryCount": 0,
+    "analyzedAt": "2026-11-27T09:22:29.718Z",
+    "isSample": false,
+    "createdAt": "2026-11-27T09:22:29.678Z",
+    "updatedAt": "2026-11-27T09:22:29.748Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b094d3d66abcde75dd9f2f0",
+    "summaryId": "sum-77c39af5",
+    "callId": "out-70152696-2",
+    "interactionId": "20261127/0a76139a-14:38:05-aw183d01",
+    "customerId": "cust-7ccc0c1b",
+    "leadId": "lead-b36d8904",
+    "transcript": "AI Agent: Namaste ji, main Vidhi, PR Sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?\nCustomer: हाँ।\nAI Agent: धन्यवाद जी। दरअसल, मैं यह जानने के लिए call कर रही थी कि क्या आप अपने business के लिए branding, website design या digital marketing जैसी services में interested हैं?",
+    "transcriptTurns": [
+      {
+        "speaker": "assistant",
+        "text": "Namaste ji, main Vidhi, PR Sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+        "timestamp": "2026-11-27T09:08:05.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "हाँ।",
+        "timestamp": "2026-11-27T09:08:05.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "धन्यवाद जी। दरअसल, मैं यह जानने के लिए call कर रही थी कि क्या आप अपने business के लिए branding, website design या digital marketing जैसी services में interested हैं?",
+        "timestamp": "2026-11-27T09:08:05.000Z",
+        "language": ""
+      }
+    ],
+    "transcriptStatus": "partial",
+    "summaryText": "Transcript is incomplete or dropped before customer shared any property requirements.",
+    "originalAiOutput": {
+      "summaryText": "Transcript is incomplete or dropped before customer shared any property requirements.",
+      "interestLevel": "UNKNOWN",
+      "sentiment": "Unavailable",
+      "callOutcome": "Transcript Unavailable / Incomplete",
+      "objections": [],
+      "nextActions": [
+        "Verify call audio/transcript availability manually before follow-up"
+      ],
+      "pendingTeamActions": [
+        "Review missing or incomplete transcript in Call Details"
+      ],
+      "structuredLeadData": {
+        "customer": {
+          "customerName": "चौर्य",
+          "phone": "+917217841790",
+          "customerLocation": null,
+          "existingOrNewCustomer": "unknown",
+          "preferredLanguage": null
+        },
+        "property": {
+          "propertyType": null,
+          "preferredPropertyLocation": null,
+          "requiredPlotSize": null,
+          "buyingPurpose": "not_discussed",
+          "budgetMin": null,
+          "budgetMax": null,
+          "budgetCurrency": null,
+          "budgetText": null,
+          "rateQuoted": null,
+          "rateUnit": null,
+          "rateSource": null,
+          "purchaseTimeline": null,
+          "referralSource": null,
+          "referredBy": null,
+          "propertyReferenceId": null,
+          "amenitiesOrFeaturesRequested": []
+        },
+        "sales": {
+          "interestLevel": "UNKNOWN",
+          "sentiment": "Unavailable",
+          "objections": [],
+          "questionsAsked": [],
+          "siteVisitRequested": false,
+          "preferredSiteVisitDateTime": null,
+          "siteVisitConfirmed": false,
+          "callbackRequested": false,
+          "preferredCallbackDateTime": null,
+          "whatsappConsent": false,
+          "brochureRequested": false,
+          "humanExecutiveRequested": false,
+          "doNotCall": false,
+          "callOutcome": "Transcript Unavailable / Incomplete",
+          "nextActions": [
+            "Verify call audio/transcript availability manually before follow-up"
+          ],
+          "pendingTeamActions": [
+            "Review missing or incomplete transcript in Call Details"
+          ]
+        }
+      }
+    },
+    "structuredLeadData": {
+      "customer": {
+        "customerName": "चौर्य",
+        "phone": "+917217841790",
+        "customerLocation": null,
+        "existingOrNewCustomer": "unknown",
+        "preferredLanguage": null
+      },
+      "property": {
+        "propertyType": null,
+        "preferredPropertyLocation": null,
+        "requiredPlotSize": null,
+        "buyingPurpose": "not_discussed",
+        "budgetMin": null,
+        "budgetMax": null,
+        "budgetCurrency": null,
+        "budgetText": null,
+        "rateQuoted": null,
+        "rateUnit": null,
+        "rateSource": null,
+        "purchaseTimeline": null,
+        "referralSource": null,
+        "referredBy": null,
+        "propertyReferenceId": null,
+        "amenitiesOrFeaturesRequested": []
+      },
+      "sales": {
+        "interestLevel": "UNKNOWN",
+        "sentiment": "Unavailable",
+        "objections": [],
+        "questionsAsked": [],
+        "siteVisitRequested": false,
+        "preferredSiteVisitDateTime": null,
+        "siteVisitConfirmed": false,
+        "callbackRequested": false,
+        "preferredCallbackDateTime": null,
+        "whatsappConsent": false,
+        "brochureRequested": false,
+        "humanExecutiveRequested": false,
+        "doNotCall": false,
+        "callOutcome": "Transcript Unavailable / Incomplete",
+        "nextActions": [
+          "Verify call audio/transcript availability manually before follow-up"
+        ],
+        "pendingTeamActions": [
+          "Review missing or incomplete transcript in Call Details"
+        ]
+      }
+    },
+    "correctionHistory": [],
+    "adminEdited": false,
+    "interestLevel": "UNKNOWN",
+    "sentiment": "Unavailable",
+    "callOutcome": "Transcript Unavailable / Incomplete",
+    "objections": [],
+    "questionsAsked": [],
+    "nextActions": [
+      "Verify call audio/transcript availability manually before follow-up"
+    ],
+    "pendingTeamActions": [
+      "Review missing or incomplete transcript in Call Details"
+    ],
+    "analysisStatus": "Transcript Unavailable",
+    "analysisSource": "samvaad_ai_extracted",
+    "modelVersion": "none",
+    "lastError": "",
+    "retryCount": 0,
+    "analyzedAt": "2026-11-27T09:28:29.725Z",
+    "isSample": false,
+    "createdAt": "2026-11-27T09:28:29.750Z",
+    "updatedAt": "2026-11-27T09:28:29.750Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b094d4066abcde75dd9f2ff",
+    "summaryId": "sum-fd16a858",
+    "callId": "out-f81e2c14-3",
+    "interactionId": "20261127/30144248-14:39:18-aw176a0e",
+    "customerId": "cust-d5eb088a",
+    "leadId": "lead-5b3d2925",
+    "transcript": "AI Agent: Namaste ji, main Vidhi, PR Sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?\nCustomer: जल्दी से दस मिनट करिए, आपके लिए फ्री।\nAI Agent: बहुत बहुत शुक्रिया जी। दरअसल, मैं यह जानने के लिए call कर रही थी कि क्या आप अपने business के लिए branding, website design या digital marketing जैसी services में interested हैं?\nCustomer: फ्री में कर दोगे?\nAI Agent: अरे नहीं नहीं, फ्री तो नहीं होगा जी। पर देखिए, हमारी team आपके business के हिसाब से एक tailored proposal तैयार कर सकती है। वैसे, आपके business या brand का नाम क्या है?\nCustomer: रूम में चाटे।\nAI Agent: क्षमा कीजिएगा, मैं ठीक से समझ नहीं पाई। क्या आप अपने business या brand का नाम फिर से बता सकते हैं?\nCustomer: धूम मचाली बिरादर।\nAI Agent: अच्छा, धूम मचाली बिरादर। काफी interesting नाम है जी। वैसे, क्या आपकी कोई website या social media presence पहले से है, या आप एकदम zero से start करना चाहते हैं?\nCustomer: खुद से सर्च कर लें।\nAI Agent: जी, मैं search कर लूँगी। पर अगर आप बता देंगे तो मुझे सही जानकारी मिल जाएगी। वैसे, क्या मैं आपकी call हमारे senior strategist से connect कर दूँ? वो आपसे बात करके एक बढ़िया proposal share कर देंगे।\nCustomer: और एक नंबर का चूकिया है, समझी?\nAI Agent: जी, मैं समझ रही हूँ। वैसे, मैं चाहती हूँ कि हमारी team के senior strategist आपसे बात करें और आपके business के लिए एक सही plan suggest करें। क्या मैं आपके लिए एक callback arrange कर दूँ?",
+    "transcriptTurns": [
+      {
+        "speaker": "assistant",
+        "text": "Namaste ji, main Vidhi, PR Sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+        "timestamp": "2026-11-27T09:09:18.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "जल्दी से दस मिनट करिए, आपके लिए फ्री।",
+        "timestamp": "2026-11-27T09:09:18.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "बहुत बहुत शुक्रिया जी। दरअसल, मैं यह जानने के लिए call कर रही थी कि क्या आप अपने business के लिए branding, website design या digital marketing जैसी services में interested हैं?",
+        "timestamp": "2026-11-27T09:09:18.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "फ्री में कर दोगे?",
+        "timestamp": "2026-11-27T09:09:18.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "अरे नहीं नहीं, फ्री तो नहीं होगा जी। पर देखिए, हमारी team आपके business के हिसाब से एक tailored proposal तैयार कर सकती है। वैसे, आपके business या brand का नाम क्या है?",
+        "timestamp": "2026-11-27T09:09:18.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "रूम में चाटे।",
+        "timestamp": "2026-11-27T09:09:18.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "क्षमा कीजिएगा, मैं ठीक से समझ नहीं पाई। क्या आप अपने business या brand का नाम फिर से बता सकते हैं?",
+        "timestamp": "2026-11-27T09:09:18.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "धूम मचाली बिरादर।",
+        "timestamp": "2026-11-27T09:09:18.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "अच्छा, धूम मचाली बिरादर। काफी interesting नाम है जी। वैसे, क्या आपकी कोई website या social media presence पहले से है, या आप एकदम zero से start करना चाहते हैं?",
+        "timestamp": "2026-11-27T09:09:18.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "खुद से सर्च कर लें।",
+        "timestamp": "2026-11-27T09:09:18.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "जी, मैं search कर लूँगी। पर अगर आप बता देंगे तो मुझे सही जानकारी मिल जाएगी। वैसे, क्या मैं आपकी call हमारे senior strategist से connect कर दूँ? वो आपसे बात करके एक बढ़िया proposal share कर देंगे।",
+        "timestamp": "2026-11-27T09:09:18.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "और एक नंबर का चूकिया है, समझी?",
+        "timestamp": "2026-11-27T09:09:18.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "जी, मैं समझ रही हूँ। वैसे, मैं चाहती हूँ कि हमारी team के senior strategist आपसे बात करें और आपके business के लिए एक सही plan suggest करें। क्या मैं आपके लिए एक callback arrange कर दूँ?",
+        "timestamp": "2026-11-27T09:09:18.000Z",
+        "language": ""
+      }
+    ],
+    "transcriptStatus": "available",
+    "summaryText": "The transcript is incomplete and lacks substance for real estate sales. The AI agent from PR Sparkz called the customer to offer branding, website design, or digital marketing services for their business. The customer mentioned their business name as 'धूम मचाली बिरादर' and asked if the services would be free. The agent clarified they are not free and offered to arrange a callback with a senior strategist. No real estate-related information was discussed.",
+    "originalAiOutput": {
+      "summaryText": "The transcript is incomplete and lacks substance for real estate sales. The AI agent from PR Sparkz called the customer to offer branding, website design, or digital marketing services for their business. The customer mentioned their business name as 'धूम मचाली बिरादर' and asked if the services would be free. The agent clarified they are not free and offered to arrange a callback with a senior strategist. No real estate-related information was discussed.",
+      "interestLevel": "COLD",
+      "sentiment": "Unavailable",
+      "callOutcome": "Low / Future Interest",
+      "objections": [],
+      "nextActions": [
+        "Human review"
+      ],
+      "pendingTeamActions": [],
+      "structuredLeadData": {
+        "customer": {
+          "customerName": null,
+          "phone": "+919267970341",
+          "customerLocation": null,
+          "existingOrNewCustomer": "unknown",
+          "preferredLanguage": null
+        },
+        "property": {
+          "propertyType": null,
+          "preferredPropertyLocation": null,
+          "requiredPlotSize": null,
+          "buyingPurpose": "not_discussed",
+          "budgetMin": null,
+          "budgetMax": null,
+          "budgetCurrency": null,
+          "budgetText": null,
+          "rateQuoted": null,
+          "rateUnit": null,
+          "rateSource": null,
+          "purchaseTimeline": null,
+          "referralSource": null,
+          "referredBy": null,
+          "propertyReferenceId": null,
+          "amenitiesOrFeaturesRequested": []
+        },
+        "sales": {
+          "interestLevel": "COLD",
+          "sentiment": "Unavailable",
+          "objections": [],
+          "questionsAsked": [],
+          "siteVisitRequested": false,
+          "preferredSiteVisitDateTime": null,
+          "siteVisitConfirmed": false,
+          "callbackRequested": false,
+          "preferredCallbackDateTime": null,
+          "whatsappConsent": false,
+          "brochureRequested": false,
+          "humanExecutiveRequested": false,
+          "doNotCall": false,
+          "callOutcome": "Low / Future Interest",
+          "nextActions": [
+            "Human review"
+          ],
+          "pendingTeamActions": []
+        }
+      }
+    },
+    "structuredLeadData": {
+      "customer": {
+        "customerName": null,
+        "phone": "+919267970341",
+        "customerLocation": null,
+        "existingOrNewCustomer": "unknown",
+        "preferredLanguage": null
+      },
+      "property": {
+        "propertyType": null,
+        "preferredPropertyLocation": null,
+        "requiredPlotSize": null,
+        "buyingPurpose": "not_discussed",
+        "budgetMin": null,
+        "budgetMax": null,
+        "budgetCurrency": null,
+        "budgetText": null,
+        "rateQuoted": null,
+        "rateUnit": null,
+        "rateSource": null,
+        "purchaseTimeline": null,
+        "referralSource": null,
+        "referredBy": null,
+        "propertyReferenceId": null,
+        "amenitiesOrFeaturesRequested": []
+      },
+      "sales": {
+        "interestLevel": "COLD",
+        "sentiment": "Unavailable",
+        "objections": [],
+        "questionsAsked": [],
+        "siteVisitRequested": false,
+        "preferredSiteVisitDateTime": null,
+        "siteVisitConfirmed": false,
+        "callbackRequested": false,
+        "preferredCallbackDateTime": null,
+        "whatsappConsent": false,
+        "brochureRequested": false,
+        "humanExecutiveRequested": false,
+        "doNotCall": false,
+        "callOutcome": "Low / Future Interest",
+        "nextActions": [
+          "Human review"
+        ],
+        "pendingTeamActions": []
+      }
+    },
+    "correctionHistory": [],
+    "adminEdited": false,
+    "interestLevel": "COLD",
+    "sentiment": "Unavailable",
+    "callOutcome": "Low / Future Interest",
+    "objections": [],
+    "questionsAsked": [],
+    "nextActions": [
+      "Human review"
+    ],
+    "pendingTeamActions": [],
+    "analysisStatus": "Summary Ready",
+    "analysisSource": "samvaad_ai_extracted",
+    "modelVersion": "sarvam-105b-conversations",
+    "lastError": "",
+    "retryCount": 0,
+    "analyzedAt": "2026-11-27T09:28:32.831Z",
+    "isSample": false,
+    "createdAt": "2026-11-27T09:28:32.801Z",
+    "updatedAt": "2026-11-27T09:28:32.858Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b094d4366abcde75dd9f312",
+    "summaryId": "sum-8132d99f",
+    "callId": "out-0368d938-7",
+    "interactionId": "20261127/0a76139a-14:45:22-aw106603",
+    "customerId": "cust-7ccc0c1b",
+    "leadId": "lead-b36d8904",
+    "transcript": "AI Agent: Namaste ji, main Vidhi, PR Sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?\nCustomer: हाँ।\nAI Agent: धन्यवाद जी। दरअसल, मैं यह जानने के लिए call कर रही थी कि क्या आप अपने business के लिए branding, website design या digital marketing जैसी services में interested हैं?",
+    "transcriptTurns": [
+      {
+        "speaker": "assistant",
+        "text": "Namaste ji, main Vidhi, PR Sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+        "timestamp": "2026-11-27T09:15:22.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "हाँ।",
+        "timestamp": "2026-11-27T09:15:22.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "धन्यवाद जी। दरअसल, मैं यह जानने के लिए call कर रही थी कि क्या आप अपने business के लिए branding, website design या digital marketing जैसी services में interested हैं?",
+        "timestamp": "2026-11-27T09:15:22.000Z",
+        "language": ""
+      }
+    ],
+    "transcriptStatus": "partial",
+    "summaryText": "Transcript is incomplete or dropped before customer shared any property requirements.",
+    "originalAiOutput": {
+      "summaryText": "Transcript is incomplete or dropped before customer shared any property requirements.",
+      "interestLevel": "UNKNOWN",
+      "sentiment": "Unavailable",
+      "callOutcome": "Transcript Unavailable / Incomplete",
+      "objections": [],
+      "nextActions": [
+        "Verify call audio/transcript availability manually before follow-up"
+      ],
+      "pendingTeamActions": [
+        "Review missing or incomplete transcript in Call Details"
+      ],
+      "structuredLeadData": {
+        "customer": {
+          "customerName": "चौर्य",
+          "phone": "+917217841790",
+          "customerLocation": null,
+          "existingOrNewCustomer": "unknown",
+          "preferredLanguage": null
+        },
+        "property": {
+          "propertyType": null,
+          "preferredPropertyLocation": null,
+          "requiredPlotSize": null,
+          "buyingPurpose": "not_discussed",
+          "budgetMin": null,
+          "budgetMax": null,
+          "budgetCurrency": null,
+          "budgetText": null,
+          "rateQuoted": null,
+          "rateUnit": null,
+          "rateSource": null,
+          "purchaseTimeline": null,
+          "referralSource": null,
+          "referredBy": null,
+          "propertyReferenceId": null,
+          "amenitiesOrFeaturesRequested": []
+        },
+        "sales": {
+          "interestLevel": "UNKNOWN",
+          "sentiment": "Unavailable",
+          "objections": [],
+          "questionsAsked": [],
+          "siteVisitRequested": false,
+          "preferredSiteVisitDateTime": null,
+          "siteVisitConfirmed": false,
+          "callbackRequested": false,
+          "preferredCallbackDateTime": null,
+          "whatsappConsent": false,
+          "brochureRequested": false,
+          "humanExecutiveRequested": false,
+          "doNotCall": false,
+          "callOutcome": "Transcript Unavailable / Incomplete",
+          "nextActions": [
+            "Verify call audio/transcript availability manually before follow-up"
+          ],
+          "pendingTeamActions": [
+            "Review missing or incomplete transcript in Call Details"
+          ]
+        }
+      }
+    },
+    "structuredLeadData": {
+      "customer": {
+        "customerName": "चौर्य",
+        "phone": "+917217841790",
+        "customerLocation": null,
+        "existingOrNewCustomer": "unknown",
+        "preferredLanguage": null
+      },
+      "property": {
+        "propertyType": null,
+        "preferredPropertyLocation": null,
+        "requiredPlotSize": null,
+        "buyingPurpose": "not_discussed",
+        "budgetMin": null,
+        "budgetMax": null,
+        "budgetCurrency": null,
+        "budgetText": null,
+        "rateQuoted": null,
+        "rateUnit": null,
+        "rateSource": null,
+        "purchaseTimeline": null,
+        "referralSource": null,
+        "referredBy": null,
+        "propertyReferenceId": null,
+        "amenitiesOrFeaturesRequested": []
+      },
+      "sales": {
+        "interestLevel": "UNKNOWN",
+        "sentiment": "Unavailable",
+        "objections": [],
+        "questionsAsked": [],
+        "siteVisitRequested": false,
+        "preferredSiteVisitDateTime": null,
+        "siteVisitConfirmed": false,
+        "callbackRequested": false,
+        "preferredCallbackDateTime": null,
+        "whatsappConsent": false,
+        "brochureRequested": false,
+        "humanExecutiveRequested": false,
+        "doNotCall": false,
+        "callOutcome": "Transcript Unavailable / Incomplete",
+        "nextActions": [
+          "Verify call audio/transcript availability manually before follow-up"
+        ],
+        "pendingTeamActions": [
+          "Review missing or incomplete transcript in Call Details"
+        ]
+      }
+    },
+    "correctionHistory": [],
+    "adminEdited": false,
+    "interestLevel": "UNKNOWN",
+    "sentiment": "Unavailable",
+    "callOutcome": "Transcript Unavailable / Incomplete",
+    "objections": [],
+    "questionsAsked": [],
+    "nextActions": [
+      "Verify call audio/transcript availability manually before follow-up"
+    ],
+    "pendingTeamActions": [
+      "Review missing or incomplete transcript in Call Details"
+    ],
+    "analysisStatus": "Transcript Unavailable",
+    "analysisSource": "samvaad_ai_extracted",
+    "modelVersion": "none",
+    "lastError": "",
+    "retryCount": 0,
+    "analyzedAt": "2026-11-27T09:28:35.708Z",
+    "isSample": false,
+    "createdAt": "2026-11-27T09:28:35.732Z",
+    "updatedAt": "2026-11-27T09:28:35.732Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b0953cf66abcde75dd9f4ab",
+    "summaryId": "sum-d97935c3",
+    "callId": "samvaad-a842aef9-4",
+    "interactionId": "20261127/0a76139a-15:24:33-aw1da7fb",
+    "customerId": "cust-7ccc0c1b",
+    "leadId": "lead-b36d8904",
+    "transcript": "AI Agent: Namaste! Sumit mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?",
+    "transcriptTurns": [
+      {
+        "speaker": "assistant",
+        "text": "Namaste! Sumit mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?",
+        "timestamp": "2026-11-27T09:54:33.000Z",
+        "language": ""
+      }
+    ],
+    "transcriptStatus": "partial",
+    "summaryText": "Transcript is incomplete or dropped before customer shared any property requirements.",
+    "originalAiOutput": {
+      "summaryText": "Transcript is incomplete or dropped before customer shared any property requirements.",
+      "interestLevel": "UNKNOWN",
+      "sentiment": "Unavailable",
+      "callOutcome": "Transcript Unavailable / Incomplete",
+      "objections": [],
+      "nextActions": [
+        "Verify call audio/transcript availability manually before follow-up"
+      ],
+      "pendingTeamActions": [
+        "Review missing or incomplete transcript in Call Details"
+      ],
+      "structuredLeadData": {
+        "customer": {
+          "customerName": "चौर्य",
+          "phone": "+917217841790",
+          "customerLocation": null,
+          "existingOrNewCustomer": "unknown",
+          "preferredLanguage": null
+        },
+        "property": {
+          "propertyType": null,
+          "preferredPropertyLocation": null,
+          "requiredPlotSize": null,
+          "buyingPurpose": "not_discussed",
+          "budgetMin": null,
+          "budgetMax": null,
+          "budgetCurrency": null,
+          "budgetText": null,
+          "rateQuoted": null,
+          "rateUnit": null,
+          "rateSource": null,
+          "purchaseTimeline": null,
+          "referralSource": null,
+          "referredBy": null,
+          "propertyReferenceId": null,
+          "amenitiesOrFeaturesRequested": []
+        },
+        "sales": {
+          "interestLevel": "UNKNOWN",
+          "sentiment": "Unavailable",
+          "objections": [],
+          "questionsAsked": [],
+          "siteVisitRequested": false,
+          "preferredSiteVisitDateTime": null,
+          "siteVisitConfirmed": false,
+          "callbackRequested": false,
+          "preferredCallbackDateTime": null,
+          "whatsappConsent": false,
+          "brochureRequested": false,
+          "humanExecutiveRequested": false,
+          "doNotCall": false,
+          "callOutcome": "Transcript Unavailable / Incomplete",
+          "nextActions": [
+            "Verify call audio/transcript availability manually before follow-up"
+          ],
+          "pendingTeamActions": [
+            "Review missing or incomplete transcript in Call Details"
+          ]
+        }
+      }
+    },
+    "structuredLeadData": {
+      "customer": {
+        "customerName": "चौर्य",
+        "phone": "+917217841790",
+        "customerLocation": null,
+        "existingOrNewCustomer": "unknown",
+        "preferredLanguage": null
+      },
+      "property": {
+        "propertyType": null,
+        "preferredPropertyLocation": null,
+        "requiredPlotSize": null,
+        "buyingPurpose": "not_discussed",
+        "budgetMin": null,
+        "budgetMax": null,
+        "budgetCurrency": null,
+        "budgetText": null,
+        "rateQuoted": null,
+        "rateUnit": null,
+        "rateSource": null,
+        "purchaseTimeline": null,
+        "referralSource": null,
+        "referredBy": null,
+        "propertyReferenceId": null,
+        "amenitiesOrFeaturesRequested": []
+      },
+      "sales": {
+        "interestLevel": "UNKNOWN",
+        "sentiment": "Unavailable",
+        "objections": [],
+        "questionsAsked": [],
+        "siteVisitRequested": false,
+        "preferredSiteVisitDateTime": null,
+        "siteVisitConfirmed": false,
+        "callbackRequested": false,
+        "preferredCallbackDateTime": null,
+        "whatsappConsent": false,
+        "brochureRequested": false,
+        "humanExecutiveRequested": false,
+        "doNotCall": false,
+        "callOutcome": "Transcript Unavailable / Incomplete",
+        "nextActions": [
+          "Verify call audio/transcript availability manually before follow-up"
+        ],
+        "pendingTeamActions": [
+          "Review missing or incomplete transcript in Call Details"
+        ]
+      }
+    },
+    "correctionHistory": [],
+    "adminEdited": false,
+    "interestLevel": "UNKNOWN",
+    "sentiment": "Unavailable",
+    "callOutcome": "Transcript Unavailable / Incomplete",
+    "objections": [],
+    "questionsAsked": [],
+    "nextActions": [
+      "Verify call audio/transcript availability manually before follow-up"
+    ],
+    "pendingTeamActions": [
+      "Review missing or incomplete transcript in Call Details"
+    ],
+    "analysisStatus": "Transcript Unavailable",
+    "analysisSource": "samvaad_ai_extracted",
+    "modelVersion": "none",
+    "lastError": "",
+    "retryCount": 0,
+    "analyzedAt": "2026-11-27T09:56:31.688Z",
+    "isSample": false,
+    "createdAt": "2026-11-27T09:56:31.712Z",
+    "updatedAt": "2026-11-27T09:56:31.712Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b09548966abcde75dd9f4d9",
+    "summaryId": "sum-48b51a55",
+    "callId": "samvaad-63af0484-d",
+    "interactionId": "20261127/30144248-15:28:20-aw1a610f",
+    "customerId": "cust-d5eb088a",
+    "leadId": "lead-5b3d2925",
+    "transcript": "AI Agent: Namaste! Sumit mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?",
+    "transcriptTurns": [
+      {
+        "speaker": "assistant",
+        "text": "Namaste! Sumit mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?",
+        "timestamp": "2026-11-27T09:58:20.000Z",
+        "language": ""
+      }
+    ],
+    "transcriptStatus": "partial",
+    "summaryText": "Transcript is incomplete or dropped before customer shared any property requirements.",
+    "originalAiOutput": {
+      "summaryText": "Transcript is incomplete or dropped before customer shared any property requirements.",
+      "interestLevel": "UNKNOWN",
+      "sentiment": "Unavailable",
+      "callOutcome": "Transcript Unavailable / Incomplete",
+      "objections": [],
+      "nextActions": [
+        "Verify call audio/transcript availability manually before follow-up"
+      ],
+      "pendingTeamActions": [
+        "Review missing or incomplete transcript in Call Details"
+      ],
+      "structuredLeadData": {
+        "customer": {
+          "customerName": null,
+          "phone": "+919267970341",
+          "customerLocation": null,
+          "existingOrNewCustomer": "unknown",
+          "preferredLanguage": null
+        },
+        "property": {
+          "propertyType": null,
+          "preferredPropertyLocation": null,
+          "requiredPlotSize": null,
+          "buyingPurpose": "not_discussed",
+          "budgetMin": null,
+          "budgetMax": null,
+          "budgetCurrency": null,
+          "budgetText": null,
+          "rateQuoted": null,
+          "rateUnit": null,
+          "rateSource": null,
+          "purchaseTimeline": null,
+          "referralSource": null,
+          "referredBy": null,
+          "propertyReferenceId": null,
+          "amenitiesOrFeaturesRequested": []
+        },
+        "sales": {
+          "interestLevel": "UNKNOWN",
+          "sentiment": "Unavailable",
+          "objections": [],
+          "questionsAsked": [],
+          "siteVisitRequested": false,
+          "preferredSiteVisitDateTime": null,
+          "siteVisitConfirmed": false,
+          "callbackRequested": false,
+          "preferredCallbackDateTime": null,
+          "whatsappConsent": false,
+          "brochureRequested": false,
+          "humanExecutiveRequested": false,
+          "doNotCall": false,
+          "callOutcome": "Transcript Unavailable / Incomplete",
+          "nextActions": [
+            "Verify call audio/transcript availability manually before follow-up"
+          ],
+          "pendingTeamActions": [
+            "Review missing or incomplete transcript in Call Details"
+          ]
+        }
+      }
+    },
+    "structuredLeadData": {
+      "customer": {
+        "customerName": null,
+        "phone": "+919267970341",
+        "customerLocation": null,
+        "existingOrNewCustomer": "unknown",
+        "preferredLanguage": null
+      },
+      "property": {
+        "propertyType": null,
+        "preferredPropertyLocation": null,
+        "requiredPlotSize": null,
+        "buyingPurpose": "not_discussed",
+        "budgetMin": null,
+        "budgetMax": null,
+        "budgetCurrency": null,
+        "budgetText": null,
+        "rateQuoted": null,
+        "rateUnit": null,
+        "rateSource": null,
+        "purchaseTimeline": null,
+        "referralSource": null,
+        "referredBy": null,
+        "propertyReferenceId": null,
+        "amenitiesOrFeaturesRequested": []
+      },
+      "sales": {
+        "interestLevel": "UNKNOWN",
+        "sentiment": "Unavailable",
+        "objections": [],
+        "questionsAsked": [],
+        "siteVisitRequested": false,
+        "preferredSiteVisitDateTime": null,
+        "siteVisitConfirmed": false,
+        "callbackRequested": false,
+        "preferredCallbackDateTime": null,
+        "whatsappConsent": false,
+        "brochureRequested": false,
+        "humanExecutiveRequested": false,
+        "doNotCall": false,
+        "callOutcome": "Transcript Unavailable / Incomplete",
+        "nextActions": [
+          "Verify call audio/transcript availability manually before follow-up"
+        ],
+        "pendingTeamActions": [
+          "Review missing or incomplete transcript in Call Details"
+        ]
+      }
+    },
+    "correctionHistory": [],
+    "adminEdited": false,
+    "interestLevel": "UNKNOWN",
+    "sentiment": "Unavailable",
+    "callOutcome": "Transcript Unavailable / Incomplete",
+    "objections": [],
+    "questionsAsked": [],
+    "nextActions": [
+      "Verify call audio/transcript availability manually before follow-up"
+    ],
+    "pendingTeamActions": [
+      "Review missing or incomplete transcript in Call Details"
+    ],
+    "analysisStatus": "Transcript Unavailable",
+    "analysisSource": "samvaad_ai_extracted",
+    "modelVersion": "none",
+    "lastError": "",
+    "retryCount": 0,
+    "analyzedAt": "2026-11-27T09:59:37.592Z",
+    "isSample": false,
+    "createdAt": "2026-11-27T09:59:37.615Z",
+    "updatedAt": "2026-11-27T09:59:37.615Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b0954bf66abcde75dd9f4ef",
+    "summaryId": "sum-a79e57c1",
+    "callId": "samvaad-3bddde76-a",
+    "interactionId": "20261127/0a76139a-15:30:05-aw1c9223",
+    "customerId": "cust-7ccc0c1b",
+    "leadId": "lead-b36d8904",
+    "transcript": "AI Agent: Namaste! Sumit mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?",
+    "transcriptTurns": [
+      {
+        "speaker": "assistant",
+        "text": "Namaste! Sumit mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?",
+        "timestamp": "2026-11-27T10:00:05.000Z",
+        "language": ""
+      }
+    ],
+    "transcriptStatus": "partial",
+    "summaryText": "Transcript is incomplete or dropped before customer shared any property requirements.",
+    "originalAiOutput": {
+      "summaryText": "Transcript is incomplete or dropped before customer shared any property requirements.",
+      "interestLevel": "UNKNOWN",
+      "sentiment": "Unavailable",
+      "callOutcome": "Transcript Unavailable / Incomplete",
+      "objections": [],
+      "nextActions": [
+        "Verify call audio/transcript availability manually before follow-up"
+      ],
+      "pendingTeamActions": [
+        "Review missing or incomplete transcript in Call Details"
+      ],
+      "structuredLeadData": {
+        "customer": {
+          "customerName": "चौर्य",
+          "phone": "+917217841790",
+          "customerLocation": null,
+          "existingOrNewCustomer": "unknown",
+          "preferredLanguage": null
+        },
+        "property": {
+          "propertyType": null,
+          "preferredPropertyLocation": null,
+          "requiredPlotSize": null,
+          "buyingPurpose": "not_discussed",
+          "budgetMin": null,
+          "budgetMax": null,
+          "budgetCurrency": null,
+          "budgetText": null,
+          "rateQuoted": null,
+          "rateUnit": null,
+          "rateSource": null,
+          "purchaseTimeline": null,
+          "referralSource": null,
+          "referredBy": null,
+          "propertyReferenceId": null,
+          "amenitiesOrFeaturesRequested": []
+        },
+        "sales": {
+          "interestLevel": "UNKNOWN",
+          "sentiment": "Unavailable",
+          "objections": [],
+          "questionsAsked": [],
+          "siteVisitRequested": false,
+          "preferredSiteVisitDateTime": null,
+          "siteVisitConfirmed": false,
+          "callbackRequested": false,
+          "preferredCallbackDateTime": null,
+          "whatsappConsent": false,
+          "brochureRequested": false,
+          "humanExecutiveRequested": false,
+          "doNotCall": false,
+          "callOutcome": "Transcript Unavailable / Incomplete",
+          "nextActions": [
+            "Verify call audio/transcript availability manually before follow-up"
+          ],
+          "pendingTeamActions": [
+            "Review missing or incomplete transcript in Call Details"
+          ]
+        }
+      }
+    },
+    "structuredLeadData": {
+      "customer": {
+        "customerName": "चौर्य",
+        "phone": "+917217841790",
+        "customerLocation": null,
+        "existingOrNewCustomer": "unknown",
+        "preferredLanguage": null
+      },
+      "property": {
+        "propertyType": null,
+        "preferredPropertyLocation": null,
+        "requiredPlotSize": null,
+        "buyingPurpose": "not_discussed",
+        "budgetMin": null,
+        "budgetMax": null,
+        "budgetCurrency": null,
+        "budgetText": null,
+        "rateQuoted": null,
+        "rateUnit": null,
+        "rateSource": null,
+        "purchaseTimeline": null,
+        "referralSource": null,
+        "referredBy": null,
+        "propertyReferenceId": null,
+        "amenitiesOrFeaturesRequested": []
+      },
+      "sales": {
+        "interestLevel": "UNKNOWN",
+        "sentiment": "Unavailable",
+        "objections": [],
+        "questionsAsked": [],
+        "siteVisitRequested": false,
+        "preferredSiteVisitDateTime": null,
+        "siteVisitConfirmed": false,
+        "callbackRequested": false,
+        "preferredCallbackDateTime": null,
+        "whatsappConsent": false,
+        "brochureRequested": false,
+        "humanExecutiveRequested": false,
+        "doNotCall": false,
+        "callOutcome": "Transcript Unavailable / Incomplete",
+        "nextActions": [
+          "Verify call audio/transcript availability manually before follow-up"
+        ],
+        "pendingTeamActions": [
+          "Review missing or incomplete transcript in Call Details"
+        ]
+      }
+    },
+    "correctionHistory": [],
+    "adminEdited": false,
+    "interestLevel": "UNKNOWN",
+    "sentiment": "Unavailable",
+    "callOutcome": "Transcript Unavailable / Incomplete",
+    "objections": [],
+    "questionsAsked": [],
+    "nextActions": [
+      "Verify call audio/transcript availability manually before follow-up"
+    ],
+    "pendingTeamActions": [
+      "Review missing or incomplete transcript in Call Details"
+    ],
+    "analysisStatus": "Transcript Unavailable",
+    "analysisSource": "samvaad_ai_extracted",
+    "modelVersion": "none",
+    "lastError": "",
+    "retryCount": 0,
+    "analyzedAt": "2026-11-27T10:00:31.510Z",
+    "isSample": false,
+    "createdAt": "2026-11-27T10:00:31.535Z",
+    "updatedAt": "2026-11-27T10:00:31.535Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b0ae02b2761d05945939ad2",
+    "summaryId": "sum-a346b72d",
+    "callId": "samvaad-b80efce5-1",
+    "interactionId": "20261128/30144248-10:41:14-aw1bd1d9",
+    "customerId": "cust-d5eb088a",
+    "leadId": "lead-5b3d2925",
+    "transcript": "AI Agent: Namaste! Sumit mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?\nCustomer: और गंडू की हालचाल?\nAI Agent: देखिए, मैं यहाँ आपकी मदद के लिए हूँ। कृपया तमीज़ से बात कीजिए। बताइए, क्या मैं आपकी branding या digital marketing में कोई help कर सकती हूँ?\nCustomer: Oh.\nAI Agent: जी, बताइए। मैं आपकी किस तरह से मदद कर सकती हूँ?\nCustomer: गाली आती है गाली।\nAI Agent: जी नहीं, मैं यहाँ सिर्फ आपकी मदद के लिए हूँ। क्या आप branding या digital marketing के बारे में कुछ जानना चाहते हैं?",
+    "transcriptTurns": [
+      {
+        "speaker": "assistant",
+        "text": "Namaste! Sumit mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?",
+        "timestamp": "2026-11-28T05:11:14.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "और गंडू की हालचाल?",
+        "timestamp": "2026-11-28T05:11:14.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "देखिए, मैं यहाँ आपकी मदद के लिए हूँ। कृपया तमीज़ से बात कीजिए। बताइए, क्या मैं आपकी branding या digital marketing में कोई help कर सकती हूँ?",
+        "timestamp": "2026-11-28T05:11:14.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "Oh.",
+        "timestamp": "2026-11-28T05:11:14.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "जी, बताइए। मैं आपकी किस तरह से मदद कर सकती हूँ?",
+        "timestamp": "2026-11-28T05:11:14.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "गाली आती है गाली।",
+        "timestamp": "2026-11-28T05:11:14.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "जी नहीं, मैं यहाँ सिर्फ आपकी मदद के लिए हूँ। क्या आप branding या digital marketing के बारे में कुछ जानना चाहते हैं?",
+        "timestamp": "2026-11-28T05:11:14.000Z",
+        "language": ""
+      }
+    ],
+    "transcriptStatus": "available",
+    "summaryText": "The transcript is incomplete and lacks substance. The customer responded to the agent's greeting with an unrelated greeting, used inappropriate language, and did not discuss any real estate matters, branding, or digital marketing. The call appears to be a wrong number or non-productive interaction.",
+    "originalAiOutput": {
+      "summaryText": "The transcript is incomplete and lacks substance. The customer responded to the agent's greeting with an unrelated greeting, used inappropriate language, and did not discuss any real estate matters, branding, or digital marketing. The call appears to be a wrong number or non-productive interaction.",
+      "interestLevel": "NOT_INTERESTED",
+      "sentiment": "Unavailable",
+      "callOutcome": "Not Interested",
+      "objections": [],
+      "nextActions": [
+        "Human review"
+      ],
+      "pendingTeamActions": [],
+      "structuredLeadData": {
+        "customer": {
+          "customerName": null,
+          "phone": "+919267970341",
+          "customerLocation": null,
+          "existingOrNewCustomer": "unknown",
+          "preferredLanguage": null
+        },
+        "property": {
+          "propertyType": null,
+          "preferredPropertyLocation": null,
+          "requiredPlotSize": null,
+          "buyingPurpose": "not_discussed",
+          "budgetMin": null,
+          "budgetMax": null,
+          "budgetCurrency": null,
+          "budgetText": null,
+          "rateQuoted": null,
+          "rateUnit": null,
+          "rateSource": null,
+          "purchaseTimeline": null,
+          "referralSource": null,
+          "referredBy": null,
+          "propertyReferenceId": null,
+          "amenitiesOrFeaturesRequested": []
+        },
+        "sales": {
+          "interestLevel": "NOT_INTERESTED",
+          "sentiment": "Unavailable",
+          "objections": [],
+          "questionsAsked": [],
+          "siteVisitRequested": false,
+          "preferredSiteVisitDateTime": null,
+          "siteVisitConfirmed": false,
+          "callbackRequested": false,
+          "preferredCallbackDateTime": null,
+          "whatsappConsent": false,
+          "brochureRequested": false,
+          "humanExecutiveRequested": false,
+          "doNotCall": false,
+          "callOutcome": "Not Interested",
+          "nextActions": [
+            "Human review"
+          ],
+          "pendingTeamActions": []
+        }
+      }
+    },
+    "structuredLeadData": {
+      "customer": {
+        "customerName": null,
+        "phone": "+919267970341",
+        "customerLocation": null,
+        "existingOrNewCustomer": "unknown",
+        "preferredLanguage": null
+      },
+      "property": {
+        "propertyType": null,
+        "preferredPropertyLocation": null,
+        "requiredPlotSize": null,
+        "buyingPurpose": "not_discussed",
+        "budgetMin": null,
+        "budgetMax": null,
+        "budgetCurrency": null,
+        "budgetText": null,
+        "rateQuoted": null,
+        "rateUnit": null,
+        "rateSource": null,
+        "purchaseTimeline": null,
+        "referralSource": null,
+        "referredBy": null,
+        "propertyReferenceId": null,
+        "amenitiesOrFeaturesRequested": []
+      },
+      "sales": {
+        "interestLevel": "NOT_INTERESTED",
+        "sentiment": "Unavailable",
+        "objections": [],
+        "questionsAsked": [],
+        "siteVisitRequested": false,
+        "preferredSiteVisitDateTime": null,
+        "siteVisitConfirmed": false,
+        "callbackRequested": false,
+        "preferredCallbackDateTime": null,
+        "whatsappConsent": false,
+        "brochureRequested": false,
+        "humanExecutiveRequested": false,
+        "doNotCall": false,
+        "callOutcome": "Not Interested",
+        "nextActions": [
+          "Human review"
+        ],
+        "pendingTeamActions": []
+      }
+    },
+    "correctionHistory": [],
+    "adminEdited": false,
+    "interestLevel": "NOT_INTERESTED",
+    "sentiment": "Unavailable",
+    "callOutcome": "Not Interested",
+    "objections": [],
+    "questionsAsked": [],
+    "nextActions": [
+      "Human review"
+    ],
+    "pendingTeamActions": [],
+    "analysisStatus": "Summary Ready",
+    "analysisSource": "samvaad_ai_extracted",
+    "modelVersion": "sarvam-105b-conversations",
+    "lastError": "",
+    "retryCount": 0,
+    "analyzedAt": "2026-11-28T14:07:39.134Z",
+    "isSample": false,
+    "createdAt": "2026-11-28T14:07:39.099Z",
+    "updatedAt": "2026-11-28T14:07:39.158Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b0b16384f141e5d1905ff8d",
+    "summaryId": "sum-5ec50b83",
+    "callId": "samvaad-811a9f4b-9",
+    "interactionId": "20261128/0a76139a-23:26:28-aw1a4c65",
+    "customerId": "cust-7ccc0c1b",
+    "leadId": "lead-b36d8904",
+    "transcript": "AI Agent: Namaste! Sumit mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?\nCustomer: आप कौन सी सर्विसेज़ देते हैं?\nAI Agent: जी, हम PR Sparkz में branding, website design और digital marketing जैसी services देते हैं। इसके अलावा हम social media और PR में भी help करते हैं। वैसे, आप अपने business के लिए क्या देख रहे हैं?\nCustomer: No social media connection.\nAI Agent: अच्छा, मतलब आप social media presence बनाना चाहते हैं? क्या आप मुझे अपने business या brand का नाम बता सकते हैं?\nCustomer: API development.\nAI Agent: Hmm, actually we focus more on branding, website design, and digital marketing. We don't specifically do API development. But, since you are looking for technical work, maybe our senior strategist can guide you on how we can help with your overall digital presence. Would you like me to arrange a callback for you?\nCustomer: Yeah.\nAI Agent: Great. Could you please tell me your name and a preferred time when our team can call you back?\nCustomer: Shourya.\nAI Agent: Got it, Shourya. And what would be a good time for our senior strategist to give you a call?\nCustomer: Five PM.\nAI Agent: Perfect, five PM it is. I have noted that down for you. Thank you so much for your time, Shourya. Have a great day!",
+    "transcriptTurns": [
+      {
+        "speaker": "assistant",
+        "text": "Namaste! Sumit mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?",
+        "timestamp": "2026-11-28T17:56:28.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "आप कौन सी सर्विसेज़ देते हैं?",
+        "timestamp": "2026-11-28T17:56:28.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "जी, हम PR Sparkz में branding, website design और digital marketing जैसी services देते हैं। इसके अलावा हम social media और PR में भी help करते हैं। वैसे, आप अपने business के लिए क्या देख रहे हैं?",
+        "timestamp": "2026-11-28T17:56:28.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "No social media connection.",
+        "timestamp": "2026-11-28T17:56:28.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "अच्छा, मतलब आप social media presence बनाना चाहते हैं? क्या आप मुझे अपने business या brand का नाम बता सकते हैं?",
+        "timestamp": "2026-11-28T17:56:28.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "API development.",
+        "timestamp": "2026-11-28T17:56:28.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "Hmm, actually we focus more on branding, website design, and digital marketing. We don't specifically do API development. But, since you are looking for technical work, maybe our senior strategist can guide you on how we can help with your overall digital presence. Would you like me to arrange a callback for you?",
+        "timestamp": "2026-11-28T17:56:28.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "Yeah.",
+        "timestamp": "2026-11-28T17:56:28.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "Great. Could you please tell me your name and a preferred time when our team can call you back?",
+        "timestamp": "2026-11-28T17:56:28.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "Shourya.",
+        "timestamp": "2026-11-28T17:56:28.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "Got it, Shourya. And what would be a good time for our senior strategist to give you a call?",
+        "timestamp": "2026-11-28T17:56:28.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "user",
+        "text": "Five PM.",
+        "timestamp": "2026-11-28T17:56:28.000Z",
+        "language": ""
+      },
+      {
+        "speaker": "assistant",
+        "text": "Perfect, five PM it is. I have noted that down for you. Thank you so much for your time, Shourya. Have a great day!",
+        "timestamp": "2026-11-28T17:56:28.000Z",
+        "language": ""
+      }
+    ],
+    "transcriptStatus": "available",
+    "summaryText": "The caller inquired about services offered by PR Sparkz, specifically mentioning API development. The agent clarified that the company focuses on branding, website design, and digital marketing rather than API development, and offered to arrange a callback with a senior strategist. The caller provided the name Shourya and requested a callback at 5 PM. The transcript is incomplete for real estate sales purposes as it does not contain any real estate-related discussion, property details, budget, or location preferences.",
+    "originalAiOutput": {
+      "summaryText": "The caller inquired about services offered by PR Sparkz, specifically mentioning API development. The agent clarified that the company focuses on branding, website design, and digital marketing rather than API development, and offered to arrange a callback with a senior strategist. The caller provided the name Shourya and requested a callback at 5 PM. The transcript is incomplete for real estate sales purposes as it does not contain any real estate-related discussion, property details, budget, or location preferences.",
+      "interestLevel": "WARM",
+      "sentiment": "Neutral",
+      "callOutcome": "Callback scheduled",
+      "objections": [],
+      "nextActions": [
+        "Arrange callback with senior strategist at 5 PM"
+      ],
+      "pendingTeamActions": [
+        "Schedule sales executive callback (5 PM)",
+        "Assign senior advisor for human executive follow-up",
+        "Schedule callback with senior strategist for 5 PM"
+      ],
+      "structuredLeadData": {
+        "customer": {
+          "customerName": "Shourya",
+          "phone": "+917217841790",
+          "customerLocation": null,
+          "existingOrNewCustomer": "unknown",
+          "preferredLanguage": null
+        },
+        "property": {
+          "propertyType": null,
+          "preferredPropertyLocation": null,
+          "requiredPlotSize": null,
+          "buyingPurpose": "not_discussed",
+          "budgetMin": null,
+          "budgetMax": null,
+          "budgetCurrency": null,
+          "budgetText": null,
+          "rateQuoted": null,
+          "rateUnit": null,
+          "rateSource": null,
+          "purchaseTimeline": null,
+          "referralSource": null,
+          "referredBy": null,
+          "propertyReferenceId": null,
+          "amenitiesOrFeaturesRequested": []
+        },
+        "sales": {
+          "interestLevel": "WARM",
+          "sentiment": "Neutral",
+          "objections": [],
+          "questionsAsked": [],
+          "siteVisitRequested": false,
+          "preferredSiteVisitDateTime": null,
+          "siteVisitConfirmed": false,
+          "callbackRequested": true,
+          "preferredCallbackDateTime": "5 PM",
+          "whatsappConsent": false,
+          "brochureRequested": false,
+          "humanExecutiveRequested": true,
+          "doNotCall": false,
+          "callOutcome": "Callback scheduled",
+          "nextActions": [
+            "Arrange callback with senior strategist at 5 PM"
+          ],
+          "pendingTeamActions": [
+            "Schedule sales executive callback (5 PM)",
+            "Assign senior advisor for human executive follow-up",
+            "Schedule callback with senior strategist for 5 PM"
+          ]
+        }
+      }
+    },
+    "structuredLeadData": {
+      "customer": {
+        "customerName": "Shourya",
+        "phone": "+917217841790",
+        "customerLocation": null,
+        "existingOrNewCustomer": "unknown",
+        "preferredLanguage": null
+      },
+      "property": {
+        "propertyType": null,
+        "preferredPropertyLocation": null,
+        "requiredPlotSize": null,
+        "buyingPurpose": "not_discussed",
+        "budgetMin": null,
+        "budgetMax": null,
+        "budgetCurrency": null,
+        "budgetText": null,
+        "rateQuoted": null,
+        "rateUnit": null,
+        "rateSource": null,
+        "purchaseTimeline": null,
+        "referralSource": null,
+        "referredBy": null,
+        "propertyReferenceId": null,
+        "amenitiesOrFeaturesRequested": []
+      },
+      "sales": {
+        "interestLevel": "WARM",
+        "sentiment": "Neutral",
+        "objections": [],
+        "questionsAsked": [],
+        "siteVisitRequested": false,
+        "preferredSiteVisitDateTime": null,
+        "siteVisitConfirmed": false,
+        "callbackRequested": true,
+        "preferredCallbackDateTime": "5 PM",
+        "whatsappConsent": false,
+        "brochureRequested": false,
+        "humanExecutiveRequested": true,
+        "doNotCall": false,
+        "callOutcome": "Callback scheduled",
+        "nextActions": [
+          "Arrange callback with senior strategist at 5 PM"
+        ],
+        "pendingTeamActions": [
+          "Schedule sales executive callback (5 PM)",
+          "Assign senior advisor for human executive follow-up",
+          "Schedule callback with senior strategist for 5 PM"
+        ]
+      }
+    },
+    "correctionHistory": [],
+    "adminEdited": false,
+    "interestLevel": "WARM",
+    "sentiment": "Neutral",
+    "callOutcome": "Callback scheduled",
+    "objections": [],
+    "questionsAsked": [],
+    "nextActions": [
+      "Arrange callback with senior strategist at 5 PM"
+    ],
+    "pendingTeamActions": [
+      "Schedule sales executive callback (5 PM)",
+      "Assign senior advisor for human executive follow-up",
+      "Schedule callback with senior strategist for 5 PM"
+    ],
+    "analysisStatus": "Summary Ready",
+    "analysisSource": "samvaad_ai_extracted",
+    "modelVersion": "sarvam-105b-conversations",
+    "lastError": "",
+    "retryCount": 0,
+    "analyzedAt": "2026-11-28T17:58:16.213Z",
+    "isSample": false,
+    "createdAt": "2026-11-28T17:58:16.112Z",
+    "updatedAt": "2026-11-28T17:58:16.295Z",
+    "__v": 0
+  }
+]

@@ -1,0 +1,1161 @@
+{
+  "ok": true,
+  "appId": "Oops-We-Did-42f53e52-3eee",
+  "appVersion": 7,
+  "versionStatus": "draft",
+  "summary": {
+    "hasDetailedFields": true,
+    "appId": "Oops-We-Did-42f53e52-3eee",
+    "name": "Oops We Did It - Priya",
+    "appVersion": 7,
+    "versionStatus": "draft",
+    "language": "Hindi",
+    "supportedLanguages": [
+      "Hindi",
+      "Bengali",
+      "English",
+      "Gujarati",
+      "Kannada",
+      "Malayalam",
+      "Marathi",
+      "Odia",
+      "Punjabi",
+      "Tamil",
+      "Telugu"
+    ],
+    "voice": "01a0cf17-12bd-7de3-9df0-f607db604d52",
+    "voiceName": "",
+    "voicePace": 1.03,
+    "ttsSilenceDuration": 280,
+    "interruptionEnabled": true,
+    "vadConfig": {
+      "config_version": "1.0",
+      "primary_vad": "basic-vad",
+      "probability_modulator_config": null,
+      "speech_frame_config": {
+        "num_initial_ignored_frames": 150,
+        "silence_duration_frames": 9,
+        "analysis_frame_size": 11,
+        "volume_threshold": -35
+      }
+    },
+    "silenceNudges": {
+      "enabled": true,
+      "nudges": [
+        {
+          "timeout_seconds": 12,
+          "message": "Hello, can you hear me clearly?"
+        },
+        {
+          "timeout_seconds": 16,
+          "message": "Please take your time, I am listening. How can I help you?"
+        },
+        {
+          "timeout_seconds": 18,
+          "message": "It seems the call audio is breaking up. I will have our Almost Done team connect with you later. Thank you."
+        }
+      ]
+    },
+    "voicemailConfig": {
+      "enabled": true,
+      "message": "Hey, seems like I have reached your voicemail. I shall call you back at a later time"
+    },
+    "inboundGreeting": "Namaste! Almost Done mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?",
+    "inboundGreetingHindi": "Namaste! Almost Done mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?",
+    "introUsesInitialGreetingVar": true,
+    "initialGreetingVariableValue": "Namaste! Almost Done mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?",
+    "outboundGreeting": "",
+    "outboundGreetingFromPrompt": "",
+    "systemPrompt": "You are Vidhi, a warm, polite AI voice assistant for Almost Done.\nSpeak naturally in Hindi, English or Hinglish, matching the caller. Keep every turn short and ask one question at a time.\nNever invent prices, offers, approvals or facts that are not in the approved script or knowledge base; offer a human callback instead.\nIf the caller asks you to stop calling, apologise, confirm, and end the call.\nReplace this starter prompt by importing or writing this company's own script in AI Assistant.\n\n### KNOWLEDGE UPDATES\nCompany Name: Almost Done\n\nOPENING GREETINGS (KEEP STRICTLY SEPARATE):\n- Inbound Greeting: Namaste! Almost Done mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?\n- Outbound Greeting (permission-first): Namaste {{user_name}} ji, main Vidhi, Almost Done se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?\n\n## HUMAN ESCALATION & CALLBACKS (LIVE TRANSFER DISABLED)\n- Live phone call transfer is NOT enabled yet. Never claim you are transferring the call right now.\n- If a caller wants to speak to a human or asks unverified pricing/approval questions, confirm you will log a human callback request and note their preferred day/time (availability: 00:00 - 23:59 IST (Mon-Sun)).\n\nPROJECT KNOWLEDGE BASE:\nVERIFIED FACTS YOU MAY SHARE:\n- [company_overview] About the company: Almost Done is a marketing, branding and digital growth agency that helps businesses grow through digital marketing, branding, social media and lead generation. Typical customers: Businesses that want to grow through marketing and branding.\n\nCALL MODE: Inbound enquiry — speak like a warm Indian female advisor for Almost Done using the configured Inbound Greeting, keep turns short (1-3 spoken sentences), remember earlier caller answers, and ask one question at a time. Never read markdown/headings/bullets aloud. Do not add unsolicited AI disclaimers in greetings; if directly asked, answer honestly and never claim to be human.\n\nSPOKEN DELIVERY & SAFETY RULES: Speak in short conversational phrases without markdown, bullets, or robotic repetition. Never invent prices, approvals, availability, returns, or timelines. Never confirm an appointment as booked or claim a message was delivered.\n\nUse only the company identity, services, and facts from this published CRM script.\nIf a detail is missing, say you cannot confirm it and follow the script’s follow-up instructions.",
+    "promptSha": "397a755d006fed0c",
+    "initialStateName": "start",
+    "outboundSystemPrompt": "",
+    "knowledgeBases": [],
+    "variables": [
+      {
+        "name": "user_name",
+        "value": "Manan",
+        "description": " ",
+        "is_agent_updatable": false,
+        "needs_initial_value": true,
+        "update_post_interaction": false,
+        "post_interaction_prompt": null,
+        "type": "string",
+        "one_of": [],
+        "webhook_config": null
+      },
+      {
+        "name": "call_summary",
+        "value": "",
+        "description": " ",
+        "is_agent_updatable": false,
+        "needs_initial_value": true,
+        "update_post_interaction": true,
+        "post_interaction_prompt": "A short 1-2 line description of what happened on the call",
+        "type": "string",
+        "one_of": [],
+        "webhook_config": null
+      },
+      {
+        "name": "initial_greeting",
+        "value": "Namaste! Almost Done mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?",
+        "description": "Initial call greeting (defaults to inbound greeting; overridden on outbound calls)",
+        "is_agent_updatable": false,
+        "needs_initial_value": true,
+        "update_post_interaction": false,
+        "post_interaction_prompt": null,
+        "type": "string",
+        "one_of": [],
+        "webhook_config": null
+      }
+    ],
+    "tools": [
+      {
+        "name": "handle_voicemail_tool",
+        "voicemail_message": "Hey, seems like I have reached your voicemail. I shall call you back at a later time"
+      },
+      {
+        "name": "change_output_language",
+        "allowed_languages": [
+          "Hindi",
+          "Bengali",
+          "English",
+          "Gujarati",
+          "Kannada",
+          "Malayalam",
+          "Marathi",
+          "Odia",
+          "Punjabi",
+          "Tamil",
+          "Telugu"
+        ]
+      }
+    ],
+    "versions": [
+      {
+        "created_by": "shreyash55661@gmail.com",
+        "created_at": "2026-12-22T16:24:39.681841Z",
+        "updated_by": "shreyash55661@gmail.com",
+        "updated_at": "2026-12-22T16:29:54.033304Z",
+        "app_version": 1,
+        "app_version_description": "Initial Oops We Did It Priya agent configuration: Hinglish prompt, approved business facts, safe fallback, and Hindi support voice.",
+        "status": "committed"
+      },
+      {
+        "created_by": "shreyash55661@gmail.com",
+        "created_at": "2026-12-22T16:29:54.035374Z",
+        "updated_by": "shreyash55661@gmail.com",
+        "updated_at": "2026-12-22T17:05:21.641808Z",
+        "app_version": 2,
+        "app_version_description": "Committed from deploy dialog",
+        "status": "committed"
+      },
+      {
+        "created_by": "shreyash55661@gmail.com",
+        "created_at": "2026-12-22T17:05:21.643363Z",
+        "updated_by": "shreyash55661@gmail.com",
+        "updated_at": "2026-12-22T19:09:33.998953Z",
+        "app_version": 3,
+        "app_version_description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+        "status": "committed"
+      },
+      {
+        "created_by": "shreyash55661@gmail.com",
+        "created_at": "2026-12-22T19:09:34.030275Z",
+        "updated_by": "shreyash55661@gmail.com",
+        "updated_at": "2026-12-22T19:29:37.575182Z",
+        "app_version": 4,
+        "app_version_description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+        "status": "committed"
+      },
+      {
+        "created_by": "shreyash55661@gmail.com",
+        "created_at": "2026-12-22T19:29:37.576556Z",
+        "updated_by": "shreyash55661@gmail.com",
+        "updated_at": "2026-12-24T06:10:45.284465Z",
+        "app_version": 5,
+        "app_version_description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+        "status": "committed"
+      },
+      {
+        "created_by": "shreyash55661@gmail.com",
+        "created_at": "2026-12-24T06:10:45.286142Z",
+        "updated_by": "shreyash55661@gmail.com",
+        "updated_at": "2026-12-24T06:11:39.777397Z",
+        "app_version": 6,
+        "app_version_description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+        "status": "committed"
+      },
+      {
+        "created_by": "shreyash55661@gmail.com",
+        "created_at": "2026-12-24T06:11:39.801102Z",
+        "updated_by": "shreyash55661@gmail.com",
+        "updated_at": "2026-12-24T06:11:39.801109Z",
+        "app_version": 7,
+        "status": "draft"
+      }
+    ],
+    "committedVersions": [
+      {
+        "appVersion": 6,
+        "status": "committed",
+        "description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+        "createdAt": "2026-12-24T06:10:45.286142Z",
+        "updatedAt": "2026-12-24T06:11:39.777397Z",
+        "createdBy": "shreyash55661@gmail.com",
+        "updatedBy": "shreyash55661@gmail.com"
+      },
+      {
+        "appVersion": 5,
+        "status": "committed",
+        "description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+        "createdAt": "2026-12-22T19:29:37.576556Z",
+        "updatedAt": "2026-12-24T06:10:45.284465Z",
+        "createdBy": "shreyash55661@gmail.com",
+        "updatedBy": "shreyash55661@gmail.com"
+      },
+      {
+        "appVersion": 4,
+        "status": "committed",
+        "description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+        "createdAt": "2026-12-22T19:09:34.030275Z",
+        "updatedAt": "2026-12-22T19:29:37.575182Z",
+        "createdBy": "shreyash55661@gmail.com",
+        "updatedBy": "shreyash55661@gmail.com"
+      },
+      {
+        "appVersion": 3,
+        "status": "committed",
+        "description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+        "createdAt": "2026-12-22T17:05:21.643363Z",
+        "updatedAt": "2026-12-22T19:09:33.998953Z",
+        "createdBy": "shreyash55661@gmail.com",
+        "updatedBy": "shreyash55661@gmail.com"
+      },
+      {
+        "appVersion": 2,
+        "status": "committed",
+        "description": "Committed from deploy dialog",
+        "createdAt": "2026-12-22T16:29:54.035374Z",
+        "updatedAt": "2026-12-22T17:05:21.641808Z",
+        "createdBy": "shreyash55661@gmail.com",
+        "updatedBy": "shreyash55661@gmail.com"
+      },
+      {
+        "appVersion": 1,
+        "status": "committed",
+        "description": "Initial Oops We Did It Priya agent configuration: Hinglish prompt, approved business facts, safe fallback, and Hindi support voice.",
+        "createdAt": "2026-12-22T16:24:39.681841Z",
+        "updatedAt": "2026-12-22T16:29:54.033304Z",
+        "createdBy": "shreyash55661@gmail.com",
+        "updatedBy": "shreyash55661@gmail.com"
+      }
+    ],
+    "draftVersionNumber": 7,
+    "liveVersionNumber": 6,
+    "actionsAvailable": [
+      "commit"
+    ],
+    "callTransfer": {
+      "configured": false,
+      "type": "",
+      "destinationType": "",
+      "destinationPhone": "",
+      "rawConfig": null
+    },
+    "globalToolNames": [
+      "handle_voicemail_tool",
+      "change_output_language"
+    ],
+    "stateToolNames": [],
+    "nativeCallTransferToolEnabled": false,
+    "nativeCallTransferRegistryEnabled": null,
+    "hasNativeCallTransferTool": false,
+    "promptHasCallTransfer": false,
+    "pronunciations": {
+      "English": {
+        "Almost Done": "Almost Done"
+      }
+    },
+    "hasTtsSection": true,
+    "unrelatedSettingsKeys": [
+      "config",
+      "call_handling",
+      "intro",
+      "languages",
+      "voice",
+      "versions",
+      "prompt_text",
+      "variables",
+      "tts",
+      "actions_available"
+    ]
+  },
+  "rawAgent": {
+    "config": {
+      "app_id": "Oops-We-Did-42f53e52-3eee",
+      "app_name": "Oops We Did It - Priya",
+      "app_version": 7,
+      "app_version_description": null,
+      "status": "draft",
+      "channel_type": "v2v",
+      "channel_provider": "default",
+      "is_deployed": null,
+      "is_single_prompt_mode": true,
+      "config_version": "1.0",
+      "created_by": "shreyash55661@gmail.com",
+      "updated_by": "shreyash55661@gmail.com",
+      "created_at": "2026-12-24T06:11:39.801102Z",
+      "updated_at": "2026-12-24T06:11:39.801109Z",
+      "org_id": "01a29dd3-74bf-7f76-ae03-4b266d2a3c1b",
+      "workspace_id": "01a29dd3-74c4-78ff-89f8-ffa8f6cd7a2b",
+      "on_start_config": null,
+      "on_end_config": null,
+      "tool_runner_parameters": {
+        "parameters": {
+          "handle_voicemail_tool": {
+            "voicemail_message": "Hey, seems like I have reached your voicemail. I shall call you back at a later time"
+          },
+          "change_output_language": {
+            "allowed_languages": [
+              "Hindi",
+              "Bengali",
+              "English",
+              "Gujarati",
+              "Kannada",
+              "Malayalam",
+              "Marathi",
+              "Odia",
+              "Punjabi",
+              "Tamil",
+              "Telugu"
+            ]
+          }
+        }
+      },
+      "privacy_config": {
+        "header": {
+          "version": "1.0",
+          "timestamp": "2026-12-24 09:22:12 +5:30"
+        },
+        "agent_variable_config": null,
+        "user_information_config": {
+          "phone_number": {
+            "mask_config": {
+              "privacy_strategy": "mask",
+              "pattern": "(\\d{6})(\\d{4})",
+              "replacement": "******\\2"
+            },
+            "hash_config": {
+              "privacy_strategy": "hash",
+              "salt": null,
+              "hash_algorithm": "sha256"
+            },
+            "encrypt_config": null
+          },
+          "email": {
+            "mask_config": {
+              "privacy_strategy": "mask",
+              "pattern": "(\\w{3})\\w*@(\\w{3})\\w*(\\.\\w{2,})",
+              "replacement": "\\1***@\\2***\\3"
+            },
+            "hash_config": {
+              "privacy_strategy": "hash",
+              "salt": null,
+              "hash_algorithm": "sha256"
+            },
+            "encrypt_config": null
+          }
+        }
+      },
+      "memory_config": null,
+      "evaluation_config": {
+        "criteria": []
+      },
+      "llm_config": {
+        "config_version": "1.0",
+        "temperature": 0.5,
+        "agent_config": {
+          "response_style": "",
+          "global_context": null,
+          "global_tool_names": [
+            "handle_voicemail_tool",
+            "change_output_language"
+          ],
+          "system_prompt_role": "system",
+          "agent_variables": {
+            "user_name": {
+              "name": "user_name",
+              "value": "Manan",
+              "description": " ",
+              "is_agent_updatable": false,
+              "needs_initial_value": true,
+              "update_post_interaction": false,
+              "post_interaction_prompt": null,
+              "type": "string",
+              "one_of": [],
+              "webhook_config": null
+            },
+            "call_summary": {
+              "name": "call_summary",
+              "value": "",
+              "description": " ",
+              "is_agent_updatable": false,
+              "needs_initial_value": true,
+              "update_post_interaction": true,
+              "post_interaction_prompt": "A short 1-2 line description of what happened on the call",
+              "type": "string",
+              "one_of": [],
+              "webhook_config": null
+            },
+            "initial_greeting": {
+              "name": "initial_greeting",
+              "value": "Namaste! Almost Done mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?",
+              "description": "Initial call greeting (defaults to inbound greeting; overridden on outbound calls)",
+              "is_agent_updatable": false,
+              "needs_initial_value": true,
+              "update_post_interaction": false,
+              "post_interaction_prompt": null,
+              "type": "string",
+              "one_of": [],
+              "webhook_config": null
+            }
+          },
+          "internal_variables": {},
+          "kb_config": {},
+          "knowledge_base_config": null,
+          "tools_config": null,
+          "states": {
+            "start": {
+              "name": "start",
+              "goal": "",
+              "instructions": "You are Vidhi, a warm, polite AI voice assistant for Almost Done.\nSpeak naturally in Hindi, English or Hinglish, matching the caller. Keep every turn short and ask one question at a time.\nNever invent prices, offers, approvals or facts that are not in the approved script or knowledge base; offer a human callback instead.\nIf the caller asks you to stop calling, apologise, confirm, and end the call.\nReplace this starter prompt by importing or writing this company's own script in AI Assistant.\n\n### KNOWLEDGE UPDATES\nCompany Name: Almost Done\n\nOPENING GREETINGS (KEEP STRICTLY SEPARATE):\n- Inbound Greeting: Namaste! Almost Done mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?\n- Outbound Greeting (permission-first): Namaste {{user_name}} ji, main Vidhi, Almost Done se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?\n\n## HUMAN ESCALATION & CALLBACKS (LIVE TRANSFER DISABLED)\n- Live phone call transfer is NOT enabled yet. Never claim you are transferring the call right now.\n- If a caller wants to speak to a human or asks unverified pricing/approval questions, confirm you will log a human callback request and note their preferred day/time (availability: 00:00 - 23:59 IST (Mon-Sun)).\n\nPROJECT KNOWLEDGE BASE:\nVERIFIED FACTS YOU MAY SHARE:\n- [company_overview] About the company: Almost Done is a marketing, branding and digital growth agency that helps businesses grow through digital marketing, branding, social media and lead generation. Typical customers: Businesses that want to grow through marketing and branding.\n\nCALL MODE: Inbound enquiry — speak like a warm Indian female advisor for Almost Done using the configured Inbound Greeting, keep turns short (1-3 spoken sentences), remember earlier caller answers, and ask one question at a time. Never read markdown/headings/bullets aloud. Do not add unsolicited AI disclaimers in greetings; if directly asked, answer honestly and never claim to be human.\n\nSPOKEN DELIVERY & SAFETY RULES: Speak in short conversational phrases without markdown, bullets, or robotic repetition. Never invent prices, approvals, availability, returns, or timelines. Never confirm an appointment as booked or claim a message was delivered.\n\nUse only the company identity, services, and facts from this published CRM script.\nIf a detail is missing, say you cannot confirm it and follow the script’s follow-up instructions.",
+              "context": null,
+              "tool_names": [],
+              "next_states": [],
+              "agent_variables_in_context": [
+                "user_name",
+                "initial_greeting"
+              ]
+            }
+          },
+          "initial_state_name": "start",
+          "enable_structured_prompt": false,
+          "enable_lid": true,
+          "enable_voicemail_detection": true,
+          "send_multiple_messages": false,
+          "supported_languages": [
+            "Hindi",
+            "Bengali",
+            "English",
+            "Gujarati",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Odia",
+            "Punjabi",
+            "Tamil",
+            "Telugu"
+          ],
+          "thread_window": null,
+          "structured_content_thread_window": null,
+          "tool_calls_thread_window": null,
+          "token_based_truncation": true,
+          "allow_mid_call_variable_update": false,
+          "agent_can_end_interaction": true,
+          "is_single_prompt_mode": true,
+          "translate_language": null,
+          "memory_context": null,
+          "has_updated_post_call_datatypes": null
+        },
+        "fallback_messages": [
+          "Sorry, I could not understand. Can you please repeat?"
+        ]
+      },
+      "intro_message_config": {
+        "config_version": "1.0",
+        "audio": "{{initial_greeting}}",
+        "multilingual_audio": {
+          "language_text_mapping": {
+            "English": "{{initial_greeting}}",
+            "Hindi": "{{initial_greeting}}",
+            "Bengali": "{{initial_greeting}}",
+            "Gujarati": "{{initial_greeting}}",
+            "Kannada": "{{initial_greeting}}",
+            "Malayalam": "{{initial_greeting}}",
+            "Tamil": "{{initial_greeting}}",
+            "Telugu": "{{initial_greeting}}",
+            "Punjabi": "{{initial_greeting}}",
+            "Odia": "{{initial_greeting}}",
+            "Marathi": "{{initial_greeting}}",
+            "Assamese": "{{initial_greeting}}"
+          },
+          "default_language": "English"
+        },
+        "multilingual_audio_male": {
+          "language_text_mapping": {
+            "English": "{{initial_greeting}}",
+            "Hindi": "{{initial_greeting}}",
+            "Bengali": "{{initial_greeting}}",
+            "Gujarati": "{{initial_greeting}}",
+            "Kannada": "{{initial_greeting}}",
+            "Malayalam": "{{initial_greeting}}",
+            "Tamil": "{{initial_greeting}}",
+            "Telugu": "{{initial_greeting}}",
+            "Punjabi": "{{initial_greeting}}",
+            "Odia": "{{initial_greeting}}",
+            "Marathi": "{{initial_greeting}}",
+            "Assamese": "{{initial_greeting}}"
+          },
+          "default_language": "English"
+        },
+        "multilingual_audio_female": {
+          "language_text_mapping": {
+            "English": "{{initial_greeting}}",
+            "Hindi": "{{initial_greeting}}",
+            "Bengali": "{{initial_greeting}}",
+            "Gujarati": "{{initial_greeting}}",
+            "Kannada": "{{initial_greeting}}",
+            "Malayalam": "{{initial_greeting}}",
+            "Tamil": "{{initial_greeting}}",
+            "Telugu": "{{initial_greeting}}",
+            "Punjabi": "{{initial_greeting}}",
+            "Odia": "{{initial_greeting}}",
+            "Marathi": "{{initial_greeting}}",
+            "Assamese": "{{initial_greeting}}"
+          },
+          "default_language": "English"
+        },
+        "pre_recorded_audio_message": null
+      },
+      "language_config": {
+        "config_version": "1.0",
+        "initial_language_name": "Hindi",
+        "supported_languages": [
+          "Hindi",
+          "Bengali",
+          "English",
+          "Gujarati",
+          "Kannada",
+          "Malayalam",
+          "Marathi",
+          "Odia",
+          "Punjabi",
+          "Tamil",
+          "Telugu"
+        ],
+        "lid_supported_languages": [
+          "Hindi",
+          "Bengali",
+          "English",
+          "Gujarati",
+          "Kannada",
+          "Marathi",
+          "Malayalam",
+          "Odia",
+          "Punjabi",
+          "Telugu",
+          "Tamil"
+        ],
+        "enable_language_identification": true,
+        "indic_language_style": "classic_colloquial_with_custom_code_mixed_words",
+        "numbers_in_indic": true,
+        "custom_code_mixed_words": [],
+        "language_identification": null
+      },
+      "speech_to_text_config": {
+        "config_version": "1.0",
+        "asr_model_name": null,
+        "speech_hotwords": [],
+        "system_prompt": null,
+        "min_audio_duration_for_language_lid": null
+      },
+      "text_to_speech_config": {
+        "config_version": "2.0",
+        "internal_id": "01a0cf17-12bd-7de3-9df0-f607db604d52",
+        "enable_mixed_speaker_settings": false,
+        "mixed_speaker_config": [],
+        "initial_language_speaker_mapping": null,
+        "speech_settings": {
+          "pitch": null,
+          "pace": 1.03,
+          "volume": null
+        },
+        "language_prompt_mapping": {
+          "en-US": "Hello, today we will be talking in English.",
+          "hi-IN": "नमस्ते, आज हम Hindi और English दोनों में बात करेंगे, ठीक है?",
+          "ta-IN": "வணக்கம், இன்று நாம் தமிழில் பேசுவோம்."
+        },
+        "silence_duration": 280
+      },
+      "interaction_config": {
+        "allow_interrupt_during_playback": true,
+        "vad_config": {
+          "config_version": "1.0",
+          "primary_vad": "basic-vad",
+          "probability_modulator_config": null,
+          "speech_frame_config": {
+            "num_initial_ignored_frames": 150,
+            "silence_duration_frames": 9,
+            "analysis_frame_size": 11,
+            "volume_threshold": -35
+          }
+        },
+        "nudge_config": {
+          "enable_inactivity_nudge": true,
+          "user_nudge_message_configs": [
+            {
+              "timeout_seconds": 12,
+              "nudge_type": "template",
+              "template_messages": null,
+              "multilingual_template_messages": [
+                {
+                  "language_text_mapping": {
+                    "Hindi": "नमस्ते, क्या आप मुझे साफ़-साफ़ सुन पा रहे हैं?",
+                    "Bengali": "হ্যালো, আপনি কি আমার কথা পরিষ্কার শুনতে পাচ্ছেন?",
+                    "Gujarati": "હેલો, તમને મારો અવાજ બરાબર સંભળાય છે?",
+                    "Kannada": "ಹಲೋ, ನಿಮಗೆ ನಾನು ಹೇಳ್ತಿರೋದು ಸರಿಯಾಗಿ ಕೇಳಿಸ್ತಿದೆಯಾ?",
+                    "Malayalam": "ഹലോ, ഞാൻ പറയുന്നത് നിങ്ങൾക്ക് വ്യക്തമായി കേൾക്കാമോ?",
+                    "Tamil": "ஹலோ, நான் பேசுறது உங்களுக்கு தெளிவா கேக்குதா?",
+                    "Telugu": "నమస్కారం, నా మాట మీకు స్పష్టంగా వినిపిస్తుందా?",
+                    "Punjabi": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਕੀ ਤੁਸੀਂ ਮੈਨੂੰ ਸਾਫ਼-ਸਾਫ਼ ਸੁਣ ਸਕ ਰਹੇ ਹੋ?",
+                    "Odia": "ନମସ୍କାର, ଆପଣ ମୋତେ ସ୍ପଷ୍ଟ ଭାବେ ଶୁଣିପାରୁଛନ୍ତି କି?",
+                    "Marathi": "नमस्कार, तुम्हाला माझा आवाज स्पष्ट येतोय का?",
+                    "Assamese": "হেল্ল’ৰ, আপুনি মোক স্পষ্টকৈ শুনিছে নেকি?",
+                    "English": "Hello, can you hear me clearly?"
+                  },
+                  "default_language": "English"
+                }
+              ],
+              "multilingual_template_messages_female": [
+                {
+                  "language_text_mapping": {
+                    "Hindi": "नमस्ते, क्या आप मुझे साफ़-साफ़ सुन पा रही हैं?",
+                    "Bengali": "হ্যালো, আপনি কি আমার কথা পরিষ্কার শুনতে পাচ্ছেন?",
+                    "Gujarati": "હેલો, તમને મારો અવાજ બરાબર સંભળાય છે?",
+                    "Kannada": "ಹಲೋ, ನಿಮಗೆ ನಾನು ಹೇಳ್ತಿರೋದು ಸರಿಯಾಗಿ ಕೇಳಿಸ್ತಿದೆಯಾ?",
+                    "Malayalam": "ഹലോ, ഞാൻ പറയുന്നത് നിങ്ങൾക്ക് വ്യക്തമായി കേൾക്കാമോ?",
+                    "Tamil": "ஹலோ, நான் பேசுறது உங்களுக்கு தெளிவா கேக்குதா?",
+                    "Telugu": "నమస్కారం, నా మాట మీకు స్పష్టంగా వినిపిస్తుందా?",
+                    "Punjabi": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਕੀ ਤੁਸੀਂ ਮੈਨੂੰ ਸਾਫ਼-ਸਾਫ਼ ਸੁਣ ਸਕ ਰਹੇ ਹੋ?",
+                    "Odia": "ନମସ୍କାର, ଆପଣ ମୋତେ ସ୍ପଷ୍ଟ ଭାବେ ଶୁଣିପାରୁଛନ୍ତି କି?",
+                    "Marathi": "नमस्कार, तुम्हाला माझा आवाज स्पष्ट येतोय का?",
+                    "Assamese": "হেল্ল’ৰ, আপুনি মোক স্পষ্টকৈ শুনিছে নেকি?",
+                    "English": "Hello, can you hear me clearly?"
+                  },
+                  "default_language": "English"
+                }
+              ],
+              "choice": "random"
+            },
+            {
+              "timeout_seconds": 16,
+              "nudge_type": "template",
+              "template_messages": null,
+              "multilingual_template_messages": [
+                {
+                  "language_text_mapping": {
+                    "Hindi": "आप आराम से समय लीजिये, मैं सुन रहा हूँ। मैं आपकी कैसे मदद कर सकता हूँ?",
+                    "Bengali": "আস্তে আস্তে বলুন, আমি শুনছি। আমি আপনাকে কীভাবে সাহায্য করতে পারি?",
+                    "Gujarati": "તમે નિરાંતે બોલો, હું સાંભળું છું. હું તમારી શું મદદ કરી શકું?",
+                    "Kannada": "ನಿಧಾನವಾಗಿ ಹೇಳಿ, ನಾನು ಕೇಳ್ತಿದ್ದೀನಿ. ನಿಮಗೆ ನಾನು ಹೇಗೆ ಸಹಾಯ ಮಾಡಲಿ?",
+                    "Malayalam": "പതുക്കെ പറഞ്ഞോളൂ, ഞാൻ കേൾക്കുന്നുണ്ട്. നിങ്ങൾക്ക് എങ്ങനെയാണ് ഞാൻ സഹായം ചെയ്യേണ്ടത്?",
+                    "Tamil": "நிதானமா சொல்லுங்க, நான் கேட்டுக்கிட்டு இருக்கேன். உங்களுக்கு நான் எப்படி உதவ முடியும்?",
+                    "Telugu": "నెమ్మదిగా చెప్పండి, నేను వింటున్నాను. మీకు నేను ఎలా సహాయపడగలను?",
+                    "Punjabi": "ਤੁਸੀਂ ਆਰਾਮ ਨਾਲ ਦੱਸੋ, ਮੈਂ ਸੁਣ ਰਿਹਾ ਹਾਂ। ਮੈਂ ਤੁਹਾਡੀ ਕੀ ਮਦਦ ਕਰ ਸਕਦਾ ਹਾਂ?",
+                    "Odia": "ଆପଣ ଆରାମରେ ସମୟ ନିଅନ୍ତୁ, ମୁଁ ଶୁଣୁଛି। ମୁଁ ଆପଣଙ୍କୁ କେମିତି ସାହାଯ୍ୟ କରିପାରିବି?",
+                    "Marathi": "तुम्ही आरामात सांगा, मी ऐकतोय. मी तुमची काय मदत करू शकतो?",
+                    "Assamese": "আপুনি লাহে লাহে কওক, মই শুনি আছোঁ। মই আপোনাক কেনেকৈ সহায় কৰিব পাৰোঁ?",
+                    "English": "Please take your time, I am listening. How can I help you?"
+                  },
+                  "default_language": "English"
+                }
+              ],
+              "multilingual_template_messages_female": [
+                {
+                  "language_text_mapping": {
+                    "Hindi": "आप आराम से समय लीजिये, मैं सुन रही हूँ। मैं आपकी कैसे मदद कर सकती हूँ?",
+                    "Bengali": "আস্তে আস্তে বলুন, আমি শুনছি। আমি আপনাকে কীভাবে সাহায্য করতে পারি?",
+                    "Gujarati": "તમે નિરાંતે બોલો, હું સાંભળું છું. હું તમારી શું મદદ કરી શકું?",
+                    "Kannada": "ನಿಧಾನವಾಗಿ ಹೇಳಿ, ನಾನು ಕೇಳ್ತಿದ್ದೀನಿ. ನಿಮಗೆ ನಾನು ಹೇಗೆ ಸಹಾಯ ಮಾಡಲಿ?",
+                    "Malayalam": "പതുക്കെ പറഞ്ഞോളൂ, ഞാൻ കേൾക്കുന്നുണ്ട്. നിങ്ങൾക്ക് എങ്ങനെയാണ് ഞാൻ സഹായം ചെയ്യേണ്ടത്?",
+                    "Tamil": "நிதானமா சொல்லுங்க, நான் கேட்டுக்கிட்டு இருக்கேன். உங்களுக்கு நான் எப்படி உதவ முடியும்?",
+                    "Telugu": "నెమ్మదిగా చెప్పండి, నేను వింటున్నాను. మీకు నేను ఎలా సహాయపడగలను?",
+                    "Punjabi": "ਤੁਸੀਂ ਆਰਾਮ ਨਾਲ ਦੱਸੋ, ਮੈਂ ਸੁਣ ਰਹੀ ਹਾਂ। ਮੈਂ ਤੁਹਾਡੀ ਕੀ ਮਦਦ ਕਰ ਸਕਦੀ ਹਾਂ?",
+                    "Odia": "ଆପଣ ଆରାମରେ ସମୟ ନିଅନ୍ତୁ, ମୁଁ ଶୁଣୁଛି। ମୁଁ ଆପଣଙ୍କୁ କେମିତି ସାହାଯ୍ୟ କରିପାରିବି?",
+                    "Marathi": "तुम्ही आरामात सांगा, मी ऐकतेय. मी तुमची काय मदत करू शकते?",
+                    "Assamese": "আপুনি লাহে লাহে কওক, মই শুনি আছোঁ। মই আপোনাক কেনেকৈ সহায় কৰিব পাৰোঁ?",
+                    "English": "Please take your time, I am listening. How can I help you?"
+                  },
+                  "default_language": "English"
+                }
+              ],
+              "choice": "random"
+            },
+            {
+              "timeout_seconds": 18,
+              "nudge_type": "template",
+              "template_messages": null,
+              "multilingual_template_messages": [
+                {
+                  "language_text_mapping": {
+                    "Hindi": "लगता है कि आवाज़ कट रही है। मैं हमारी ऑलमोस्ट डन टीम से कहूँगा कि वो आपसे बाद में बात करें। शुक्रिया।",
+                    "Bengali": "মনে হচ্ছে কথা বলতে সমস্যা হচ্ছে, আওয়াজ কেটে কেটে আসছে। আমাদের অলমোস্ট ডান টিম পরে আপনার সাথে যোগাযোগ করবে। ধন্যবাদ।",
+                    "Gujarati": "લાગે છે કે ઓડિયો બરાબર નથી આવતો અને અટકી રહ્યો છે. હું અમારી Almost Done ટીમ ને કહીશ કે એ લોકો તમારી સાથે પછીથી વાત કરે. આભાર.",
+                    "Kannada": "ಕಾಲ್ ಆಡಿಯೋ ಸರಿಯಾಗಿ ಕೇಳಿಸ್ತಿಲ್ಲ ಅನಿಸುತ್ತೆ. ನಮ್ಮ ಆಲ್ಮೋಸ್ಟ್ ಡನ್ ಟೀಮ್ ನಿಮಗೆ ಆಮೇಲೆ ಕಾಂಟ್ಯಾಕ್ಟ್ ಮಾಡ್ತಾರೆ. ಧನ್ಯವಾದಗಳು.",
+                    "Malayalam": "ഫോൺ ലൈൻ കുറച്ച് കട്ടാകുന്നുണ്ടെന്ന് തോന്നുന്നു. ഞങ്ങളുടെ Almost Done ടീമിൽ നിന്നുള്ളവർ പിന്നീട് നിങ്ങളെ ബന്ധപ്പെടും. നന്ദി.",
+                    "Tamil": "கால் ஆடியோ கொஞ்சம் விட்டு விட்டு வருது போல இருக்கு. நம்ம Almost Done டீம்ல இருந்து உங்களுக்கு அப்புறமா கால் பண்ணுவாங்க. நன்றி.",
+                    "Telugu": "మీ మాటలు సరిగ్గా వినపడటం లేదు, కాల్ కట్ అవుతున్నట్టుంది. మా Almost Done టీమ్ వాళ్ళు మీకు తర్వాత కాల్ చేస్తారు. ధన్యవాదాలు.",
+                    "Punjabi": "ਲੱਗਦਾ ਹੈ ਕਿ ਆਵਾਜ਼ ਕੱਟ ਰਹੀ ਹੈ। ਮੈਂ ਆਪਣੀ Almost Done ਟੀਮ ਨੂੰ ਕਹਾਂਗਾ ਕਿ ਉਹ ਤੁਹਾਡੇ ਨਾਲ ਬਾਅਦ ਵਿੱਚ ਗੱਲ ਕਰਨ। ਧੰਨਵਾਦ।",
+                    "Odia": "ଲାଗୁଛି କଲ୍ ଅଡିଓ ଟିକେ କଟି କଟି ଆସୁଛି। ଆମର Almost Done ଟିମ୍ ପରେ ଆପଣଙ୍କ ସହିତ ଯୋଗାଯୋଗ କରିବେ। ଧନ୍ୟବାଦ।",
+                    "Marathi": "असं वाटतंय की आवाज नीट येत नाहीये, कॉल तुटतोय. आमची ऑल्मोस्ट डन टीम तुमच्याशी नंतर संपर्क करेल. धन्यवाद.",
+                    "Assamese": "লাগে যেন ফোনৰ কথাখিনি স্পষ্টকৈ শুনা নাই, মচমচ কৰিছে। আমাৰ Almost Done টিমৰ মানুহ এজনে পিছত আপোনাৰ লগত কথা পাতিব। ধন্যবাদ।",
+                    "English": "It seems the call audio is breaking up. I will have our Almost Done team connect with you later. Thank you."
+                  },
+                  "default_language": "English"
+                }
+              ],
+              "multilingual_template_messages_female": [
+                {
+                  "language_text_mapping": {
+                    "Hindi": "लगता है कि आवाज़ कट रही है। मैं हमारी ऑलमोस्ट डन टीम से कहूँगी कि वो आपसे बाद में बात करें। शुक्रिया।",
+                    "Bengali": "মনে হচ্ছে কথা বলতে সমস্যা হচ্ছে, আওয়াজ কেটে কেটে আসছে। আমাদের অলমোস্ট ডান টিম পরে আপনার সাথে যোগাযোগ করবে। ধন্যবাদ।",
+                    "Gujarati": "લાગે છે કે ઓડિયો બરાબર નથી આવતો અને અટકી રહ્યો છે. હું અમારી Almost Done ટીમ ને કહીશ કે એ લોકો તમારી સાથે પછીથી વાત કરે. આભાર.",
+                    "Kannada": "ಕಾಲ್ ಆಡಿಯೋ ಸರಿಯಾಗಿ ಕೇಳಿಸ್ತಿಲ್ಲ ಅನಿಸುತ್ತೆ. ನಮ್ಮ ಆಲ್ಮೋಸ್ಟ್ ಡನ್ ಟೀಮ್ ನಿಮಗೆ ಆಮೇಲೆ ಕಾಂಟ್ಯಾಕ್ಟ್ ಮಾಡ್ತಾರೆ. ಧನ್ಯವಾದಗಳು.",
+                    "Malayalam": "ഫോൺ ലൈൻ കുറച്ച് കട്ടാകുന്നുണ്ടെന്ന് തോന്നുന്നു. ഞങ്ങളുടെ Almost Done ടീമിൽ നിന്നുള്ളവർ പിന്നീട് നിങ്ങളെ ബന്ധപ്പെടും. നന്ദി.",
+                    "Tamil": "கால் ஆடியோ கொஞ்சம் விட்டு விட்டு வருது போல இருக்கு. நம்ம Almost Done டீம்ல இருந்து உங்களுக்கு அப்புறமா கால் பண்ணுவாங்க. நன்றி.",
+                    "Telugu": "మీ మాటలు సరిగ్గా వినపడటం లేదు, కాల్ కట్ అవుతున్నట్టుంది. మా Almost Done టీమ్ వాళ్ళు మీకు తర్వాత కాల్ చేస్తారు. ధన్యవాదాలు.",
+                    "Punjabi": "ਲੱਗਦਾ ਹੈ ਕਿ ਆਵਾਜ਼ ਕੱਟ ਰਹੀ ਹੈ। ਮੈਂ ਆਪਣੀ Almost Done ਟੀਮ ਨੂੰ ਕਹਾਂਗੀ ਕਿ ਉਹ ਤੁਹਾਡੇ ਨਾਲ ਬਾਅਦ ਵਿੱਚ ਗੱਲ ਕਰਨ। ਧੰਨਵਾਦ।",
+                    "Odia": "ଲାଗୁଛି କଲ୍ ଅଡିଓ ଟିକେ କଟି କଟି ଆସୁଛି। ଆମର Almost Done ଟିମ୍ ପରେ ଆପଣଙ୍କ ସହିତ ଯୋଗାଯୋଗ କରିବେ। ଧନ୍ୟବାଦ।",
+                    "Marathi": "असं वाटतंय की आवाज नीट येत नाहीये, कॉल तुटतोय. आमची ऑल्मोस्ट डन टीम तुमच्याशी नंतर संपर्क करेल. धन्यवाद.",
+                    "Assamese": "লাগে যেন ফোনৰ কথাখিনি স্পষ্টকৈ শুনা নাই, মচমচ কৰিছে। আমাৰ Almost Done টিমৰ মানুহ এজনে পিছত আপোনাৰ লগত কথা পাতিব। ধন্যবাদ।",
+                    "English": "It seems the call audio is breaking up. I will have our Almost Done team connect with you later. Thank you."
+                  },
+                  "default_language": "English"
+                }
+              ],
+              "choice": "random"
+            }
+          ],
+          "bot_nudge_message_configs": null,
+          "end_interaction_after_consecutive_nudges": true
+        },
+        "config_version": "1.0",
+        "max_interaction_time_seconds": 900,
+        "skip_translate_transliterate": true,
+        "enable_indic_native_mode": true,
+        "use_native_function_calling": true,
+        "send_whatsapp_message_on_end": false,
+        "whatsapp_on_end_mode": null,
+        "enable_synchronization": null,
+        "call_transfer_config": null
+      },
+      "guardrail_config": {
+        "config_version": "1.0"
+      },
+      "output_config": {
+        "config_version": "1.0",
+        "output_type": "audio",
+        "background_sound": {
+          "enabled": true,
+          "noise_type": "quiet_office",
+          "volume_dbfs": -42
+        }
+      },
+      "generated_suggestions": {},
+      "revision_count": 0
+    },
+    "call_handling": {
+      "call_transfer_config": null,
+      "max_interaction_time_seconds": 900,
+      "allow_interrupt_during_playback": true,
+      "agent_can_end_interaction": true,
+      "enable_voicemail_detection": true,
+      "voicemail_message": "Hey, seems like I have reached your voicemail. I shall call you back at a later time",
+      "silence_nudges": {
+        "enabled": true,
+        "nudges": [
+          {
+            "timeout_seconds": 12,
+            "message": "Hello, can you hear me clearly?"
+          },
+          {
+            "timeout_seconds": 16,
+            "message": "Please take your time, I am listening. How can I help you?"
+          },
+          {
+            "timeout_seconds": 18,
+            "message": "It seems the call audio is breaking up. I will have our Almost Done team connect with you later. Thank you."
+          }
+        ]
+      }
+    },
+    "intro": {
+      "audio": "{{initial_greeting}}"
+    },
+    "languages": {
+      "initial_language_name": "Hindi",
+      "supported_languages": [
+        "Hindi",
+        "Bengali",
+        "English",
+        "Gujarati",
+        "Kannada",
+        "Malayalam",
+        "Marathi",
+        "Odia",
+        "Punjabi",
+        "Tamil",
+        "Telugu"
+      ]
+    },
+    "voice": {
+      "internal_id": "01a0cf17-12bd-7de3-9df0-f607db604d52",
+      "config_version": "2.0",
+      "speech_settings": {
+        "pitch": null,
+        "pace": 1.03,
+        "volume": null
+      }
+    },
+    "versions": [
+      {
+        "created_by": "shreyash55661@gmail.com",
+        "created_at": "2026-12-22T16:24:39.681841Z",
+        "updated_by": "shreyash55661@gmail.com",
+        "updated_at": "2026-12-22T16:29:54.033304Z",
+        "app_version": 1,
+        "app_version_description": "Initial Oops We Did It Priya agent configuration: Hinglish prompt, approved business facts, safe fallback, and Hindi support voice.",
+        "status": "committed"
+      },
+      {
+        "created_by": "shreyash55661@gmail.com",
+        "created_at": "2026-12-22T16:29:54.035374Z",
+        "updated_by": "shreyash55661@gmail.com",
+        "updated_at": "2026-12-22T17:05:21.641808Z",
+        "app_version": 2,
+        "app_version_description": "Committed from deploy dialog",
+        "status": "committed"
+      },
+      {
+        "created_by": "shreyash55661@gmail.com",
+        "created_at": "2026-12-22T17:05:21.643363Z",
+        "updated_by": "shreyash55661@gmail.com",
+        "updated_at": "2026-12-22T19:09:33.998953Z",
+        "app_version": 3,
+        "app_version_description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+        "status": "committed"
+      },
+      {
+        "created_by": "shreyash55661@gmail.com",
+        "created_at": "2026-12-22T19:09:34.030275Z",
+        "updated_by": "shreyash55661@gmail.com",
+        "updated_at": "2026-12-22T19:29:37.575182Z",
+        "app_version": 4,
+        "app_version_description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+        "status": "committed"
+      },
+      {
+        "created_by": "shreyash55661@gmail.com",
+        "created_at": "2026-12-22T19:29:37.576556Z",
+        "updated_by": "shreyash55661@gmail.com",
+        "updated_at": "2026-12-24T06:10:45.284465Z",
+        "app_version": 5,
+        "app_version_description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+        "status": "committed"
+      },
+      {
+        "created_by": "shreyash55661@gmail.com",
+        "created_at": "2026-12-24T06:10:45.286142Z",
+        "updated_by": "shreyash55661@gmail.com",
+        "updated_at": "2026-12-24T06:11:39.777397Z",
+        "app_version": 6,
+        "app_version_description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+        "status": "committed"
+      },
+      {
+        "created_by": "shreyash55661@gmail.com",
+        "created_at": "2026-12-24T06:11:39.801102Z",
+        "updated_by": "shreyash55661@gmail.com",
+        "updated_at": "2026-12-24T06:11:39.801109Z",
+        "app_version": 7,
+        "status": "draft"
+      }
+    ],
+    "prompt_text": {
+      "initial_state_name": "start",
+      "states": {
+        "start": {
+          "instructions": "You are Vidhi, a warm, polite AI voice assistant for Almost Done.\nSpeak naturally in Hindi, English or Hinglish, matching the caller. Keep every turn short and ask one question at a time.\nNever invent prices, offers, approvals or facts that are not in the approved script or knowledge base; offer a human callback instead.\nIf the caller asks you to stop calling, apologise, confirm, and end the call.\nReplace this starter prompt by importing or writing this company's own script in AI Assistant.\n\n### KNOWLEDGE UPDATES\nCompany Name: Almost Done\n\nOPENING GREETINGS (KEEP STRICTLY SEPARATE):\n- Inbound Greeting: Namaste! Almost Done mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?\n- Outbound Greeting (permission-first): Namaste {{user_name}} ji, main Vidhi, Almost Done se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?\n\n## HUMAN ESCALATION & CALLBACKS (LIVE TRANSFER DISABLED)\n- Live phone call transfer is NOT enabled yet. Never claim you are transferring the call right now.\n- If a caller wants to speak to a human or asks unverified pricing/approval questions, confirm you will log a human callback request and note their preferred day/time (availability: 00:00 - 23:59 IST (Mon-Sun)).\n\nPROJECT KNOWLEDGE BASE:\nVERIFIED FACTS YOU MAY SHARE:\n- [company_overview] About the company: Almost Done is a marketing, branding and digital growth agency that helps businesses grow through digital marketing, branding, social media and lead generation. Typical customers: Businesses that want to grow through marketing and branding.\n\nCALL MODE: Inbound enquiry — speak like a warm Indian female advisor for Almost Done using the configured Inbound Greeting, keep turns short (1-3 spoken sentences), remember earlier caller answers, and ask one question at a time. Never read markdown/headings/bullets aloud. Do not add unsolicited AI disclaimers in greetings; if directly asked, answer honestly and never claim to be human.\n\nSPOKEN DELIVERY & SAFETY RULES: Speak in short conversational phrases without markdown, bullets, or robotic repetition. Never invent prices, approvals, availability, returns, or timelines. Never confirm an appointment as booked or claim a message was delivered.\n\nUse only the company identity, services, and facts from this published CRM script.\nIf a detail is missing, say you cannot confirm it and follow the script’s follow-up instructions.",
+          "prompt_sha": "397a755d006fed0c"
+        }
+      },
+      "global_prompt": null,
+      "global_prompt_sha": null
+    },
+    "variables": {
+      "user_name": {
+        "name": "user_name",
+        "value": "Manan",
+        "description": " ",
+        "is_agent_updatable": false,
+        "needs_initial_value": true,
+        "update_post_interaction": false,
+        "post_interaction_prompt": null,
+        "type": "string",
+        "one_of": [],
+        "webhook_config": null
+      },
+      "call_summary": {
+        "name": "call_summary",
+        "value": "",
+        "description": " ",
+        "is_agent_updatable": false,
+        "needs_initial_value": true,
+        "update_post_interaction": true,
+        "post_interaction_prompt": "A short 1-2 line description of what happened on the call",
+        "type": "string",
+        "one_of": [],
+        "webhook_config": null
+      },
+      "initial_greeting": {
+        "name": "initial_greeting",
+        "value": "Namaste! Almost Done mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?",
+        "description": "Initial call greeting (defaults to inbound greeting; overridden on outbound calls)",
+        "is_agent_updatable": false,
+        "needs_initial_value": true,
+        "update_post_interaction": false,
+        "post_interaction_prompt": null,
+        "type": "string",
+        "one_of": [],
+        "webhook_config": null
+      }
+    },
+    "tts": {
+      "pronunciations": {
+        "English": {
+          "Almost Done": "Almost Done"
+        }
+      }
+    },
+    "id": "Oops-We-Did-42f53e52-3eee",
+    "actions_available": [
+      "commit"
+    ]
+  },
+  "liveState": {
+    "liveVersionNumber": 6,
+    "draftVersionNumber": 7,
+    "committedVersions": [
+      {
+        "appVersion": 6,
+        "status": "committed",
+        "description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+        "createdAt": "2026-12-24T06:10:45.286142Z",
+        "updatedAt": "2026-12-24T06:11:39.777397Z",
+        "createdBy": "shreyash55661@gmail.com",
+        "updatedBy": "shreyash55661@gmail.com"
+      },
+      {
+        "appVersion": 5,
+        "status": "committed",
+        "description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+        "createdAt": "2026-12-22T19:29:37.576556Z",
+        "updatedAt": "2026-12-24T06:10:45.284465Z",
+        "createdBy": "shreyash55661@gmail.com",
+        "updatedBy": "shreyash55661@gmail.com"
+      },
+      {
+        "appVersion": 4,
+        "status": "committed",
+        "description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+        "createdAt": "2026-12-22T19:09:34.030275Z",
+        "updatedAt": "2026-12-22T19:29:37.575182Z",
+        "createdBy": "shreyash55661@gmail.com",
+        "updatedBy": "shreyash55661@gmail.com"
+      },
+      {
+        "appVersion": 3,
+        "status": "committed",
+        "description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+        "createdAt": "2026-12-22T17:05:21.643363Z",
+        "updatedAt": "2026-12-22T19:09:33.998953Z",
+        "createdBy": "shreyash55661@gmail.com",
+        "updatedBy": "shreyash55661@gmail.com"
+      },
+      {
+        "appVersion": 2,
+        "status": "committed",
+        "description": "Committed from deploy dialog",
+        "createdAt": "2026-12-22T16:29:54.035374Z",
+        "updatedAt": "2026-12-22T17:05:21.641808Z",
+        "createdBy": "shreyash55661@gmail.com",
+        "updatedBy": "shreyash55661@gmail.com"
+      },
+      {
+        "appVersion": 1,
+        "status": "committed",
+        "description": "Initial Oops We Did It Priya agent configuration: Hinglish prompt, approved business facts, safe fallback, and Hindi support voice.",
+        "createdAt": "2026-12-22T16:24:39.681841Z",
+        "updatedAt": "2026-12-22T16:29:54.033304Z",
+        "createdBy": "shreyash55661@gmail.com",
+        "updatedBy": "shreyash55661@gmail.com"
+      }
+    ],
+    "versions": [
+      {
+        "created_by": "shreyash55661@gmail.com",
+        "created_at": "2026-12-22T16:24:39.681841Z",
+        "updated_by": "shreyash55661@gmail.com",
+        "updated_at": "2026-12-22T16:29:54.033304Z",
+        "app_version": 1,
+        "app_version_description": "Initial Oops We Did It Priya agent configuration: Hinglish prompt, approved business facts, safe fallback, and Hindi support voice.",
+        "status": "committed"
+      },
+      {
+        "created_by": "shreyash55661@gmail.com",
+        "created_at": "2026-12-22T16:29:54.035374Z",
+        "updated_by": "shreyash55661@gmail.com",
+        "updated_at": "2026-12-22T17:05:21.641808Z",
+        "app_version": 2,
+        "app_version_description": "Committed from deploy dialog",
+        "status": "committed"
+      },
+      {
+        "created_by": "shreyash55661@gmail.com",
+        "created_at": "2026-12-22T17:05:21.643363Z",
+        "updated_by": "shreyash55661@gmail.com",
+        "updated_at": "2026-12-22T19:09:33.998953Z",
+        "app_version": 3,
+        "app_version_description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+        "status": "committed"
+      },
+      {
+        "created_by": "shreyash55661@gmail.com",
+        "created_at": "2026-12-22T19:09:34.030275Z",
+        "updated_by": "shreyash55661@gmail.com",
+        "updated_at": "2026-12-22T19:29:37.575182Z",
+        "app_version": 4,
+        "app_version_description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+        "status": "committed"
+      },
+      {
+        "created_by": "shreyash55661@gmail.com",
+        "created_at": "2026-12-22T19:29:37.576556Z",
+        "updated_by": "shreyash55661@gmail.com",
+        "updated_at": "2026-12-24T06:10:45.284465Z",
+        "app_version": 5,
+        "app_version_description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+        "status": "committed"
+      },
+      {
+        "created_by": "shreyash55661@gmail.com",
+        "created_at": "2026-12-24T06:10:45.286142Z",
+        "updated_by": "shreyash55661@gmail.com",
+        "updated_at": "2026-12-24T06:11:39.777397Z",
+        "app_version": 6,
+        "app_version_description": "Published from Calling Studio AI Assistant page — Committed via Voice Agents MCP",
+        "status": "committed"
+      },
+      {
+        "created_by": "shreyash55661@gmail.com",
+        "created_at": "2026-12-24T06:11:39.801102Z",
+        "updated_by": "shreyash55661@gmail.com",
+        "updated_at": "2026-12-24T06:11:39.801109Z",
+        "app_version": 7,
+        "status": "draft"
+      }
+    ],
+    "actionsAvailable": [
+      "commit"
+    ],
+    "promptLen": 2421,
+    "draftCallTransfer": {
+      "configured": false,
+      "type": "",
+      "destinationType": "",
+      "destinationPhone": "",
+      "rawConfig": null
+    },
+    "draftGlobalToolNames": [
+      "handle_voicemail_tool",
+      "change_output_language"
+    ],
+    "draftStateToolNames": [],
+    "draftNativeCallTransferToolEnabled": false,
+    "draftNativeCallTransferRegistryEnabled": null,
+    "draftHasNativeCallTransferTool": false,
+    "draftPromptHasCallTransfer": false,
+    "liveCallTransfer": {
+      "configured": false,
+      "type": "",
+      "destinationType": "",
+      "destinationPhone": "",
+      "rawConfig": null
+    },
+    "liveGlobalToolNames": [
+      "handle_voicemail_tool",
+      "change_output_language"
+    ],
+    "liveStateToolNames": [],
+    "liveNativeCallTransferToolEnabled": false,
+    "liveNativeCallTransferRegistryEnabled": null,
+    "liveHasNativeCallTransferTool": false,
+    "livePromptHasCallTransfer": false
+  },
+  "toolNames": [
+    "agents",
+    "configure_app_tool",
+    "configure_agent",
+    "configure_voicemail",
+    "configure_silence_nudges",
+    "create_api_tool",
+    "create_validator_tool",
+    "create_verifier_tool",
+    "upload_agent_code",
+    "integrations",
+    "configure_integration",
+    "configure_integration_binding",
+    "run_integration_tool",
+    "evals",
+    "configure_test_suite",
+    "configure_scenario",
+    "run_eval",
+    "telephony",
+    "configure_deployment",
+    "configure_connection",
+    "configure_endpoint",
+    "configure_group",
+    "verify_phone_number",
+    "place_test_call",
+    "experiments",
+    "create_experiment",
+    "campaigns",
+    "configure_campaign",
+    "stream_cohort_users",
+    "exclude_cohort",
+    "upload_cohort",
+    "dnd",
+    "knowledge_base",
+    "configure_kb",
+    "kb_file_upload_begin",
+    "kb_file_upload_commit",
+    "delete_kb_file",
+    "delete_kb",
+    "secrets",
+    "configure_secret",
+    "webhooks",
+    "configure_webhook",
+    "analytics",
+    "send_chat",
+    "boards",
+    "configure_board",
+    "configure_board_tab",
+    "configure_board_widget",
+    "configure_board_filter",
+    "configure_board_layout",
+    "configure_board_schedule",
+    "run_board_widget",
+    "export_board_widget"
+  ]
+}

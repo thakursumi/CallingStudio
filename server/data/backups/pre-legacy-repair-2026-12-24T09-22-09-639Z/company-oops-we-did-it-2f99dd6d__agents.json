@@ -1,0 +1,56 @@
+[
+  {
+    "_id": "6b2a9cf638bdfbc85d34598a",
+    "agentId": "agent-oops-we-did-it-2f99dd6d",
+    "name": "Oops! We Did It AI Agent",
+    "business": "Oops! We Did It",
+    "assistantName": "Priya",
+    "role": "AI voice assistant for Oops! We Did It",
+    "languages": [
+      "Hindi",
+      "English",
+      "Hinglish"
+    ],
+    "primaryLanguage": "hi-IN",
+    "ttsModel": "bulbul:v4-flash",
+    "voice": "simran_enhi_customer",
+    "sarvamVoiceInternalId": "01a0cf17-12bd-7de3-9df0-f607db604d52",
+    "voicePace": 1.03,
+    "voicePitch": 0,
+    "voiceLoudness": 1,
+    "interruptionEnabled": true,
+    "interruptionSensitivity": "medium",
+    "silenceDetectionMs": 850,
+    "minSpeechDurationMs": 180,
+    "silenceNudgeMessages": [
+      "Ji, kya aap meri aawaz sun pa rahe hain?",
+      "Lagta hai call par network break ho raha hai. Main Oops! We Did It se baad mein connect karungi. Namaste."
+    ],
+    "inboundGreeting": "Namaste! Oops! We Did It mein aapka swagat hai. Main Priya bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?",
+    "outboundGreeting": "Namaste {{user_name}} ji, main Priya, Oops! We Did It se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+    "systemPrompt": "You are Priya, a warm, polite AI voice assistant for Oops! We Did It.\nSpeak naturally in Hindi, English or Hinglish, matching the caller. Keep every turn short and ask one question at a time.\nNever invent prices, offers, approvals or facts that are not in the approved script or knowledge base; offer a human callback instead.\nIf the caller asks you to stop calling, apologise, confirm, and end the call.\nReplace this starter prompt by importing or writing this company's own script in AI Assistant.\n\n### KNOWLEDGE UPDATES\nCompany Name: Oops! We Did It",
+    "objectives": [],
+    "knowledgeNotes": "Company Name: Oops! We Did It",
+    "maxDurationSeconds": 420,
+    "silenceTimeoutSeconds": 12,
+    "maxSilencePrompts": 2,
+    "transferFallbackBehavior": "schedule_callback",
+    "fallbackPhone": "",
+    "humanTransferConfig": {
+      "enabled": false,
+      "executiveName": "Oops! We Did It Senior Executive",
+      "executivePhone": "",
+      "destinationType": "phone"
+    },
+    "pronunciations": {
+      "English": {
+        "Oops! We Did It": "Oops! We Did It"
+      }
+    },
+    "active": true,
+    "isDefault": true,
+    "__v": 0,
+    "createdAt": "2026-12-22T15:53:26.835Z",
+    "updatedAt": "2026-12-24T06:10:22.550Z"
+  }
+]

@@ -1,0 +1,2189 @@
+{
+  "company": "company-m2w",
+  "detachedAt": "2026-11-23T09:13:48.725Z",
+  "bundles": [
+    {
+      "call": {
+        "callId": "samvaad-98b4bbfc-8",
+        "interactionId": "20261123/30144248-14:31:41-aw11c7fe",
+        "connectionId": "a7971842-48-58f2c77f-db32",
+        "customerId": "cust-6d2a00ea",
+        "leadId": "lead-378bad73",
+        "agentId": "agent-bambora-sales",
+        "agentName": "Bambora Farms Sales Agent",
+        "direction": "inbound",
+        "channel": "samvaad_inbound",
+        "status": "completed",
+        "source": "sarvam_analytics_sync",
+        "appId": "M2w-real-es-1ca006c2-df81",
+        "appVersion": "54",
+        "deploymentId": "M2W-Realty--9492d89e-2e05",
+        "userPhoneNumber": "+919267970341",
+        "agentPhoneNumber": "+917965860856",
+        "normalizedPhone": "+919267970341",
+        "startedAt": "2026-11-23T09:01:41.000Z",
+        "endedAt": "2026-11-23T09:02:16.000Z",
+        "webhookReceivedAt": "2026-11-23T09:04:03.144Z",
+        "durationSeconds": 45.87791442871094,
+        "transcriptId": "tr-5b89a979",
+        "recordingId": "rec-50118342",
+        "transcriptTurns": [
+          {
+            "speaker": "assistant",
+            "text": "Namaste! PR sparkz mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?",
+            "timestamp": "2026-11-23T09:01:41.000Z",
+            "latencyMs": null,
+            "language": ""
+          },
+          {
+            "speaker": "user",
+            "text": "हेलो।",
+            "timestamp": "2026-11-23T09:01:41.000Z",
+            "latencyMs": null,
+            "language": ""
+          },
+          {
+            "speaker": "assistant",
+            "text": "नमस्ते जी! बताइए, मैं आपकी किस तरह से help कर सकती हूँ?",
+            "timestamp": "2026-11-23T09:01:41.000Z",
+            "latencyMs": null,
+            "language": ""
+          },
+          {
+            "speaker": "user",
+            "text": "मुझे वेबसाइट बनवानी है, बन जाएगी?",
+            "timestamp": "2026-11-23T09:01:41.000Z",
+            "latencyMs": null,
+            "language": ""
+          },
+          {
+            "speaker": "assistant",
+            "text": "हाँ जी, बिल्कुल बन जाएगी। PR sparkz में हम brand strategy और creative execution में help करते हैं, जिससे आपकी website सिर्फ एक page नहीं बल्कि आपके business की एक पहचान बने। वैसे, क्या आप अपने business के बारे में थोड़ा बता सकते हैं?",
+            "timestamp": "2026-11-23T09:01:41.000Z",
+            "latencyMs": null,
+            "language": ""
+          },
+          {
+            "speaker": "user",
+            "text": "एक बार मुझे प्राइसेस बताना क्या है?",
+            "timestamp": "2026-11-23T09:01:41.000Z",
+            "latencyMs": null,
+            "language": ""
+          },
+          {
+            "speaker": "assistant",
+            "text": "देखिए, pricing actually आपके goals और scope पर depend करती है। मैं अंदाज़े से कोई number बताने के बजाय, आपकी requirements समझ लेती हूँ और फिर हमारी team आपको एक सही proposal भेज देगी। क्या मैं जान सकती हूँ कि आप website पर क्या-क्या features चाहते हैं?",
+            "timestamp": "2026-11-23T09:01:41.000Z",
+            "latencyMs": null,
+            "language": ""
+          }
+        ],
+        "transcriptText": "AI Agent: Namaste! PR sparkz mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?\nCustomer: हेलो।\nAI Agent: नमस्ते जी! बताइए, मैं आपकी किस तरह से help कर सकती हूँ?\nCustomer: मुझे वेबसाइट बनवानी है, बन जाएगी?\nAI Agent: हाँ जी, बिल्कुल बन जाएगी। PR sparkz में हम brand strategy और creative execution में help करते हैं, जिससे आपकी website सिर्फ एक page नहीं बल्कि आपके business की एक पहचान बने। वैसे, क्या आप अपने business के बारे में थोड़ा बता सकते हैं?\nCustomer: एक बार मुझे प्राइसेस बताना क्या है?\nAI Agent: देखिए, pricing actually आपके goals और scope पर depend करती है। मैं अंदाज़े से कोई number बताने के बजाय, आपकी requirements समझ लेती हूँ और फिर हमारी team आपको एक सही proposal भेज देगी। क्या मैं जान सकती हूँ कि आप website पर क्या-क्या features चाहते हैं?",
+        "aiSummary": "The transcript is incomplete and lacks substance regarding real estate. The customer inquired about website development and pricing, which falls outside the scope of M2W Realty's Bambora Farms project. No real estate facts were explicitly stated.",
+        "summaryId": "sum-fd158277",
+        "summaryStatus": "Summary Ready",
+        "transcriptStatus": "available",
+        "sentiment": "Neutral",
+        "callOutcome": "Interested / Warm Enquiry",
+        "brochureRequested": false,
+        "humanExecutiveRequested": false,
+        "objections": [],
+        "analysis": {
+          "business": "M2W Realty",
+          "project": "Bambora Farms",
+          "call_id": "samvaad-98b4bbfc-8",
+          "interaction_id": "20261123/30144248-14:31:41-aw11c7fe",
+          "direction": "inbound",
+          "from_number": "+919267970341",
+          "to_number": "+917965860856",
+          "duration_seconds": 45.87791442871094,
+          "customer_name": null,
+          "customer_location": null,
+          "preferred_location": null,
+          "preferred_property_location": null,
+          "existing_or_new_customer": "unknown",
+          "preferred_language": null,
+          "intent": "unknown",
+          "purpose": "unknown",
+          "buying_purpose": "not_discussed",
+          "budget": null,
+          "rate_quoted": null,
+          "rate_unit": null,
+          "rate_source": "unknown",
+          "preferred_property": null,
+          "property_type": null,
+          "required_plot_size": null,
+          "purchase_timeline": null,
+          "referral_source": null,
+          "referred_by": null,
+          "property_reference_id": null,
+          "amenities_requested": [],
+          "questions_asked": [
+            "Website banwani hai, ban jayegi?",
+            "Prices kya hain?"
+          ],
+          "objections": [],
+          "previous_requests": [
+            "Can you build a website?",
+            "What are the prices?"
+          ],
+          "interest_level": "WARM",
+          "sentiment": "Neutral",
+          "call_outcome": null,
+          "site_visit_requested": false,
+          "site_visit_confirmed": false,
+          "preferred_visit_time": null,
+          "callback_requested": false,
+          "preferred_callback_time": null,
+          "whatsapp_consent": false,
+          "recording_consent": false,
+          "brochure_requested": false,
+          "human_followup_required": false,
+          "do_not_call": false,
+          "summary": "The transcript is incomplete and lacks substance regarding real estate. The customer inquired about website development and pricing, which falls outside the scope of M2W Realty's Bambora Farms project. No real estate facts were explicitly stated.",
+          "next_action": "Human review",
+          "next_actions": [
+            "Human review"
+          ],
+          "pending_team_actions": [],
+          "status": "samvaad_ai_extracted",
+          "created_at": "2026-11-23T09:04:04.153Z"
+        },
+        "finalAgentVariables": {
+          "user_name": "",
+          "call_summary": "The customer inquired about getting a website built and asked for the pricing details.",
+          "budget_interest": "",
+          "callback_requested": false,
+          "customer_city": "",
+          "customer_questions": "Can you build a website?, What are the prices?",
+          "lead_disposition": "warm",
+          "prior_enquiry": "false",
+          "site_visit_requested": false,
+          "whatsapp_consent": false,
+          "initial_greeting": "Namaste! PR sparkz mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?"
+        },
+        "outputAgentVariables": {
+          "user_name": "",
+          "call_summary": "The customer inquired about getting a website built and asked for the pricing details.",
+          "budget_interest": "",
+          "callback_requested": false,
+          "customer_city": "",
+          "customer_questions": "Can you build a website?, What are the prices?",
+          "lead_disposition": "warm",
+          "prior_enquiry": "false",
+          "site_visit_requested": false,
+          "whatsapp_consent": false,
+          "initial_greeting": "Namaste! PR sparkz mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?"
+        },
+        "channelInfo": {
+          "ended_by": "USER_ENDS",
+          "channel_provider": "vobiz",
+          "language_name": "Hindi",
+          "user_contact_masked": "+91******0341",
+          "avg_agent_response_time_s": 0.52,
+          "is_debug_call": false
+        },
+        "interestClassification": "WARM",
+        "recordingReference": "",
+        "recordingConsent": false,
+        "failureReason": "",
+        "estimatedUsageCostUsd": 0,
+        "avgResponseLatencyMs": 520,
+        "n8nDispatched": false,
+        "n8nExecutionStatus": "skipped",
+        "transferId": "",
+        "transferRequested": false,
+        "transferTriggerReason": "",
+        "transferDestination": "",
+        "transferStatus": "",
+        "providerEndReason": "",
+        "forwardedInteractionId": "",
+        "forwardedRecordingAvailable": false,
+        "callbackRequired": false,
+        "callbackStatus": "",
+        "isSample": false,
+        "createdAt": "2026-11-23T09:04:04.445Z",
+        "updatedAt": "2026-11-23T09:04:05.438Z"
+      },
+      "transcripts": [
+        {
+          "transcriptId": "tr-5b89a979",
+          "callId": "samvaad-98b4bbfc-8",
+          "interactionId": "20261123/30144248-14:31:41-aw11c7fe",
+          "customerId": "cust-6d2a00ea",
+          "source": "sarvam_analytics_sync",
+          "language": "Hindi",
+          "turns": [
+            {
+              "role": "agent",
+              "speaker": "assistant",
+              "text": "Namaste! PR sparkz mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T09:01:41.000Z"
+            },
+            {
+              "role": "user",
+              "speaker": "user",
+              "text": "हेलो।",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T09:01:41.000Z"
+            },
+            {
+              "role": "agent",
+              "speaker": "assistant",
+              "text": "नमस्ते जी! बताइए, मैं आपकी किस तरह से help कर सकती हूँ?",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T09:01:41.000Z"
+            },
+            {
+              "role": "user",
+              "speaker": "user",
+              "text": "मुझे वेबसाइट बनवानी है, बन जाएगी?",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T09:01:41.000Z"
+            },
+            {
+              "role": "agent",
+              "speaker": "assistant",
+              "text": "हाँ जी, बिल्कुल बन जाएगी। PR sparkz में हम brand strategy और creative execution में help करते हैं, जिससे आपकी website सिर्फ एक page नहीं बल्कि आपके business की एक पहचान बने। वैसे, क्या आप अपने business के बारे में थोड़ा बता सकते हैं?",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T09:01:41.000Z"
+            },
+            {
+              "role": "user",
+              "speaker": "user",
+              "text": "एक बार मुझे प्राइसेस बताना क्या है?",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T09:01:41.000Z"
+            },
+            {
+              "role": "agent",
+              "speaker": "assistant",
+              "text": "देखिए, pricing actually आपके goals और scope पर depend करती है। मैं अंदाज़े से कोई number बताने के बजाय, आपकी requirements समझ लेती हूँ और फिर हमारी team आपको एक सही proposal भेज देगी। क्या मैं जान सकती हूँ कि आप website पर क्या-क्या features चाहते हैं?",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T09:01:41.000Z"
+            }
+          ],
+          "fullText": "AI Agent: Namaste! PR sparkz mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?\nCustomer: हेलो।\nAI Agent: नमस्ते जी! बताइए, मैं आपकी किस तरह से help कर सकती हूँ?\nCustomer: मुझे वेबसाइट बनवानी है, बन जाएगी?\nAI Agent: हाँ जी, बिल्कुल बन जाएगी। PR sparkz में हम brand strategy और creative execution में help करते हैं, जिससे आपकी website सिर्फ एक page नहीं बल्कि आपके business की एक पहचान बने। वैसे, क्या आप अपने business के बारे में थोड़ा बता सकते हैं?\nCustomer: एक बार मुझे प्राइसेस बताना क्या है?\nAI Agent: देखिए, pricing actually आपके goals और scope पर depend करती है। मैं अंदाज़े से कोई number बताने के बजाय, आपकी requirements समझ लेती हूँ और फिर हमारी team आपको एक सही proposal भेज देगी। क्या मैं जान सकती हूँ कि आप website पर क्या-क्या features चाहते हैं?",
+          "rawPayload": [
+            {
+              "role": "agent",
+              "text": "Namaste! PR sparkz mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?"
+            },
+            {
+              "role": "user",
+              "text": "हेलो।"
+            },
+            {
+              "role": "agent",
+              "text": "नमस्ते जी! बताइए, मैं आपकी किस तरह से help कर सकती हूँ?"
+            },
+            {
+              "role": "user",
+              "text": "मुझे वेबसाइट बनवानी है, बन जाएगी?"
+            },
+            {
+              "role": "agent",
+              "text": "हाँ जी, बिल्कुल बन जाएगी। PR sparkz में हम brand strategy और creative execution में help करते हैं, जिससे आपकी website सिर्फ एक page नहीं बल्कि आपके business की एक पहचान बने। वैसे, क्या आप अपने business के बारे में थोड़ा बता सकते हैं?"
+            },
+            {
+              "role": "user",
+              "text": "एक बार मुझे प्राइसेस बताना क्या है?"
+            },
+            {
+              "role": "agent",
+              "text": "देखिए, pricing actually आपके goals और scope पर depend करती है। मैं अंदाज़े से कोई number बताने के बजाय, आपकी requirements समझ लेती हूँ और फिर हमारी team आपको एक सही proposal भेज देगी। क्या मैं जान सकती हूँ कि आप website पर क्या-क्या features चाहते हैं?"
+            }
+          ],
+          "isSample": false,
+          "createdAt": "2026-11-23T09:04:04.596Z",
+          "updatedAt": "2026-11-23T09:04:04.596Z"
+        }
+      ],
+      "summaries": [
+        {
+          "summaryId": "sum-fd158277",
+          "callId": "samvaad-98b4bbfc-8",
+          "interactionId": "20261123/30144248-14:31:41-aw11c7fe",
+          "customerId": "cust-6d2a00ea",
+          "leadId": "lead-378bad73",
+          "transcript": "AI Agent: Namaste! PR sparkz mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?\nCustomer: हेलो।\nAI Agent: नमस्ते जी! बताइए, मैं आपकी किस तरह से help कर सकती हूँ?\nCustomer: मुझे वेबसाइट बनवानी है, बन जाएगी?\nAI Agent: हाँ जी, बिल्कुल बन जाएगी। PR sparkz में हम brand strategy और creative execution में help करते हैं, जिससे आपकी website सिर्फ एक page नहीं बल्कि आपके business की एक पहचान बने। वैसे, क्या आप अपने business के बारे में थोड़ा बता सकते हैं?\nCustomer: एक बार मुझे प्राइसेस बताना क्या है?\nAI Agent: देखिए, pricing actually आपके goals और scope पर depend करती है। मैं अंदाज़े से कोई number बताने के बजाय, आपकी requirements समझ लेती हूँ और फिर हमारी team आपको एक सही proposal भेज देगी। क्या मैं जान सकती हूँ कि आप website पर क्या-क्या features चाहते हैं?",
+          "transcriptTurns": [
+            {
+              "speaker": "assistant",
+              "text": "Namaste! PR sparkz mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?",
+              "timestamp": "2026-11-23T09:01:41.000Z",
+              "language": ""
+            },
+            {
+              "speaker": "user",
+              "text": "हेलो।",
+              "timestamp": "2026-11-23T09:01:41.000Z",
+              "language": ""
+            },
+            {
+              "speaker": "assistant",
+              "text": "नमस्ते जी! बताइए, मैं आपकी किस तरह से help कर सकती हूँ?",
+              "timestamp": "2026-11-23T09:01:41.000Z",
+              "language": ""
+            },
+            {
+              "speaker": "user",
+              "text": "मुझे वेबसाइट बनवानी है, बन जाएगी?",
+              "timestamp": "2026-11-23T09:01:41.000Z",
+              "language": ""
+            },
+            {
+              "speaker": "assistant",
+              "text": "हाँ जी, बिल्कुल बन जाएगी। PR sparkz में हम brand strategy और creative execution में help करते हैं, जिससे आपकी website सिर्फ एक page नहीं बल्कि आपके business की एक पहचान बने। वैसे, क्या आप अपने business के बारे में थोड़ा बता सकते हैं?",
+              "timestamp": "2026-11-23T09:01:41.000Z",
+              "language": ""
+            },
+            {
+              "speaker": "user",
+              "text": "एक बार मुझे प्राइसेस बताना क्या है?",
+              "timestamp": "2026-11-23T09:01:41.000Z",
+              "language": ""
+            },
+            {
+              "speaker": "assistant",
+              "text": "देखिए, pricing actually आपके goals और scope पर depend करती है। मैं अंदाज़े से कोई number बताने के बजाय, आपकी requirements समझ लेती हूँ और फिर हमारी team आपको एक सही proposal भेज देगी। क्या मैं जान सकती हूँ कि आप website पर क्या-क्या features चाहते हैं?",
+              "timestamp": "2026-11-23T09:01:41.000Z",
+              "language": ""
+            }
+          ],
+          "transcriptStatus": "available",
+          "summaryText": "The transcript is incomplete and lacks substance regarding real estate. The customer inquired about website development and pricing, which falls outside the scope of M2W Realty's Bambora Farms project. No real estate facts were explicitly stated.",
+          "originalAiOutput": {
+            "summaryText": "The transcript is incomplete and lacks substance regarding real estate. The customer inquired about website development and pricing, which falls outside the scope of M2W Realty's Bambora Farms project. No real estate facts were explicitly stated.",
+            "interestLevel": "WARM",
+            "sentiment": "Neutral",
+            "callOutcome": "Interested / Warm Enquiry",
+            "objections": [],
+            "nextActions": [
+              "Human review"
+            ],
+            "pendingTeamActions": [],
+            "structuredLeadData": {
+              "customer": {
+                "customerName": "Sumit",
+                "phone": "+919267970341",
+                "customerLocation": null,
+                "existingOrNewCustomer": "unknown",
+                "preferredLanguage": null
+              },
+              "property": {
+                "propertyType": null,
+                "preferredPropertyLocation": null,
+                "requiredPlotSize": null,
+                "buyingPurpose": "not_discussed",
+                "budgetMin": null,
+                "budgetMax": null,
+                "budgetCurrency": null,
+                "budgetText": null,
+                "rateQuoted": null,
+                "rateUnit": null,
+                "rateSource": null,
+                "purchaseTimeline": null,
+                "referralSource": null,
+                "referredBy": null,
+                "propertyReferenceId": null,
+                "amenitiesOrFeaturesRequested": []
+              },
+              "sales": {
+                "interestLevel": "WARM",
+                "sentiment": "Neutral",
+                "objections": [],
+                "questionsAsked": [
+                  "Website banwani hai, ban jayegi?",
+                  "Prices kya hain?"
+                ],
+                "siteVisitRequested": false,
+                "preferredSiteVisitDateTime": null,
+                "siteVisitConfirmed": false,
+                "callbackRequested": false,
+                "preferredCallbackDateTime": null,
+                "whatsappConsent": false,
+                "brochureRequested": false,
+                "humanExecutiveRequested": false,
+                "doNotCall": false,
+                "callOutcome": "Interested / Warm Enquiry",
+                "nextActions": [
+                  "Human review"
+                ],
+                "pendingTeamActions": []
+              }
+            }
+          },
+          "structuredLeadData": {
+            "customer": {
+              "customerName": "Sumit",
+              "phone": "+919267970341",
+              "customerLocation": null,
+              "existingOrNewCustomer": "unknown",
+              "preferredLanguage": null
+            },
+            "property": {
+              "propertyType": null,
+              "preferredPropertyLocation": null,
+              "requiredPlotSize": null,
+              "buyingPurpose": "not_discussed",
+              "budgetMin": null,
+              "budgetMax": null,
+              "budgetCurrency": null,
+              "budgetText": null,
+              "rateQuoted": null,
+              "rateUnit": null,
+              "rateSource": null,
+              "purchaseTimeline": null,
+              "referralSource": null,
+              "referredBy": null,
+              "propertyReferenceId": null,
+              "amenitiesOrFeaturesRequested": []
+            },
+            "sales": {
+              "interestLevel": "WARM",
+              "sentiment": "Neutral",
+              "objections": [],
+              "questionsAsked": [
+                "Website banwani hai, ban jayegi?",
+                "Prices kya hain?"
+              ],
+              "siteVisitRequested": false,
+              "preferredSiteVisitDateTime": null,
+              "siteVisitConfirmed": false,
+              "callbackRequested": false,
+              "preferredCallbackDateTime": null,
+              "whatsappConsent": false,
+              "brochureRequested": false,
+              "humanExecutiveRequested": false,
+              "doNotCall": false,
+              "callOutcome": "Interested / Warm Enquiry",
+              "nextActions": [
+                "Human review"
+              ],
+              "pendingTeamActions": []
+            }
+          },
+          "correctionHistory": [],
+          "adminEdited": false,
+          "interestLevel": "WARM",
+          "sentiment": "Neutral",
+          "callOutcome": "Interested / Warm Enquiry",
+          "objections": [],
+          "questionsAsked": [
+            "Website banwani hai, ban jayegi?",
+            "Prices kya hain?"
+          ],
+          "nextActions": [
+            "Human review"
+          ],
+          "pendingTeamActions": [],
+          "analysisStatus": "Summary Ready",
+          "analysisSource": "samvaad_ai_extracted",
+          "modelVersion": "sarvam-105b-conversations",
+          "lastError": "",
+          "retryCount": 0,
+          "analyzedAt": "2026-11-23T09:04:05.186Z",
+          "isSample": false,
+          "createdAt": "2026-11-23T09:04:05.146Z",
+          "updatedAt": "2026-11-23T09:04:05.218Z"
+        }
+      ],
+      "recordings": [
+        {
+          "recordingId": "rec-50118342",
+          "callId": "samvaad-98b4bbfc-8",
+          "interactionId": "20261123/30144248-14:31:41-aw11c7fe",
+          "customerId": "cust-6d2a00ea",
+          "source": "samvaad_webhook",
+          "storagePath": "",
+          "mimeType": "audio/wav",
+          "sizeBytes": 0,
+          "durationSeconds": 45.87791442871094,
+          "consentGranted": false,
+          "consentBasis": "Blocked by recording consent requirement (explicit caller consent not recorded)",
+          "status": "blocked_no_consent",
+          "lastError": "",
+          "fetchedAt": "2026-11-23T09:04:04.671Z",
+          "isSample": false,
+          "createdAt": "2026-11-23T09:04:04.734Z",
+          "updatedAt": "2026-11-23T09:04:04.734Z"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "evt-8bcc77cc",
+          "callId": "samvaad-98b4bbfc-8",
+          "interactionId": "20261123/30144248-14:31:41-aw11c7fe",
+          "attemptId": "",
+          "customerId": "cust-6d2a00ea",
+          "eventType": "crm_synced",
+          "source": "sarvam_analytics_sync",
+          "payloadHash": "e251de07f06305c129e8b57d",
+          "status": "processed",
+          "retryCount": 0,
+          "nextRetryAt": "",
+          "lastError": "",
+          "metadata": {
+            "leadId": "lead-378bad73",
+            "transcriptId": "tr-5b89a979",
+            "recordingStatus": "blocked_no_consent",
+            "memoryId": "mem-c3b495c8"
+          },
+          "createdAt": "2026-11-23T09:04:05.544Z",
+          "updatedAt": "2026-11-23T09:04:05.544Z"
+        },
+        {
+          "eventId": "evt-3033958f",
+          "callId": "samvaad-98b4bbfc-8",
+          "interactionId": "20261123/30144248-14:31:41-aw11c7fe",
+          "attemptId": "",
+          "customerId": "cust-6d2a00ea",
+          "eventType": "call_summary_generated",
+          "source": "samvaad_ai_extracted",
+          "payloadHash": "",
+          "status": "processed",
+          "retryCount": 0,
+          "nextRetryAt": "",
+          "lastError": "",
+          "metadata": {
+            "summaryId": "sum-fd158277",
+            "analysisStatus": "Summary Ready",
+            "interestLevel": "WARM",
+            "appointmentCreated": false,
+            "doNotCall": false
+          },
+          "createdAt": "2026-11-23T09:04:05.475Z",
+          "updatedAt": "2026-11-23T09:04:05.475Z"
+        }
+      ]
+    },
+    {
+      "call": {
+        "callId": "out-7ff78dc6-8",
+        "interactionId": "20261123/30144248-14:15:49-aw1b11b1",
+        "attemptId": "442acaba-2b1c-45f8-90e4-8b3054271558",
+        "connectionId": "a7971842-48-58f2c77f-db32",
+        "customerId": "cust-6d2a00ea",
+        "leadId": "lead-378bad73",
+        "agentId": "agent-bambora-sales",
+        "agentName": "Bambora Farms Sales Agent",
+        "direction": "outbound",
+        "channel": "samvaad_outbound",
+        "status": "completed",
+        "source": "sarvam_analytics_sync",
+        "appId": "M2w-real-es-1ca006c2-df81",
+        "appVersion": "54",
+        "deploymentId": "M2W-Realty--9492d89e-2e05",
+        "userPhoneNumber": "+919267970341",
+        "agentPhoneNumber": "+917965860856",
+        "normalizedPhone": "+919267970341",
+        "startedAt": "2026-11-23T08:45:49.000Z",
+        "endedAt": "2026-11-23T08:47:10.000Z",
+        "webhookReceivedAt": "2026-11-23T08:48:03.012Z",
+        "durationSeconds": 78.85895538330078,
+        "transcriptId": "tr-dbf66ceb",
+        "recordingId": "rec-6524fb06",
+        "transcriptTurns": [
+          {
+            "speaker": "assistant",
+            "text": "Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+            "timestamp": "2026-11-23T08:45:49.000Z",
+            "latencyMs": null,
+            "language": ""
+          },
+          {
+            "speaker": "user",
+            "text": "जी बताइए।",
+            "timestamp": "2026-11-23T08:45:49.000Z",
+            "latencyMs": null,
+            "language": ""
+          },
+          {
+            "speaker": "assistant",
+            "text": "धन्यवाद। दरअसल, PR sparkz startups और growing businesses को brand strategy, storytelling और digital marketing के ज़रिए एक मज़बूत brand बनाने में help करता है। हम सिर्फ ads या social posts पर focus नहीं करते, बल्कि पूरे brand की growth पर काम करते हैं। क्या आप अपने business के लिए brand building या marketing में interested हैं?",
+            "timestamp": "2026-11-23T08:45:49.000Z",
+            "latencyMs": null,
+            "language": ""
+          },
+          {
+            "speaker": "user",
+            "text": "हाँ जी बताइए मेरा एक फार्म हाउस है मुझे उसकी मार्केटिंग करनी है।",
+            "timestamp": "2026-11-23T08:45:49.000Z",
+            "latencyMs": null,
+            "language": ""
+          },
+          {
+            "speaker": "assistant",
+            "text": "अरे वाह, यह तो बहुत अच्छी बात है। फार्म हाउस की marketing के लिए storytelling और सही positioning बहुत ज़रूरी होती है ताकि लोग उससे connect कर सकें। वैसे, क्या आप अपने फार्म हाउस को एक luxury destination बनाना चाहते हैं या फिर इसे investment और rentals के लिए promote करना चाहते हैं?",
+            "timestamp": "2026-11-23T08:45:49.000Z",
+            "latencyMs": null,
+            "language": ""
+          },
+          {
+            "speaker": "user",
+            "text": "रेंट के लिए करना है, मुझे तरीके बताओ कैसे कर सकता हूँ और आपके यहाँ से।",
+            "timestamp": "2026-11-23T08:45:49.000Z",
+            "latencyMs": null,
+            "language": ""
+          },
+          {
+            "speaker": "assistant",
+            "text": "देखिए, rentals के लिए हम आपके फार्म हाउस की एक unique identity बनाएंगे और सही target audience तक पहुँचने के लिए digital marketing और PR का use करेंगे। इससे आपकी visibility बढ़ेगी और bookings भी। \n\nवैसे, सही plan बनाने के लिए मुझे आपके business goals को और detail में समझना होगा। क्या मैं आपकी call हमारे senior executive से connect कर दूँ, जो आपको इसके सही तरीके और strategy बता सकें?",
+            "timestamp": "2026-11-23T08:45:49.000Z",
+            "latencyMs": null,
+            "language": ""
+          },
+          {
+            "speaker": "user",
+            "text": "हाँ जी करो।",
+            "timestamp": "2026-11-23T08:45:49.000Z",
+            "latencyMs": null,
+            "language": ""
+          }
+        ],
+        "transcriptText": "AI Agent: Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?\nCustomer: जी बताइए।\nAI Agent: धन्यवाद। दरअसल, PR sparkz startups और growing businesses को brand strategy, storytelling और digital marketing के ज़रिए एक मज़बूत brand बनाने में help करता है। हम सिर्फ ads या social posts पर focus नहीं करते, बल्कि पूरे brand की growth पर काम करते हैं। क्या आप अपने business के लिए brand building या marketing में interested हैं?\nCustomer: हाँ जी बताइए मेरा एक फार्म हाउस है मुझे उसकी मार्केटिंग करनी है।\nAI Agent: अरे वाह, यह तो बहुत अच्छी बात है। फार्म हाउस की marketing के लिए storytelling और सही positioning बहुत ज़रूरी होती है ताकि लोग उससे connect कर सकें। वैसे, क्या आप अपने फार्म हाउस को एक luxury destination बनाना चाहते हैं या फिर इसे investment और rentals के लिए promote करना चाहते हैं?\nCustomer: रेंट के लिए करना है, मुझे तरीके बताओ कैसे कर सकता हूँ और आपके यहाँ से।\nAI Agent: देखिए, rentals के लिए हम आपके फार्म हाउस की एक unique identity बनाएंगे और सही target audience तक पहुँचने के लिए digital marketing और PR का use करेंगे। इससे आपकी visibility बढ़ेगी और bookings भी। \n\nवैसे, सही plan बनाने के लिए मुझे आपके business goals को और detail में समझना होगा। क्या मैं आपकी call हमारे senior executive से connect कर दूँ, जो आपको इसके सही तरीके और strategy बता सकें?\nCustomer: हाँ जी करो।",
+        "aiSummary": "The agent from PR Sparkz contacted the customer to offer brand strategy and digital marketing services. The customer stated they have a farmhouse and want to promote it for rentals, asking for methods and how PR Sparkz can help. The agent explained that they would build a unique identity and use digital marketing and PR to increase visibility and bookings. The agent then asked to connect the customer with a senior executive to discuss business goals and strategy in detail. The customer agreed. The transcript does not contain details about a real estate transaction at Bambora Farms, budget, plot size, or property specifics. It is incomplete regarding real estate sales details.",
+        "summaryId": "sum-5410911a",
+        "summaryStatus": "Summary Ready",
+        "transcriptStatus": "available",
+        "sentiment": "Neutral",
+        "callOutcome": "Human Executive Follow-Up Needed",
+        "brochureRequested": false,
+        "humanExecutiveRequested": true,
+        "objections": [],
+        "analysis": {
+          "business": "M2W Realty",
+          "project": "Bambora Farms",
+          "call_id": "out-7ff78dc6-8",
+          "interaction_id": "20261123/30144248-14:15:49-aw1b11b1",
+          "direction": "outbound",
+          "from_number": "+919267970341",
+          "to_number": "+917965860856",
+          "duration_seconds": 78.85895538330078,
+          "customer_name": "Sumit",
+          "customer_location": null,
+          "preferred_location": null,
+          "preferred_property_location": null,
+          "existing_or_new_customer": "unknown",
+          "preferred_language": "Hindi",
+          "intent": "general",
+          "purpose": "other",
+          "buying_purpose": "not_discussed",
+          "budget": null,
+          "rate_quoted": null,
+          "rate_unit": null,
+          "rate_source": "unknown",
+          "preferred_property": null,
+          "property_type": null,
+          "required_plot_size": null,
+          "purchase_timeline": null,
+          "referral_source": null,
+          "referred_by": null,
+          "property_reference_id": null,
+          "amenities_requested": [],
+          "questions_asked": [
+            "How can I market my farmhouse for rent?",
+            "How can PR sparkz help with this?"
+          ],
+          "objections": [],
+          "previous_requests": [
+            "How can I market my farmhouse for rentals through your services?"
+          ],
+          "interest_level": "HOT",
+          "sentiment": "Neutral",
+          "call_outcome": null,
+          "site_visit_requested": false,
+          "site_visit_confirmed": false,
+          "preferred_visit_time": null,
+          "callback_requested": false,
+          "preferred_callback_time": null,
+          "whatsapp_consent": false,
+          "recording_consent": false,
+          "brochure_requested": false,
+          "human_followup_required": true,
+          "do_not_call": false,
+          "summary": "The agent from PR Sparkz contacted the customer to offer brand strategy and digital marketing services. The customer stated they have a farmhouse and want to promote it for rentals, asking for methods and how PR Sparkz can help. The agent explained that they would build a unique identity and use digital marketing and PR to increase visibility and bookings. The agent then asked to connect the customer with a senior executive to discuss business goals and strategy in detail. The customer agreed. The transcript does not contain details about a real estate transaction at Bambora Farms, budget, plot size, or property specifics. It is incomplete regarding real estate sales details.",
+          "next_action": "Connect customer with senior executive for brand strategy and rental marketing discussion.",
+          "next_actions": [
+            "Connect customer with senior executive"
+          ],
+          "pending_team_actions": [
+            "Schedule senior executive callback to discuss farmhouse rental marketing strategy"
+          ],
+          "status": "samvaad_ai_extracted",
+          "created_at": "2026-11-23T08:48:05.138Z"
+        },
+        "finalAgentVariables": {
+          "user_name": "Sumit",
+          "initial_greeting": "Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+          "customer_city": "",
+          "budget_interest": "",
+          "prior_enquiry": "true",
+          "call_summary": "The customer wants to market his farmhouse for rentals and agreed to be connected with a senior executive for a detailed strategy.",
+          "callback_requested": false,
+          "customer_questions": "How can I market my farmhouse for rentals through your services?",
+          "lead_disposition": "hot",
+          "site_visit_requested": false,
+          "whatsapp_consent": false
+        },
+        "outputAgentVariables": {
+          "user_name": "Sumit",
+          "initial_greeting": "Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+          "customer_city": "",
+          "budget_interest": "",
+          "prior_enquiry": "true",
+          "call_summary": "The customer wants to market his farmhouse for rentals and agreed to be connected with a senior executive for a detailed strategy.",
+          "callback_requested": false,
+          "customer_questions": "How can I market my farmhouse for rentals through your services?",
+          "lead_disposition": "hot",
+          "site_visit_requested": false,
+          "whatsapp_consent": false
+        },
+        "channelInfo": {
+          "ended_by": "CALL_TRANSFER",
+          "channel_provider": "vobiz",
+          "language_name": "Hindi",
+          "user_contact_masked": "+91******0341",
+          "avg_agent_response_time_s": 0.62,
+          "is_debug_call": false
+        },
+        "interestClassification": "HOT",
+        "recordingReference": "",
+        "recordingConsent": false,
+        "failureReason": "",
+        "estimatedUsageCostUsd": 0,
+        "avgResponseLatencyMs": 620,
+        "n8nDispatched": false,
+        "n8nExecutionStatus": "skipped",
+        "transferId": "tr-6c5f6216-2",
+        "transferRequested": true,
+        "transferTriggerReason": "Customer asked for verified pricing, discounts, or legal/RERA details",
+        "transferDestination": "+919311906379",
+        "transferStatus": "connected_to_executive",
+        "providerEndReason": "CALL_TRANSFER",
+        "forwardedInteractionId": "",
+        "forwardedRecordingAvailable": false,
+        "callbackRequired": false,
+        "callbackStatus": "none",
+        "isSample": false,
+        "createdAt": "2026-11-23T08:48:05.473Z",
+        "updatedAt": "2026-11-23T08:48:06.510Z"
+      },
+      "transcripts": [
+        {
+          "transcriptId": "tr-dbf66ceb",
+          "callId": "out-7ff78dc6-8",
+          "interactionId": "20261123/30144248-14:15:49-aw1b11b1",
+          "customerId": "cust-6d2a00ea",
+          "source": "sarvam_analytics_sync",
+          "language": "Hindi",
+          "turns": [
+            {
+              "role": "agent",
+              "speaker": "assistant",
+              "text": "Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T08:45:49.000Z"
+            },
+            {
+              "role": "user",
+              "speaker": "user",
+              "text": "जी बताइए।",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T08:45:49.000Z"
+            },
+            {
+              "role": "agent",
+              "speaker": "assistant",
+              "text": "धन्यवाद। दरअसल, PR sparkz startups और growing businesses को brand strategy, storytelling और digital marketing के ज़रिए एक मज़बूत brand बनाने में help करता है। हम सिर्फ ads या social posts पर focus नहीं करते, बल्कि पूरे brand की growth पर काम करते हैं। क्या आप अपने business के लिए brand building या marketing में interested हैं?",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T08:45:49.000Z"
+            },
+            {
+              "role": "user",
+              "speaker": "user",
+              "text": "हाँ जी बताइए मेरा एक फार्म हाउस है मुझे उसकी मार्केटिंग करनी है।",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T08:45:49.000Z"
+            },
+            {
+              "role": "agent",
+              "speaker": "assistant",
+              "text": "अरे वाह, यह तो बहुत अच्छी बात है। फार्म हाउस की marketing के लिए storytelling और सही positioning बहुत ज़रूरी होती है ताकि लोग उससे connect कर सकें। वैसे, क्या आप अपने फार्म हाउस को एक luxury destination बनाना चाहते हैं या फिर इसे investment और rentals के लिए promote करना चाहते हैं?",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T08:45:49.000Z"
+            },
+            {
+              "role": "user",
+              "speaker": "user",
+              "text": "रेंट के लिए करना है, मुझे तरीके बताओ कैसे कर सकता हूँ और आपके यहाँ से।",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T08:45:49.000Z"
+            },
+            {
+              "role": "agent",
+              "speaker": "assistant",
+              "text": "देखिए, rentals के लिए हम आपके फार्म हाउस की एक unique identity बनाएंगे और सही target audience तक पहुँचने के लिए digital marketing और PR का use करेंगे। इससे आपकी visibility बढ़ेगी और bookings भी। \n\nवैसे, सही plan बनाने के लिए मुझे आपके business goals को और detail में समझना होगा। क्या मैं आपकी call हमारे senior executive से connect कर दूँ, जो आपको इसके सही तरीके और strategy बता सकें?",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T08:45:49.000Z"
+            },
+            {
+              "role": "user",
+              "speaker": "user",
+              "text": "हाँ जी करो।",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T08:45:49.000Z"
+            }
+          ],
+          "fullText": "AI Agent: Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?\nCustomer: जी बताइए।\nAI Agent: धन्यवाद। दरअसल, PR sparkz startups और growing businesses को brand strategy, storytelling और digital marketing के ज़रिए एक मज़बूत brand बनाने में help करता है। हम सिर्फ ads या social posts पर focus नहीं करते, बल्कि पूरे brand की growth पर काम करते हैं। क्या आप अपने business के लिए brand building या marketing में interested हैं?\nCustomer: हाँ जी बताइए मेरा एक फार्म हाउस है मुझे उसकी मार्केटिंग करनी है।\nAI Agent: अरे वाह, यह तो बहुत अच्छी बात है। फार्म हाउस की marketing के लिए storytelling और सही positioning बहुत ज़रूरी होती है ताकि लोग उससे connect कर सकें। वैसे, क्या आप अपने फार्म हाउस को एक luxury destination बनाना चाहते हैं या फिर इसे investment और rentals के लिए promote करना चाहते हैं?\nCustomer: रेंट के लिए करना है, मुझे तरीके बताओ कैसे कर सकता हूँ और आपके यहाँ से।\nAI Agent: देखिए, rentals के लिए हम आपके फार्म हाउस की एक unique identity बनाएंगे और सही target audience तक पहुँचने के लिए digital marketing और PR का use करेंगे। इससे आपकी visibility बढ़ेगी और bookings भी। \n\nवैसे, सही plan बनाने के लिए मुझे आपके business goals को और detail में समझना होगा। क्या मैं आपकी call हमारे senior executive से connect कर दूँ, जो आपको इसके सही तरीके और strategy बता सकें?\nCustomer: हाँ जी करो।",
+          "rawPayload": [
+            {
+              "role": "agent",
+              "text": "Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?"
+            },
+            {
+              "role": "user",
+              "text": "जी बताइए।"
+            },
+            {
+              "role": "agent",
+              "text": "धन्यवाद। दरअसल, PR sparkz startups और growing businesses को brand strategy, storytelling और digital marketing के ज़रिए एक मज़बूत brand बनाने में help करता है। हम सिर्फ ads या social posts पर focus नहीं करते, बल्कि पूरे brand की growth पर काम करते हैं। क्या आप अपने business के लिए brand building या marketing में interested हैं?"
+            },
+            {
+              "role": "user",
+              "text": "हाँ जी बताइए मेरा एक फार्म हाउस है मुझे उसकी मार्केटिंग करनी है।"
+            },
+            {
+              "role": "agent",
+              "text": "अरे वाह, यह तो बहुत अच्छी बात है। फार्म हाउस की marketing के लिए storytelling और सही positioning बहुत ज़रूरी होती है ताकि लोग उससे connect कर सकें। वैसे, क्या आप अपने फार्म हाउस को एक luxury destination बनाना चाहते हैं या फिर इसे investment और rentals के लिए promote करना चाहते हैं?"
+            },
+            {
+              "role": "user",
+              "text": "रेंट के लिए करना है, मुझे तरीके बताओ कैसे कर सकता हूँ और आपके यहाँ से।"
+            },
+            {
+              "role": "agent",
+              "text": "देखिए, rentals के लिए हम आपके फार्म हाउस की एक unique identity बनाएंगे और सही target audience तक पहुँचने के लिए digital marketing और PR का use करेंगे। इससे आपकी visibility बढ़ेगी और bookings भी। \n\nवैसे, सही plan बनाने के लिए मुझे आपके business goals को और detail में समझना होगा। क्या मैं आपकी call हमारे senior executive से connect कर दूँ, जो आपको इसके सही तरीके और strategy बता सकें?"
+            },
+            {
+              "role": "user",
+              "text": "हाँ जी करो।"
+            }
+          ],
+          "isSample": false,
+          "createdAt": "2026-11-23T08:48:05.617Z",
+          "updatedAt": "2026-11-23T08:48:05.617Z"
+        }
+      ],
+      "summaries": [
+        {
+          "summaryId": "sum-5410911a",
+          "callId": "out-7ff78dc6-8",
+          "interactionId": "20261123/30144248-14:15:49-aw1b11b1",
+          "customerId": "cust-6d2a00ea",
+          "leadId": "lead-378bad73",
+          "transcript": "AI Agent: Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?\nCustomer: जी बताइए।\nAI Agent: धन्यवाद। दरअसल, PR sparkz startups और growing businesses को brand strategy, storytelling और digital marketing के ज़रिए एक मज़बूत brand बनाने में help करता है। हम सिर्फ ads या social posts पर focus नहीं करते, बल्कि पूरे brand की growth पर काम करते हैं। क्या आप अपने business के लिए brand building या marketing में interested हैं?\nCustomer: हाँ जी बताइए मेरा एक फार्म हाउस है मुझे उसकी मार्केटिंग करनी है।\nAI Agent: अरे वाह, यह तो बहुत अच्छी बात है। फार्म हाउस की marketing के लिए storytelling और सही positioning बहुत ज़रूरी होती है ताकि लोग उससे connect कर सकें। वैसे, क्या आप अपने फार्म हाउस को एक luxury destination बनाना चाहते हैं या फिर इसे investment और rentals के लिए promote करना चाहते हैं?\nCustomer: रेंट के लिए करना है, मुझे तरीके बताओ कैसे कर सकता हूँ और आपके यहाँ से।\nAI Agent: देखिए, rentals के लिए हम आपके फार्म हाउस की एक unique identity बनाएंगे और सही target audience तक पहुँचने के लिए digital marketing और PR का use करेंगे। इससे आपकी visibility बढ़ेगी और bookings भी। \n\nवैसे, सही plan बनाने के लिए मुझे आपके business goals को और detail में समझना होगा। क्या मैं आपकी call हमारे senior executive से connect कर दूँ, जो आपको इसके सही तरीके और strategy बता सकें?\nCustomer: हाँ जी करो।",
+          "transcriptTurns": [
+            {
+              "speaker": "assistant",
+              "text": "Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+              "timestamp": "2026-11-23T08:45:49.000Z",
+              "language": ""
+            },
+            {
+              "speaker": "user",
+              "text": "जी बताइए।",
+              "timestamp": "2026-11-23T08:45:49.000Z",
+              "language": ""
+            },
+            {
+              "speaker": "assistant",
+              "text": "धन्यवाद। दरअसल, PR sparkz startups और growing businesses को brand strategy, storytelling और digital marketing के ज़रिए एक मज़बूत brand बनाने में help करता है। हम सिर्फ ads या social posts पर focus नहीं करते, बल्कि पूरे brand की growth पर काम करते हैं। क्या आप अपने business के लिए brand building या marketing में interested हैं?",
+              "timestamp": "2026-11-23T08:45:49.000Z",
+              "language": ""
+            },
+            {
+              "speaker": "user",
+              "text": "हाँ जी बताइए मेरा एक फार्म हाउस है मुझे उसकी मार्केटिंग करनी है।",
+              "timestamp": "2026-11-23T08:45:49.000Z",
+              "language": ""
+            },
+            {
+              "speaker": "assistant",
+              "text": "अरे वाह, यह तो बहुत अच्छी बात है। फार्म हाउस की marketing के लिए storytelling और सही positioning बहुत ज़रूरी होती है ताकि लोग उससे connect कर सकें। वैसे, क्या आप अपने फार्म हाउस को एक luxury destination बनाना चाहते हैं या फिर इसे investment और rentals के लिए promote करना चाहते हैं?",
+              "timestamp": "2026-11-23T08:45:49.000Z",
+              "language": ""
+            },
+            {
+              "speaker": "user",
+              "text": "रेंट के लिए करना है, मुझे तरीके बताओ कैसे कर सकता हूँ और आपके यहाँ से।",
+              "timestamp": "2026-11-23T08:45:49.000Z",
+              "language": ""
+            },
+            {
+              "speaker": "assistant",
+              "text": "देखिए, rentals के लिए हम आपके फार्म हाउस की एक unique identity बनाएंगे और सही target audience तक पहुँचने के लिए digital marketing और PR का use करेंगे। इससे आपकी visibility बढ़ेगी और bookings भी। \n\nवैसे, सही plan बनाने के लिए मुझे आपके business goals को और detail में समझना होगा। क्या मैं आपकी call हमारे senior executive से connect कर दूँ, जो आपको इसके सही तरीके और strategy बता सकें?",
+              "timestamp": "2026-11-23T08:45:49.000Z",
+              "language": ""
+            },
+            {
+              "speaker": "user",
+              "text": "हाँ जी करो।",
+              "timestamp": "2026-11-23T08:45:49.000Z",
+              "language": ""
+            }
+          ],
+          "transcriptStatus": "available",
+          "summaryText": "The agent from PR Sparkz contacted the customer to offer brand strategy and digital marketing services. The customer stated they have a farmhouse and want to promote it for rentals, asking for methods and how PR Sparkz can help. The agent explained that they would build a unique identity and use digital marketing and PR to increase visibility and bookings. The agent then asked to connect the customer with a senior executive to discuss business goals and strategy in detail. The customer agreed. The transcript does not contain details about a real estate transaction at Bambora Farms, budget, plot size, or property specifics. It is incomplete regarding real estate sales details.",
+          "originalAiOutput": {
+            "summaryText": "The agent from PR Sparkz contacted the customer to offer brand strategy and digital marketing services. The customer stated they have a farmhouse and want to promote it for rentals, asking for methods and how PR Sparkz can help. The agent explained that they would build a unique identity and use digital marketing and PR to increase visibility and bookings. The agent then asked to connect the customer with a senior executive to discuss business goals and strategy in detail. The customer agreed. The transcript does not contain details about a real estate transaction at Bambora Farms, budget, plot size, or property specifics. It is incomplete regarding real estate sales details.",
+            "interestLevel": "HOT",
+            "sentiment": "Neutral",
+            "callOutcome": "Human Executive Follow-Up Needed",
+            "objections": [],
+            "nextActions": [
+              "Connect customer with senior executive"
+            ],
+            "pendingTeamActions": [
+              "Assign senior advisor for human executive follow-up",
+              "Schedule senior executive callback to discuss farmhouse rental marketing strategy"
+            ],
+            "structuredLeadData": {
+              "customer": {
+                "customerName": "Sumit",
+                "phone": "+919267970341",
+                "customerLocation": null,
+                "existingOrNewCustomer": "unknown",
+                "preferredLanguage": "Hindi"
+              },
+              "property": {
+                "propertyType": null,
+                "preferredPropertyLocation": null,
+                "requiredPlotSize": null,
+                "buyingPurpose": "not_discussed",
+                "budgetMin": null,
+                "budgetMax": null,
+                "budgetCurrency": null,
+                "budgetText": null,
+                "rateQuoted": null,
+                "rateUnit": null,
+                "rateSource": null,
+                "purchaseTimeline": null,
+                "referralSource": null,
+                "referredBy": null,
+                "propertyReferenceId": null,
+                "amenitiesOrFeaturesRequested": []
+              },
+              "sales": {
+                "interestLevel": "HOT",
+                "sentiment": "Neutral",
+                "objections": [],
+                "questionsAsked": [
+                  "How can I market my farmhouse for rent?",
+                  "How can PR sparkz help with this?"
+                ],
+                "siteVisitRequested": false,
+                "preferredSiteVisitDateTime": null,
+                "siteVisitConfirmed": false,
+                "callbackRequested": false,
+                "preferredCallbackDateTime": null,
+                "whatsappConsent": false,
+                "brochureRequested": false,
+                "humanExecutiveRequested": true,
+                "doNotCall": false,
+                "callOutcome": "Human Executive Follow-Up Needed",
+                "nextActions": [
+                  "Connect customer with senior executive"
+                ],
+                "pendingTeamActions": [
+                  "Assign senior advisor for human executive follow-up",
+                  "Schedule senior executive callback to discuss farmhouse rental marketing strategy"
+                ]
+              }
+            }
+          },
+          "structuredLeadData": {
+            "customer": {
+              "customerName": "Sumit",
+              "phone": "+919267970341",
+              "customerLocation": null,
+              "existingOrNewCustomer": "unknown",
+              "preferredLanguage": "Hindi"
+            },
+            "property": {
+              "propertyType": null,
+              "preferredPropertyLocation": null,
+              "requiredPlotSize": null,
+              "buyingPurpose": "not_discussed",
+              "budgetMin": null,
+              "budgetMax": null,
+              "budgetCurrency": null,
+              "budgetText": null,
+              "rateQuoted": null,
+              "rateUnit": null,
+              "rateSource": null,
+              "purchaseTimeline": null,
+              "referralSource": null,
+              "referredBy": null,
+              "propertyReferenceId": null,
+              "amenitiesOrFeaturesRequested": []
+            },
+            "sales": {
+              "interestLevel": "HOT",
+              "sentiment": "Neutral",
+              "objections": [],
+              "questionsAsked": [
+                "How can I market my farmhouse for rent?",
+                "How can PR sparkz help with this?"
+              ],
+              "siteVisitRequested": false,
+              "preferredSiteVisitDateTime": null,
+              "siteVisitConfirmed": false,
+              "callbackRequested": false,
+              "preferredCallbackDateTime": null,
+              "whatsappConsent": false,
+              "brochureRequested": false,
+              "humanExecutiveRequested": true,
+              "doNotCall": false,
+              "callOutcome": "Human Executive Follow-Up Needed",
+              "nextActions": [
+                "Connect customer with senior executive"
+              ],
+              "pendingTeamActions": [
+                "Assign senior advisor for human executive follow-up",
+                "Schedule senior executive callback to discuss farmhouse rental marketing strategy"
+              ]
+            }
+          },
+          "correctionHistory": [],
+          "adminEdited": false,
+          "interestLevel": "HOT",
+          "sentiment": "Neutral",
+          "callOutcome": "Human Executive Follow-Up Needed",
+          "objections": [],
+          "questionsAsked": [
+            "How can I market my farmhouse for rent?",
+            "How can PR sparkz help with this?"
+          ],
+          "nextActions": [
+            "Connect customer with senior executive"
+          ],
+          "pendingTeamActions": [
+            "Assign senior advisor for human executive follow-up",
+            "Schedule senior executive callback to discuss farmhouse rental marketing strategy"
+          ],
+          "analysisStatus": "Summary Ready",
+          "analysisSource": "samvaad_ai_extracted",
+          "modelVersion": "sarvam-105b-conversations",
+          "lastError": "",
+          "retryCount": 0,
+          "analyzedAt": "2026-11-23T08:48:06.263Z",
+          "isSample": false,
+          "createdAt": "2026-11-23T08:48:06.222Z",
+          "updatedAt": "2026-11-23T08:48:06.295Z"
+        }
+      ],
+      "recordings": [
+        {
+          "recordingId": "rec-6524fb06",
+          "callId": "out-7ff78dc6-8",
+          "interactionId": "20261123/30144248-14:15:49-aw1b11b1",
+          "customerId": "cust-6d2a00ea",
+          "source": "samvaad_webhook",
+          "storagePath": "",
+          "mimeType": "audio/wav",
+          "sizeBytes": 0,
+          "durationSeconds": 78.85895538330078,
+          "consentGranted": false,
+          "consentBasis": "Blocked by recording consent requirement (explicit caller consent not recorded)",
+          "status": "blocked_no_consent",
+          "lastError": "",
+          "fetchedAt": "2026-11-23T08:48:05.721Z",
+          "isSample": false,
+          "createdAt": "2026-11-23T08:48:05.783Z",
+          "updatedAt": "2026-11-23T08:48:05.783Z"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "evt-36545d9f",
+          "callId": "out-7ff78dc6-8",
+          "interactionId": "20261123/30144248-14:15:49-aw1b11b1",
+          "attemptId": "442acaba-2b1c-45f8-90e4-8b3054271558",
+          "customerId": "cust-6d2a00ea",
+          "eventType": "crm_synced",
+          "source": "sarvam_analytics_sync",
+          "payloadHash": "e80bb5b81e1d06e9c35ae571",
+          "status": "processed",
+          "retryCount": 0,
+          "nextRetryAt": "",
+          "lastError": "",
+          "metadata": {
+            "leadId": "lead-378bad73",
+            "transcriptId": "tr-dbf66ceb",
+            "recordingStatus": "blocked_no_consent",
+            "memoryId": "mem-c3b495c8"
+          },
+          "createdAt": "2026-11-23T08:48:06.614Z",
+          "updatedAt": "2026-11-23T08:48:06.614Z"
+        },
+        {
+          "eventId": "evt-7b69462c",
+          "callId": "out-7ff78dc6-8",
+          "interactionId": "20261123/30144248-14:15:49-aw1b11b1",
+          "attemptId": "",
+          "customerId": "cust-6d2a00ea",
+          "eventType": "call_summary_generated",
+          "source": "samvaad_ai_extracted",
+          "payloadHash": "",
+          "status": "processed",
+          "retryCount": 0,
+          "nextRetryAt": "",
+          "lastError": "",
+          "metadata": {
+            "summaryId": "sum-5410911a",
+            "analysisStatus": "Summary Ready",
+            "interestLevel": "HOT",
+            "appointmentCreated": false,
+            "doNotCall": false
+          },
+          "createdAt": "2026-11-23T08:48:06.545Z",
+          "updatedAt": "2026-11-23T08:48:06.545Z"
+        }
+      ]
+    },
+    {
+      "call": {
+        "callId": "out-282b4ed6-4",
+        "interactionId": "20261123/30144248-13:45:34-aw19acb8",
+        "attemptId": "a7f14ebe-1f47-4e3c-820f-e8ed0efb35c9",
+        "connectionId": "a7971842-48-58f2c77f-db32",
+        "customerId": "cust-6d2a00ea",
+        "leadId": "lead-378bad73",
+        "agentId": "agent-bambora-sales",
+        "agentName": "Bambora Farms Sales Agent",
+        "direction": "outbound",
+        "channel": "samvaad_outbound",
+        "status": "completed",
+        "source": "sarvam_analytics_sync",
+        "appId": "M2w-real-es-1ca006c2-df81",
+        "appVersion": "52",
+        "deploymentId": "M2W-Realty--9492d89e-2e05",
+        "userPhoneNumber": "+919267970341",
+        "agentPhoneNumber": "+917965860856",
+        "normalizedPhone": "+919267970341",
+        "startedAt": "2026-11-23T08:15:34.000Z",
+        "endedAt": "2026-11-23T08:16:09.000Z",
+        "webhookReceivedAt": "2026-11-23T08:17:13.514Z",
+        "durationSeconds": 37.249977111816406,
+        "transcriptId": "tr-8d5dddbd",
+        "recordingId": "rec-54eb0150",
+        "transcriptTurns": [
+          {
+            "speaker": "assistant",
+            "text": "Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+            "timestamp": "2026-11-23T08:15:34.000Z",
+            "latencyMs": null,
+            "language": ""
+          },
+          {
+            "speaker": "user",
+            "text": "सही।",
+            "timestamp": "2026-11-23T08:15:34.000Z",
+            "latencyMs": null,
+            "language": ""
+          },
+          {
+            "speaker": "assistant",
+            "text": "धन्यवाद। दरअसल, आपने हाल ही में हमारी website पर building prices देखे थे, तो मैं बस यह check करने के लिए call किया था कि क्या आप अभी भी property लेने में interested हैं?",
+            "timestamp": "2026-11-23T08:15:34.000Z",
+            "latencyMs": null,
+            "language": ""
+          },
+          {
+            "speaker": "user",
+            "text": "आपकी वॉइस नहीं आ रही।",
+            "timestamp": "2026-11-23T08:15:34.000Z",
+            "latencyMs": null,
+            "language": ""
+          },
+          {
+            "speaker": "assistant",
+            "text": "ओह, sorry! क्या अब आपको मेरी आवाज़ साफ़ आ रही है?",
+            "timestamp": "2026-11-23T08:15:34.000Z",
+            "latencyMs": null,
+            "language": ""
+          },
+          {
+            "speaker": "user",
+            "text": "हाँ जी, बताइए क्या कह रहे हैं आप?",
+            "timestamp": "2026-11-23T08:15:34.000Z",
+            "latencyMs": null,
+            "language": ""
+          },
+          {
+            "speaker": "assistant",
+            "text": "कोई बात नहीं। मैं बस यह पूछ रही थी कि आपने हमारी website पर building prices देखे थे, तो क्या आप अभी भी property लेने में interested हैं?",
+            "timestamp": "2026-11-23T08:15:34.000Z",
+            "latencyMs": null,
+            "language": ""
+          }
+        ],
+        "transcriptText": "AI Agent: Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?\nCustomer: सही।\nAI Agent: धन्यवाद। दरअसल, आपने हाल ही में हमारी website पर building prices देखे थे, तो मैं बस यह check करने के लिए call किया था कि क्या आप अभी भी property लेने में interested हैं?\nCustomer: आपकी वॉइस नहीं आ रही।\nAI Agent: ओह, sorry! क्या अब आपको मेरी आवाज़ साफ़ आ रही है?\nCustomer: हाँ जी, बताइए क्या कह रहे हैं आप?\nAI Agent: कोई बात नहीं। मैं बस यह पूछ रही थी कि आपने हमारी website पर building prices देखे थे, तो क्या आप अभी भी property लेने में interested हैं?",
+        "aiSummary": "The call was a brief outbound check-in by agent Vidhi from PR sparkz to Sumit regarding recent website visits of building prices. The customer initially reported audio issues, which were resolved, and the agent asked if the customer was still interested in buying property. The transcript is incomplete and lacks substantive responses from the customer regarding intent, budget, or property preferences.",
+        "summaryId": "sum-1543bdc0",
+        "summaryStatus": "Summary Ready",
+        "transcriptStatus": "available",
+        "sentiment": "Neutral",
+        "callOutcome": "Low / Future Interest",
+        "brochureRequested": false,
+        "humanExecutiveRequested": false,
+        "objections": [],
+        "analysis": {
+          "business": "M2W Realty",
+          "project": "Bambora Farms",
+          "call_id": "out-282b4ed6-4",
+          "interaction_id": "20261123/30144248-13:45:34-aw19acb8",
+          "direction": "outbound",
+          "from_number": "+919267970341",
+          "to_number": "+917965860856",
+          "duration_seconds": 37.249977111816406,
+          "customer_name": "Sumit",
+          "customer_location": null,
+          "preferred_location": null,
+          "preferred_property_location": null,
+          "existing_or_new_customer": "unknown",
+          "preferred_language": "Hindi",
+          "intent": "unknown",
+          "purpose": "unknown",
+          "buying_purpose": "not_discussed",
+          "budget": null,
+          "rate_quoted": null,
+          "rate_unit": null,
+          "rate_source": "unknown",
+          "preferred_property": null,
+          "property_type": null,
+          "required_plot_size": null,
+          "purchase_timeline": null,
+          "referral_source": null,
+          "referred_by": null,
+          "property_reference_id": null,
+          "amenities_requested": [],
+          "questions_asked": [
+            "Kya aap abhi bhi property lene mein interested hain?"
+          ],
+          "objections": [],
+          "previous_requests": [],
+          "interest_level": "COLD",
+          "sentiment": "Neutral",
+          "call_outcome": null,
+          "site_visit_requested": false,
+          "site_visit_confirmed": false,
+          "preferred_visit_time": null,
+          "callback_requested": false,
+          "preferred_callback_time": null,
+          "whatsapp_consent": false,
+          "recording_consent": false,
+          "brochure_requested": false,
+          "human_followup_required": false,
+          "do_not_call": false,
+          "summary": "The call was a brief outbound check-in by agent Vidhi from PR sparkz to Sumit regarding recent website visits of building prices. The customer initially reported audio issues, which were resolved, and the agent asked if the customer was still interested in buying property. The transcript is incomplete and lacks substantive responses from the customer regarding intent, budget, or property preferences.",
+          "next_action": "Human review",
+          "next_actions": [
+            "Human review"
+          ],
+          "pending_team_actions": [],
+          "status": "samvaad_ai_extracted",
+          "created_at": "2026-11-23T08:17:15.009Z"
+        },
+        "finalAgentVariables": {
+          "user_name": "Sumit",
+          "initial_greeting": "Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+          "customer_city": "",
+          "budget_interest": "",
+          "prior_enquiry": "true",
+          "call_summary": "The agent contacted Sumit to follow up on his interest in property prices seen on their website; the call ended while the agent was repeating the purpose of the call after a brief audio issue.",
+          "callback_requested": false,
+          "customer_questions": "none",
+          "lead_disposition": "cold",
+          "site_visit_requested": false,
+          "whatsapp_consent": false
+        },
+        "outputAgentVariables": {
+          "user_name": "Sumit",
+          "initial_greeting": "Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+          "customer_city": "",
+          "budget_interest": "",
+          "prior_enquiry": "true",
+          "call_summary": "The agent contacted Sumit to follow up on his interest in property prices seen on their website; the call ended while the agent was repeating the purpose of the call after a brief audio issue.",
+          "callback_requested": false,
+          "customer_questions": "none",
+          "lead_disposition": "cold",
+          "site_visit_requested": false,
+          "whatsapp_consent": false
+        },
+        "channelInfo": {
+          "ended_by": "USER_ENDS",
+          "channel_provider": "vobiz",
+          "language_name": "Hindi",
+          "user_contact_masked": "+91******0341",
+          "avg_agent_response_time_s": 0.62,
+          "is_debug_call": false
+        },
+        "interestClassification": "COLD",
+        "recordingReference": "",
+        "recordingConsent": false,
+        "failureReason": "",
+        "estimatedUsageCostUsd": 0,
+        "avgResponseLatencyMs": 620,
+        "n8nDispatched": false,
+        "n8nExecutionStatus": "skipped",
+        "transferId": "",
+        "transferRequested": false,
+        "transferTriggerReason": "",
+        "transferDestination": "",
+        "transferStatus": "",
+        "providerEndReason": "",
+        "forwardedInteractionId": "",
+        "forwardedRecordingAvailable": false,
+        "callbackRequired": false,
+        "callbackStatus": "",
+        "isSample": false,
+        "createdAt": "2026-11-23T08:17:15.361Z",
+        "updatedAt": "2026-11-23T08:17:16.194Z"
+      },
+      "transcripts": [
+        {
+          "transcriptId": "tr-8d5dddbd",
+          "callId": "out-282b4ed6-4",
+          "interactionId": "20261123/30144248-13:45:34-aw19acb8",
+          "customerId": "cust-6d2a00ea",
+          "source": "sarvam_analytics_sync",
+          "language": "Hindi",
+          "turns": [
+            {
+              "role": "agent",
+              "speaker": "assistant",
+              "text": "Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T08:15:34.000Z"
+            },
+            {
+              "role": "user",
+              "speaker": "user",
+              "text": "सही।",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T08:15:34.000Z"
+            },
+            {
+              "role": "agent",
+              "speaker": "assistant",
+              "text": "धन्यवाद। दरअसल, आपने हाल ही में हमारी website पर building prices देखे थे, तो मैं बस यह check करने के लिए call किया था कि क्या आप अभी भी property लेने में interested हैं?",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T08:15:34.000Z"
+            },
+            {
+              "role": "user",
+              "speaker": "user",
+              "text": "आपकी वॉइस नहीं आ रही।",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T08:15:34.000Z"
+            },
+            {
+              "role": "agent",
+              "speaker": "assistant",
+              "text": "ओह, sorry! क्या अब आपको मेरी आवाज़ साफ़ आ रही है?",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T08:15:34.000Z"
+            },
+            {
+              "role": "user",
+              "speaker": "user",
+              "text": "हाँ जी, बताइए क्या कह रहे हैं आप?",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T08:15:34.000Z"
+            },
+            {
+              "role": "agent",
+              "speaker": "assistant",
+              "text": "कोई बात नहीं। मैं बस यह पूछ रही थी कि आपने हमारी website पर building prices देखे थे, तो क्या आप अभी भी property लेने में interested हैं?",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T08:15:34.000Z"
+            }
+          ],
+          "fullText": "AI Agent: Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?\nCustomer: सही।\nAI Agent: धन्यवाद। दरअसल, आपने हाल ही में हमारी website पर building prices देखे थे, तो मैं बस यह check करने के लिए call किया था कि क्या आप अभी भी property लेने में interested हैं?\nCustomer: आपकी वॉइस नहीं आ रही।\nAI Agent: ओह, sorry! क्या अब आपको मेरी आवाज़ साफ़ आ रही है?\nCustomer: हाँ जी, बताइए क्या कह रहे हैं आप?\nAI Agent: कोई बात नहीं। मैं बस यह पूछ रही थी कि आपने हमारी website पर building prices देखे थे, तो क्या आप अभी भी property लेने में interested हैं?",
+          "rawPayload": [
+            {
+              "role": "agent",
+              "text": "Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?"
+            },
+            {
+              "role": "user",
+              "text": "सही।"
+            },
+            {
+              "role": "agent",
+              "text": "धन्यवाद। दरअसल, आपने हाल ही में हमारी website पर building prices देखे थे, तो मैं बस यह check करने के लिए call किया था कि क्या आप अभी भी property लेने में interested हैं?"
+            },
+            {
+              "role": "user",
+              "text": "आपकी वॉइस नहीं आ रही।"
+            },
+            {
+              "role": "agent",
+              "text": "ओह, sorry! क्या अब आपको मेरी आवाज़ साफ़ आ रही है?"
+            },
+            {
+              "role": "user",
+              "text": "हाँ जी, बताइए क्या कह रहे हैं आप?"
+            },
+            {
+              "role": "agent",
+              "text": "कोई बात नहीं। मैं बस यह पूछ रही थी कि आपने हमारी website पर building prices देखे थे, तो क्या आप अभी भी property लेने में interested हैं?"
+            }
+          ],
+          "isSample": false,
+          "createdAt": "2026-11-23T08:17:15.511Z",
+          "updatedAt": "2026-11-23T08:17:15.511Z"
+        }
+      ],
+      "summaries": [
+        {
+          "summaryId": "sum-1543bdc0",
+          "callId": "out-282b4ed6-4",
+          "interactionId": "20261123/30144248-13:45:34-aw19acb8",
+          "customerId": "cust-6d2a00ea",
+          "leadId": "lead-378bad73",
+          "transcript": "AI Agent: Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?\nCustomer: सही।\nAI Agent: धन्यवाद। दरअसल, आपने हाल ही में हमारी website पर building prices देखे थे, तो मैं बस यह check करने के लिए call किया था कि क्या आप अभी भी property लेने में interested हैं?\nCustomer: आपकी वॉइस नहीं आ रही।\nAI Agent: ओह, sorry! क्या अब आपको मेरी आवाज़ साफ़ आ रही है?\nCustomer: हाँ जी, बताइए क्या कह रहे हैं आप?\nAI Agent: कोई बात नहीं। मैं बस यह पूछ रही थी कि आपने हमारी website पर building prices देखे थे, तो क्या आप अभी भी property लेने में interested हैं?",
+          "transcriptTurns": [
+            {
+              "speaker": "assistant",
+              "text": "Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+              "timestamp": "2026-11-23T08:15:34.000Z",
+              "language": ""
+            },
+            {
+              "speaker": "user",
+              "text": "सही।",
+              "timestamp": "2026-11-23T08:15:34.000Z",
+              "language": ""
+            },
+            {
+              "speaker": "assistant",
+              "text": "धन्यवाद। दरअसल, आपने हाल ही में हमारी website पर building prices देखे थे, तो मैं बस यह check करने के लिए call किया था कि क्या आप अभी भी property लेने में interested हैं?",
+              "timestamp": "2026-11-23T08:15:34.000Z",
+              "language": ""
+            },
+            {
+              "speaker": "user",
+              "text": "आपकी वॉइस नहीं आ रही।",
+              "timestamp": "2026-11-23T08:15:34.000Z",
+              "language": ""
+            },
+            {
+              "speaker": "assistant",
+              "text": "ओह, sorry! क्या अब आपको मेरी आवाज़ साफ़ आ रही है?",
+              "timestamp": "2026-11-23T08:15:34.000Z",
+              "language": ""
+            },
+            {
+              "speaker": "user",
+              "text": "हाँ जी, बताइए क्या कह रहे हैं आप?",
+              "timestamp": "2026-11-23T08:15:34.000Z",
+              "language": ""
+            },
+            {
+              "speaker": "assistant",
+              "text": "कोई बात नहीं। मैं बस यह पूछ रही थी कि आपने हमारी website पर building prices देखे थे, तो क्या आप अभी भी property लेने में interested हैं?",
+              "timestamp": "2026-11-23T08:15:34.000Z",
+              "language": ""
+            }
+          ],
+          "transcriptStatus": "available",
+          "summaryText": "The call was a brief outbound check-in by agent Vidhi from PR sparkz to Sumit regarding recent website visits of building prices. The customer initially reported audio issues, which were resolved, and the agent asked if the customer was still interested in buying property. The transcript is incomplete and lacks substantive responses from the customer regarding intent, budget, or property preferences.",
+          "originalAiOutput": {
+            "summaryText": "The call was a brief outbound check-in by agent Vidhi from PR sparkz to Sumit regarding recent website visits of building prices. The customer initially reported audio issues, which were resolved, and the agent asked if the customer was still interested in buying property. The transcript is incomplete and lacks substantive responses from the customer regarding intent, budget, or property preferences.",
+            "interestLevel": "COLD",
+            "sentiment": "Neutral",
+            "callOutcome": "Low / Future Interest",
+            "objections": [],
+            "nextActions": [
+              "Human review"
+            ],
+            "pendingTeamActions": [],
+            "structuredLeadData": {
+              "customer": {
+                "customerName": "Sumit",
+                "phone": "+919267970341",
+                "customerLocation": null,
+                "existingOrNewCustomer": "unknown",
+                "preferredLanguage": "Hindi"
+              },
+              "property": {
+                "propertyType": null,
+                "preferredPropertyLocation": null,
+                "requiredPlotSize": null,
+                "buyingPurpose": "not_discussed",
+                "budgetMin": null,
+                "budgetMax": null,
+                "budgetCurrency": null,
+                "budgetText": null,
+                "rateQuoted": null,
+                "rateUnit": null,
+                "rateSource": null,
+                "purchaseTimeline": null,
+                "referralSource": null,
+                "referredBy": null,
+                "propertyReferenceId": null,
+                "amenitiesOrFeaturesRequested": []
+              },
+              "sales": {
+                "interestLevel": "COLD",
+                "sentiment": "Neutral",
+                "objections": [],
+                "questionsAsked": [
+                  "Kya aap abhi bhi property lene mein interested hain?"
+                ],
+                "siteVisitRequested": false,
+                "preferredSiteVisitDateTime": null,
+                "siteVisitConfirmed": false,
+                "callbackRequested": false,
+                "preferredCallbackDateTime": null,
+                "whatsappConsent": false,
+                "brochureRequested": false,
+                "humanExecutiveRequested": false,
+                "doNotCall": false,
+                "callOutcome": "Low / Future Interest",
+                "nextActions": [
+                  "Human review"
+                ],
+                "pendingTeamActions": []
+              }
+            }
+          },
+          "structuredLeadData": {
+            "customer": {
+              "customerName": "Sumit",
+              "phone": "+919267970341",
+              "customerLocation": null,
+              "existingOrNewCustomer": "unknown",
+              "preferredLanguage": "Hindi"
+            },
+            "property": {
+              "propertyType": null,
+              "preferredPropertyLocation": null,
+              "requiredPlotSize": null,
+              "buyingPurpose": "not_discussed",
+              "budgetMin": null,
+              "budgetMax": null,
+              "budgetCurrency": null,
+              "budgetText": null,
+              "rateQuoted": null,
+              "rateUnit": null,
+              "rateSource": null,
+              "purchaseTimeline": null,
+              "referralSource": null,
+              "referredBy": null,
+              "propertyReferenceId": null,
+              "amenitiesOrFeaturesRequested": []
+            },
+            "sales": {
+              "interestLevel": "COLD",
+              "sentiment": "Neutral",
+              "objections": [],
+              "questionsAsked": [
+                "Kya aap abhi bhi property lene mein interested hain?"
+              ],
+              "siteVisitRequested": false,
+              "preferredSiteVisitDateTime": null,
+              "siteVisitConfirmed": false,
+              "callbackRequested": false,
+              "preferredCallbackDateTime": null,
+              "whatsappConsent": false,
+              "brochureRequested": false,
+              "humanExecutiveRequested": false,
+              "doNotCall": false,
+              "callOutcome": "Low / Future Interest",
+              "nextActions": [
+                "Human review"
+              ],
+              "pendingTeamActions": []
+            }
+          },
+          "correctionHistory": [],
+          "adminEdited": false,
+          "interestLevel": "COLD",
+          "sentiment": "Neutral",
+          "callOutcome": "Low / Future Interest",
+          "objections": [],
+          "questionsAsked": [
+            "Kya aap abhi bhi property lene mein interested hain?"
+          ],
+          "nextActions": [
+            "Human review"
+          ],
+          "pendingTeamActions": [],
+          "analysisStatus": "Summary Ready",
+          "analysisSource": "samvaad_ai_extracted",
+          "modelVersion": "sarvam-105b-conversations",
+          "lastError": "",
+          "retryCount": 0,
+          "analyzedAt": "2026-11-23T08:17:15.937Z",
+          "isSample": false,
+          "createdAt": "2026-11-23T08:17:15.902Z",
+          "updatedAt": "2026-11-23T08:17:15.970Z"
+        }
+      ],
+      "recordings": [
+        {
+          "recordingId": "rec-54eb0150",
+          "callId": "out-282b4ed6-4",
+          "interactionId": "20261123/30144248-13:45:34-aw19acb8",
+          "customerId": "cust-6d2a00ea",
+          "source": "samvaad_webhook",
+          "storagePath": "",
+          "mimeType": "audio/wav",
+          "sizeBytes": 0,
+          "durationSeconds": 37.249977111816406,
+          "consentGranted": false,
+          "consentBasis": "Blocked by recording consent requirement (explicit caller consent not recorded)",
+          "status": "blocked_no_consent",
+          "lastError": "",
+          "fetchedAt": "2026-11-23T08:17:15.593Z",
+          "isSample": false,
+          "createdAt": "2026-11-23T08:17:15.660Z",
+          "updatedAt": "2026-11-23T08:17:15.660Z"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "evt-8c011933",
+          "callId": "out-282b4ed6-4",
+          "interactionId": "20261123/30144248-13:45:34-aw19acb8",
+          "attemptId": "a7f14ebe-1f47-4e3c-820f-e8ed0efb35c9",
+          "customerId": "cust-6d2a00ea",
+          "eventType": "crm_synced",
+          "source": "sarvam_analytics_sync",
+          "payloadHash": "b0b518d542644f4a8823a1e9",
+          "status": "processed",
+          "retryCount": 0,
+          "nextRetryAt": "",
+          "lastError": "",
+          "metadata": {
+            "leadId": "lead-378bad73",
+            "transcriptId": "tr-8d5dddbd",
+            "recordingStatus": "blocked_no_consent",
+            "memoryId": "mem-c3b495c8"
+          },
+          "createdAt": "2026-11-23T08:17:16.298Z",
+          "updatedAt": "2026-11-23T08:17:16.298Z"
+        },
+        {
+          "eventId": "evt-4062f188",
+          "callId": "out-282b4ed6-4",
+          "interactionId": "20261123/30144248-13:45:34-aw19acb8",
+          "attemptId": "",
+          "customerId": "cust-6d2a00ea",
+          "eventType": "call_summary_generated",
+          "source": "samvaad_ai_extracted",
+          "payloadHash": "",
+          "status": "processed",
+          "retryCount": 0,
+          "nextRetryAt": "",
+          "lastError": "",
+          "metadata": {
+            "summaryId": "sum-1543bdc0",
+            "analysisStatus": "Summary Ready",
+            "interestLevel": "COLD",
+            "appointmentCreated": false,
+            "doNotCall": false
+          },
+          "createdAt": "2026-11-23T08:17:16.231Z",
+          "updatedAt": "2026-11-23T08:17:16.231Z"
+        }
+      ]
+    },
+    {
+      "call": {
+        "callId": "out-fe0fec47-e",
+        "interactionId": "20261123/30144248-13:38:08-aw181641",
+        "attemptId": "908b077a-2440-4882-8b6c-93c82dc4c578",
+        "connectionId": "a7971842-48-58f2c77f-db32",
+        "customerId": "cust-6d2a00ea",
+        "leadId": "lead-378bad73",
+        "agentId": "agent-bambora-sales",
+        "agentName": "Bambora Farms Sales Agent",
+        "direction": "outbound",
+        "channel": "samvaad_outbound",
+        "status": "completed",
+        "source": "sarvam_analytics_sync",
+        "appId": "M2w-real-es-1ca006c2-df81",
+        "appVersion": "50",
+        "deploymentId": "M2W-Realty--9492d89e-2e05",
+        "userPhoneNumber": "+919267970341",
+        "agentPhoneNumber": "+917965860856",
+        "normalizedPhone": "+919267970341",
+        "startedAt": "2026-11-23T08:08:09.000Z",
+        "endedAt": "2026-11-23T08:08:23.000Z",
+        "webhookReceivedAt": "2026-11-23T08:09:13.290Z",
+        "durationSeconds": 23.237913131713867,
+        "transcriptId": "tr-63c653af",
+        "recordingId": "rec-ffd8de06",
+        "transcriptTurns": [
+          {
+            "speaker": "assistant",
+            "text": "Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+            "timestamp": "2026-11-23T08:08:09.000Z",
+            "latencyMs": null,
+            "language": ""
+          },
+          {
+            "speaker": "user",
+            "text": "हाँ, भेज दो।",
+            "timestamp": "2026-11-23T08:08:09.000Z",
+            "latencyMs": null,
+            "language": ""
+          },
+          {
+            "speaker": "assistant",
+            "text": "अच्छा, पर मैं अभी आपको कुछ भेज नहीं रही हूँ, बस बात करना चाहती थी। दरअसल, आप Bambora Farms में property लेने में interested थे, तो उसी के बारे में पूछना था। क्या आप अभी इसके बारे में और जानना चाहेंगे?",
+            "timestamp": "2026-11-23T08:08:09.000Z",
+            "latencyMs": null,
+            "language": ""
+          }
+        ],
+        "transcriptText": "AI Agent: Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?\nCustomer: हाँ, भेज दो।\nAI Agent: अच्छा, पर मैं अभी आपको कुछ भेज नहीं रही हूँ, बस बात करना चाहती थी। दरअसल, आप Bambora Farms में property लेने में interested थे, तो उसी के बारे में पूछना था। क्या आप अभी इसके बारे में और जानना चाहेंगे?",
+        "aiSummary": "The agent initiated an outbound call to the customer regarding their interest in Bambora Farms. The customer initially agreed to talk but then stated 'haan, bheij do' (yes, send it), which the agent clarified was not a brochure send but a conversation. The agent asked if the customer wanted to know more about Bambora Farms. The transcript is very short and incomplete, lacking any substantive discussion or customer response to the agent's question.",
+        "summaryId": "sum-6fec9f47",
+        "summaryStatus": "Summary Ready",
+        "transcriptStatus": "available",
+        "sentiment": "Neutral",
+        "callOutcome": "Interested / Warm Enquiry",
+        "brochureRequested": false,
+        "humanExecutiveRequested": false,
+        "objections": [],
+        "analysis": {
+          "business": "M2W Realty",
+          "project": "Bambora Farms",
+          "call_id": "out-fe0fec47-e",
+          "interaction_id": "20261123/30144248-13:38:08-aw181641",
+          "direction": "outbound",
+          "from_number": "+919267970341",
+          "to_number": "+917965860856",
+          "duration_seconds": 23.237913131713867,
+          "customer_name": "Sumit",
+          "customer_location": null,
+          "preferred_location": "Bambora Farms",
+          "preferred_property_location": "Bambora Farms",
+          "existing_or_new_customer": "unknown",
+          "preferred_language": "Hindi",
+          "intent": "general",
+          "purpose": "unknown",
+          "buying_purpose": "not_discussed",
+          "budget": null,
+          "rate_quoted": null,
+          "rate_unit": null,
+          "rate_source": "unknown",
+          "preferred_property": null,
+          "property_type": null,
+          "required_plot_size": null,
+          "purchase_timeline": null,
+          "referral_source": null,
+          "referred_by": null,
+          "property_reference_id": null,
+          "amenities_requested": [],
+          "questions_asked": [
+            "Kya abhi iske baare mein aur jaanna chahenge?"
+          ],
+          "objections": [],
+          "previous_requests": [],
+          "interest_level": "WARM",
+          "sentiment": "Neutral",
+          "call_outcome": null,
+          "site_visit_requested": false,
+          "site_visit_confirmed": false,
+          "preferred_visit_time": null,
+          "callback_requested": false,
+          "preferred_callback_time": null,
+          "whatsapp_consent": false,
+          "recording_consent": false,
+          "brochure_requested": false,
+          "human_followup_required": false,
+          "do_not_call": false,
+          "summary": "The agent initiated an outbound call to the customer regarding their interest in Bambora Farms. The customer initially agreed to talk but then stated 'haan, bheij do' (yes, send it), which the agent clarified was not a brochure send but a conversation. The agent asked if the customer wanted to know more about Bambora Farms. The transcript is very short and incomplete, lacking any substantive discussion or customer response to the agent's question.",
+          "next_action": "Human review",
+          "next_actions": [
+            "Human review"
+          ],
+          "pending_team_actions": [],
+          "status": "samvaad_ai_extracted",
+          "created_at": "2026-11-23T08:09:14.598Z"
+        },
+        "finalAgentVariables": {
+          "user_name": "Sumit",
+          "initial_greeting": "Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+          "customer_city": "",
+          "budget_interest": "",
+          "prior_enquiry": "true",
+          "call_summary": "The agent introduced herself and asked if the customer was interested in learning more about Bambora Farms, but the customer initially misunderstood and asked for details to be sent.",
+          "callback_requested": false,
+          "customer_questions": "none",
+          "lead_disposition": "warm",
+          "site_visit_requested": false,
+          "whatsapp_consent": false
+        },
+        "outputAgentVariables": {
+          "user_name": "Sumit",
+          "initial_greeting": "Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+          "customer_city": "",
+          "budget_interest": "",
+          "prior_enquiry": "true",
+          "call_summary": "The agent introduced herself and asked if the customer was interested in learning more about Bambora Farms, but the customer initially misunderstood and asked for details to be sent.",
+          "callback_requested": false,
+          "customer_questions": "none",
+          "lead_disposition": "warm",
+          "site_visit_requested": false,
+          "whatsapp_consent": false
+        },
+        "channelInfo": {
+          "ended_by": "USER_ENDS",
+          "channel_provider": "vobiz",
+          "language_name": "Hindi",
+          "user_contact_masked": "+91******0341",
+          "avg_agent_response_time_s": 0.57,
+          "is_debug_call": false
+        },
+        "interestClassification": "WARM",
+        "recordingReference": "",
+        "recordingConsent": false,
+        "failureReason": "",
+        "estimatedUsageCostUsd": 0,
+        "avgResponseLatencyMs": 570,
+        "n8nDispatched": false,
+        "n8nExecutionStatus": "skipped",
+        "transferId": "",
+        "transferRequested": false,
+        "transferTriggerReason": "",
+        "transferDestination": "",
+        "transferStatus": "",
+        "providerEndReason": "",
+        "forwardedInteractionId": "",
+        "forwardedRecordingAvailable": false,
+        "callbackRequired": false,
+        "callbackStatus": "",
+        "isSample": false,
+        "createdAt": "2026-11-23T08:09:14.911Z",
+        "updatedAt": "2026-11-23T08:09:15.731Z"
+      },
+      "transcripts": [
+        {
+          "transcriptId": "tr-63c653af",
+          "callId": "out-fe0fec47-e",
+          "interactionId": "20261123/30144248-13:38:08-aw181641",
+          "customerId": "cust-6d2a00ea",
+          "source": "sarvam_analytics_sync",
+          "language": "Hindi",
+          "turns": [
+            {
+              "role": "agent",
+              "speaker": "assistant",
+              "text": "Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T08:08:09.000Z"
+            },
+            {
+              "role": "user",
+              "speaker": "user",
+              "text": "हाँ, भेज दो।",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T08:08:09.000Z"
+            },
+            {
+              "role": "agent",
+              "speaker": "assistant",
+              "text": "अच्छा, पर मैं अभी आपको कुछ भेज नहीं रही हूँ, बस बात करना चाहती थी। दरअसल, आप Bambora Farms में property लेने में interested थे, तो उसी के बारे में पूछना था। क्या आप अभी इसके बारे में और जानना चाहेंगे?",
+              "en_text": "",
+              "indic_text": "",
+              "timestamp": "2026-11-23T08:08:09.000Z"
+            }
+          ],
+          "fullText": "AI Agent: Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?\nCustomer: हाँ, भेज दो।\nAI Agent: अच्छा, पर मैं अभी आपको कुछ भेज नहीं रही हूँ, बस बात करना चाहती थी। दरअसल, आप Bambora Farms में property लेने में interested थे, तो उसी के बारे में पूछना था। क्या आप अभी इसके बारे में और जानना चाहेंगे?",
+          "rawPayload": [
+            {
+              "role": "agent",
+              "text": "Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?"
+            },
+            {
+              "role": "user",
+              "text": "हाँ, भेज दो।"
+            },
+            {
+              "role": "agent",
+              "text": "अच्छा, पर मैं अभी आपको कुछ भेज नहीं रही हूँ, बस बात करना चाहती थी। दरअसल, आप Bambora Farms में property लेने में interested थे, तो उसी के बारे में पूछना था। क्या आप अभी इसके बारे में और जानना चाहेंगे?"
+            }
+          ],
+          "isSample": false,
+          "createdAt": "2026-11-23T08:09:15.050Z",
+          "updatedAt": "2026-11-23T08:09:15.050Z"
+        }
+      ],
+      "summaries": [
+        {
+          "summaryId": "sum-6fec9f47",
+          "callId": "out-fe0fec47-e",
+          "interactionId": "20261123/30144248-13:38:08-aw181641",
+          "customerId": "cust-6d2a00ea",
+          "leadId": "lead-378bad73",
+          "transcript": "AI Agent: Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?\nCustomer: हाँ, भेज दो।\nAI Agent: अच्छा, पर मैं अभी आपको कुछ भेज नहीं रही हूँ, बस बात करना चाहती थी। दरअसल, आप Bambora Farms में property लेने में interested थे, तो उसी के बारे में पूछना था। क्या आप अभी इसके बारे में और जानना चाहेंगे?",
+          "transcriptTurns": [
+            {
+              "speaker": "assistant",
+              "text": "Namaste Sumit ji, main Vidhi, PR sparkz se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+              "timestamp": "2026-11-23T08:08:09.000Z",
+              "language": ""
+            },
+            {
+              "speaker": "user",
+              "text": "हाँ, भेज दो।",
+              "timestamp": "2026-11-23T08:08:09.000Z",
+              "language": ""
+            },
+            {
+              "speaker": "assistant",
+              "text": "अच्छा, पर मैं अभी आपको कुछ भेज नहीं रही हूँ, बस बात करना चाहती थी। दरअसल, आप Bambora Farms में property लेने में interested थे, तो उसी के बारे में पूछना था। क्या आप अभी इसके बारे में और जानना चाहेंगे?",
+              "timestamp": "2026-11-23T08:08:09.000Z",
+              "language": ""
+            }
+          ],
+          "transcriptStatus": "available",
+          "summaryText": "The agent initiated an outbound call to the customer regarding their interest in Bambora Farms. The customer initially agreed to talk but then stated 'haan, bheij do' (yes, send it), which the agent clarified was not a brochure send but a conversation. The agent asked if the customer wanted to know more about Bambora Farms. The transcript is very short and incomplete, lacking any substantive discussion or customer response to the agent's question.",
+          "originalAiOutput": {
+            "summaryText": "The agent initiated an outbound call to the customer regarding their interest in Bambora Farms. The customer initially agreed to talk but then stated 'haan, bheij do' (yes, send it), which the agent clarified was not a brochure send but a conversation. The agent asked if the customer wanted to know more about Bambora Farms. The transcript is very short and incomplete, lacking any substantive discussion or customer response to the agent's question.",
+            "interestLevel": "WARM",
+            "sentiment": "Neutral",
+            "callOutcome": "Interested / Warm Enquiry",
+            "objections": [],
+            "nextActions": [
+              "Human review"
+            ],
+            "pendingTeamActions": [],
+            "structuredLeadData": {
+              "customer": {
+                "customerName": "Sumit",
+                "phone": "+919267970341",
+                "customerLocation": null,
+                "existingOrNewCustomer": "unknown",
+                "preferredLanguage": "Hindi"
+              },
+              "property": {
+                "propertyType": null,
+                "preferredPropertyLocation": "Bambora Farms",
+                "requiredPlotSize": null,
+                "buyingPurpose": "not_discussed",
+                "budgetMin": null,
+                "budgetMax": null,
+                "budgetCurrency": null,
+                "budgetText": null,
+                "rateQuoted": null,
+                "rateUnit": null,
+                "rateSource": null,
+                "purchaseTimeline": null,
+                "referralSource": null,
+                "referredBy": null,
+                "propertyReferenceId": null,
+                "amenitiesOrFeaturesRequested": []
+              },
+              "sales": {
+                "interestLevel": "WARM",
+                "sentiment": "Neutral",
+                "objections": [],
+                "questionsAsked": [
+                  "Kya abhi iske baare mein aur jaanna chahenge?"
+                ],
+                "siteVisitRequested": false,
+                "preferredSiteVisitDateTime": null,
+                "siteVisitConfirmed": false,
+                "callbackRequested": false,
+                "preferredCallbackDateTime": null,
+                "whatsappConsent": false,
+                "brochureRequested": false,
+                "humanExecutiveRequested": false,
+                "doNotCall": false,
+                "callOutcome": "Interested / Warm Enquiry",
+                "nextActions": [
+                  "Human review"
+                ],
+                "pendingTeamActions": []
+              }
+            }
+          },
+          "structuredLeadData": {
+            "customer": {
+              "customerName": "Sumit",
+              "phone": "+919267970341",
+              "customerLocation": null,
+              "existingOrNewCustomer": "unknown",
+              "preferredLanguage": "Hindi"
+            },
+            "property": {
+              "propertyType": null,
+              "preferredPropertyLocation": "Bambora Farms",
+              "requiredPlotSize": null,
+              "buyingPurpose": "not_discussed",
+              "budgetMin": null,
+              "budgetMax": null,
+              "budgetCurrency": null,
+              "budgetText": null,
+              "rateQuoted": null,
+              "rateUnit": null,
+              "rateSource": null,
+              "purchaseTimeline": null,
+              "referralSource": null,
+              "referredBy": null,
+              "propertyReferenceId": null,
+              "amenitiesOrFeaturesRequested": []
+            },
+            "sales": {
+              "interestLevel": "WARM",
+              "sentiment": "Neutral",
+              "objections": [],
+              "questionsAsked": [
+                "Kya abhi iske baare mein aur jaanna chahenge?"
+              ],
+              "siteVisitRequested": false,
+              "preferredSiteVisitDateTime": null,
+              "siteVisitConfirmed": false,
+              "callbackRequested": false,
+              "preferredCallbackDateTime": null,
+              "whatsappConsent": false,
+              "brochureRequested": false,
+              "humanExecutiveRequested": false,
+              "doNotCall": false,
+              "callOutcome": "Interested / Warm Enquiry",
+              "nextActions": [
+                "Human review"
+              ],
+              "pendingTeamActions": []
+            }
+          },
+          "correctionHistory": [],
+          "adminEdited": false,
+          "interestLevel": "WARM",
+          "sentiment": "Neutral",
+          "callOutcome": "Interested / Warm Enquiry",
+          "objections": [],
+          "questionsAsked": [
+            "Kya abhi iske baare mein aur jaanna chahenge?"
+          ],
+          "nextActions": [
+            "Human review"
+          ],
+          "pendingTeamActions": [],
+          "analysisStatus": "Summary Ready",
+          "analysisSource": "samvaad_ai_extracted",
+          "modelVersion": "sarvam-105b-conversations",
+          "lastError": "",
+          "retryCount": 0,
+          "analyzedAt": "2026-11-23T08:09:15.480Z",
+          "isSample": false,
+          "createdAt": "2026-11-23T08:09:15.446Z",
+          "updatedAt": "2026-11-23T08:09:15.509Z"
+        }
+      ],
+      "recordings": [
+        {
+          "recordingId": "rec-ffd8de06",
+          "callId": "out-fe0fec47-e",
+          "interactionId": "20261123/30144248-13:38:08-aw181641",
+          "customerId": "cust-6d2a00ea",
+          "source": "samvaad_webhook",
+          "storagePath": "",
+          "mimeType": "audio/wav",
+          "sizeBytes": 0,
+          "durationSeconds": 23.237913131713867,
+          "consentGranted": false,
+          "consentBasis": "Blocked by recording consent requirement (explicit caller consent not recorded)",
+          "status": "blocked_no_consent",
+          "lastError": "",
+          "fetchedAt": "2026-11-23T08:09:15.148Z",
+          "isSample": false,
+          "createdAt": "2026-11-23T08:09:15.211Z",
+          "updatedAt": "2026-11-23T08:09:15.211Z"
+        }
+      ],
+      "events": [
+        {
+          "eventId": "evt-1dd54da5",
+          "callId": "out-fe0fec47-e",
+          "interactionId": "20261123/30144248-13:38:08-aw181641",
+          "attemptId": "908b077a-2440-4882-8b6c-93c82dc4c578",
+          "customerId": "cust-6d2a00ea",
+          "eventType": "crm_synced",
+          "source": "sarvam_analytics_sync",
+          "payloadHash": "6dc3adf7d62e32c53f208105",
+          "status": "processed",
+          "retryCount": 0,
+          "nextRetryAt": "",
+          "lastError": "",
+          "metadata": {
+            "leadId": "lead-378bad73",
+            "transcriptId": "tr-63c653af",
+            "recordingStatus": "blocked_no_consent",
+            "memoryId": "mem-c3b495c8"
+          },
+          "createdAt": "2026-11-23T08:09:15.831Z",
+          "updatedAt": "2026-11-23T08:09:15.831Z"
+        },
+        {
+          "eventId": "evt-edc82637",
+          "callId": "out-fe0fec47-e",
+          "interactionId": "20261123/30144248-13:38:08-aw181641",
+          "attemptId": "",
+          "customerId": "cust-6d2a00ea",
+          "eventType": "call_summary_generated",
+          "source": "samvaad_ai_extracted",
+          "payloadHash": "",
+          "status": "processed",
+          "retryCount": 0,
+          "nextRetryAt": "",
+          "lastError": "",
+          "metadata": {
+            "summaryId": "sum-6fec9f47",
+            "analysisStatus": "Summary Ready",
+            "interestLevel": "WARM",
+            "appointmentCreated": false,
+            "doNotCall": false
+          },
+          "createdAt": "2026-11-23T08:09:15.766Z",
+          "updatedAt": "2026-11-23T08:09:15.766Z"
+        }
+      ]
+    }
+  ]
+}

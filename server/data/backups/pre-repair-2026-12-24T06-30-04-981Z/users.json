@@ -1,0 +1,46 @@
+[
+  {
+    "_id": "6b094231f8aad7556ee513bf",
+    "userId": "usr-ff4cf706",
+    "email": "thakursumit498@gmail.com",
+    "name": "Sumit Thakur",
+    "role": "admin",
+    "passwordHash": "$2b$10$yGt67/pNJrdyj.o7zjY9nurf12MJ6CTsHp3fBtPzkMRk.eEEJEK5e",
+    "createdAt": "2026-11-13T08:57:07.087Z",
+    "updatedAt": "2026-12-24T06:05:30.894Z",
+    "__v": 0,
+    "lastLoginAt": "2026-12-24T05:51:16.361Z",
+    "status": "active",
+    "notificationReadByCompany": {
+      "company-pr-sparkz-oqdf": [
+        "lead-lead-b36d8904"
+      ],
+      "company-oops-we-did-it-2f99dd6d": [
+        "failed-call-out-89cf575d-0",
+        "failed-call-out-4699560a-a",
+        "failed-call-out-ec4aa5e9-5",
+        "failed-call-out-644093c4-6"
+      ]
+    },
+    "accountIds": [
+      "acct-legacy-owner",
+      "acct-oops-almost-target"
+    ],
+    "accountRoles": {
+      "acct-legacy-owner": "owner",
+      "acct-oops-almost-target": "owner"
+    },
+    "defaultAccountId": "acct-oops-almost-target"
+  },
+  {
+    "_id": "6b094231f8aad7556ee513c0",
+    "userId": "usr-ef80ad2d",
+    "email": "thakursum498@gmail.com",
+    "name": "Sumit",
+    "role": "agent",
+    "passwordHash": "$2b$10$uxEWlxfJcBHKW5NcA1Wgt.MNd5iY.2qGdJ4rdyMhS3bNwj4Hmr8Oa",
+    "createdAt": "2026-11-14T18:43:55.667Z",
+    "updatedAt": "2026-11-14T18:43:55.667Z",
+    "__v": 0
+  }
+]

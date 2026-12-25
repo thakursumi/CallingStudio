@@ -1,0 +1,23 @@
+[
+  {
+    "_id": "6b2acd38fd5ecb83b565e6c4",
+    "recordingId": "rec-4ac1ed90",
+    "callId": "out-241fc869-f",
+    "interactionId": "20261223/30144248-00:49:05-aw11b3dd",
+    "customerId": "cust-cf499042",
+    "source": "samvaad_webhook",
+    "storagePath": "",
+    "mimeType": "audio/wav",
+    "sizeBytes": 0,
+    "durationSeconds": 10.619955062866211,
+    "consentGranted": false,
+    "consentBasis": "Blocked by recording consent requirement (explicit caller consent not recorded)",
+    "status": "blocked_no_consent",
+    "lastError": "",
+    "fetchedAt": "2026-12-22T19:19:20.820Z",
+    "isSample": false,
+    "createdAt": "2026-12-22T19:19:20.883Z",
+    "updatedAt": "2026-12-22T19:19:20.883Z",
+    "__v": 0
+  }
+]

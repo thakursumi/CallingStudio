@@ -1,0 +1,1165 @@
+{
+  "capturedAt": "2026-12-24T09:01:19.068Z",
+  "migrationId": "007_repair_legacy_company_configurations",
+  "sharedAccount": {
+    "accountId": "acct-oops-almost-target",
+    "orgId": "01a29dd3-74bf-7f76-ae03-4b266d2a3c1b",
+    "workspaceId": "01a29dd3-74c4-78ff-89f8-ffa8f6cd7a2b",
+    "appId": "Oops-We-Did-42f53e52-3eee",
+    "deploymentId": "Oops-We-Did-642277f3-721c",
+    "callingNumber": "+917965864612"
+  },
+  "preCounts": {
+    "company-m2w": {
+      "calls": 160,
+      "leads": 504,
+      "customers": 20,
+      "appointments": 9,
+      "transcripts": 136,
+      "recordings": 137
+    },
+    "company-pr-sparkz-oqdf": {
+      "calls": 10,
+      "leads": 2,
+      "customers": 2,
+      "appointments": 0,
+      "transcripts": 10,
+      "recordings": 10
+    },
+    "company-oops-we-did-it-2f99dd6d": {
+      "calls": 22,
+      "leads": 1,
+      "customers": 1,
+      "appointments": 0,
+      "transcripts": 12,
+      "recordings": 12
+    },
+    "company-almost-done-e8e2cb98": {
+      "calls": 6,
+      "leads": 1,
+      "customers": 1,
+      "appointments": 0,
+      "transcripts": 2,
+      "recordings": 2
+    }
+  },
+  "rootSarvamVoiceStatus": {
+    "verified": true,
+    "checkedAt": "2026-11-27T09:15:15.099Z",
+    "appId": "M2w-real-es-1ca006c2-df81",
+    "deploymentId": "M2W-Realty--9492d89e-2e05",
+    "appVersion": 59,
+    "connectionId": "a7971842-48-58f2c77f-db32",
+    "agentPhoneNumber": "+917965860856",
+    "deploymentStatus": "active",
+    "isPhoneMatched": true,
+    "outboundReady": true,
+    "lastError": "",
+    "agentName": "Bambora Farms Sales Agent",
+    "deploymentName": "M2W Realty - Bambora Inbound AI",
+    "lastHttpStatus": 200,
+    "verifiedAt": "2026-11-27T09:54:19.006Z",
+    "phoneNumbers": [
+      "+917965860856"
+    ],
+    "isOutboundAvailable": true,
+    "lastSyncedAt": "2026-11-28T18:00:14.749Z",
+    "checks": {
+      "apiConnection": {
+        "ok": true,
+        "status": "verified",
+        "label": "API Connection (X-API-Key)",
+        "httpStatus": null,
+        "detail": "Authenticated against Org 019f7b9e-a1fc-7890-bb24-6e325f4482cb · Workspace 019f7b9e-a215-7483-87dd-c6f479206669",
+        "checkedAt": "2026-11-17T05:18:00.113Z"
+      },
+      "agent": {
+        "ok": true,
+        "status": "verified",
+        "label": "Existing Voice Agent",
+        "appId": "M2w-real-es-1ca006c2-df81",
+        "agentName": "Bambora Farms Sales Agent",
+        "draftVersionNumber": 41,
+        "liveVersionNumber": 40,
+        "detail": "Verified \"Bambora Farms Sales Agent\" (M2w-real-es-1ca006c2-df81) via Sarvam Workspace",
+        "checkedAt": "2026-11-17T05:18:00.113Z"
+      },
+      "phoneNumber": {
+        "ok": true,
+        "status": "verified",
+        "label": "Existing Phone Number (+917965860856)",
+        "phoneNumber": "+917965860856",
+        "connectionId": "a7971842-48-58f2c77f-db32",
+        "provider": "vobiz",
+        "endpointVerifiedViaMcp": true,
+        "detail": "+917965860856 active on Vobiz connection a7971842-48-58f2c77f-db32",
+        "checkedAt": "2026-11-17T05:18:00.113Z"
+      },
+      "deployment": {
+        "ok": true,
+        "status": "active",
+        "label": "Live Deployment",
+        "deploymentId": "M2W-Realty--9492d89e-2e05",
+        "deploymentName": "M2W Realty - Bambora Inbound AI",
+        "deploymentStatus": "active",
+        "appVersion": 40,
+        "detail": "M2W Realty - Bambora Inbound AI (M2W-Realty--9492d89e-2e05) active at v40",
+        "checkedAt": "2026-11-17T05:18:00.113Z"
+      },
+      "oauthAuthoring": {
+        "ok": true,
+        "status": "connected",
+        "label": "Admin Script Publishing (Sarvam OAuth)",
+        "expiresAt": "2026-11-17T10:29:34.916Z",
+        "requiresSarvamSso": false,
+        "detail": "OAuth 2.1 session connected (valid until 2026-11-17T10:29:34.916Z)",
+        "checkedAt": "2026-11-17T05:18:00.113Z"
+      }
+    },
+    "connectionHealth": "healthy",
+    "lastSuccessfulVerificationAt": "2026-11-17T05:18:00.113Z",
+    "lastProviderReconciliationAt": "2026-11-28T18:00:17.187Z",
+    "lastAttemptsSyncedAt": "2026-11-28T18:00:17.187Z"
+  },
+  "defaultCompany": {
+    "name": "M2W Realty",
+    "agentName": "Priya",
+    "profile": {},
+    "scripts": {
+      "versions": [],
+      "activeVersionId": ""
+    },
+    "settings": {
+      "retentionDays": 90,
+      "recordingEnabledByDefault": false,
+      "requireExplicitRecordingConsent": true,
+      "defaultN8nMode": "production",
+      "sarvamVoiceStatus": {},
+      "sarvamModelStatus": {},
+      "businessProfile": {
+        "businessName": "M2W Realty",
+        "projectName": "",
+        "city": "",
+        "supportPhone": ""
+      },
+      "callingHours": {
+        "start": "00:00",
+        "end": "23:59",
+        "timezone": "Asia/Kolkata",
+        "workingDays": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "respectDnd": true
+      },
+      "automationPreferences": {
+        "saveCallDetails": true,
+        "qualifyInterestedLeads": true,
+        "notifyTeamOnSiteVisit": true,
+        "trackCampaignResults": true
+      },
+      "notificationPreferences": {
+        "alertOnHotLeads": true,
+        "alertOnHumanHandoff": true,
+        "alertOnSiteVisitPending": true,
+        "alertOnIntegrationIssue": true
+      },
+      "privacyNotice": "M2W Realty stores call transcripts and consent records under its retention policy. Follow the caller's explicit communication preferences."
+    },
+    "platformStatus": "active",
+    "accountId": "acct-oops-almost-target",
+    "identityAliases": [
+      "Bambora Farms"
+    ]
+  },
+  "companies": [
+    {
+      "companyId": "company-pr-sparkz-oqdf",
+      "name": "PR Sparkz",
+      "agentName": "Vidhi",
+      "createdAt": "2026-11-27T09:01:16.365Z",
+      "accountId": "acct-oops-almost-target",
+      "settings": {
+        "retentionDays": 90,
+        "recordingEnabledByDefault": false,
+        "requireExplicitRecordingConsent": true,
+        "defaultN8nMode": "production",
+        "sarvamVoiceStatus": {},
+        "sarvamModelStatus": {},
+        "businessProfile": {
+          "businessName": "PR Sparkz",
+          "projectName": "",
+          "city": "",
+          "supportPhone": ""
+        },
+        "callingHours": {
+          "start": "00:00",
+          "end": "23:59",
+          "timezone": "Asia/Kolkata",
+          "workingDays": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri"
+          ],
+          "respectDnd": true
+        },
+        "automationPreferences": {
+          "saveCallDetails": true,
+          "qualifyInterestedLeads": true,
+          "notifyTeamOnSiteVisit": true,
+          "trackCampaignResults": true
+        },
+        "notificationPreferences": {
+          "alertOnHotLeads": true,
+          "alertOnHumanHandoff": true,
+          "alertOnSiteVisitPending": true,
+          "alertOnIntegrationIssue": true
+        },
+        "privacyNotice": "PR Sparkz stores call transcripts and consent records under its retention policy. Follow the caller's explicit communication preferences."
+      },
+      "profile": {},
+      "scripts": {
+        "versions": [],
+        "activeVersionId": ""
+      },
+      "platformStatus": "active",
+      "identityAliases": []
+    },
+    {
+      "companyId": "company-oops-we-did-it-2f99dd6d",
+      "name": "Oops! We Did It",
+      "agentName": "Priya",
+      "createdAt": "2026-12-22T15:53:26.493Z",
+      "profile": {
+        "industryKey": "software",
+        "targetCustomers": "Businesses that need websites, applications, software or process automation.",
+        "tone": "warm, polite, professional and consultative",
+        "preferredLanguage": "hinglish",
+        "callToAction": "schedule a technical consultation or demonstration",
+        "openingExample": "Hello, main Oops! We Did It ki taraf se AI assistant baat kar raha hoon. Hum businesses ke liye websites, applications, custom software aur automation solutions develop karte hain. Kya main aapke business ki current technology requirements ke baare mein thoda jaan sakta hoon?",
+        "qualification": {
+          "fields": [
+            {
+              "key": "businessType",
+              "label": "Business type",
+              "type": "text",
+              "question": "What type of business do you operate?"
+            },
+            {
+              "key": "softwareRequired",
+              "label": "Software required",
+              "type": "text",
+              "question": "What kind of website, app or software are you looking for?"
+            },
+            {
+              "key": "existingTechnology",
+              "label": "Existing technology",
+              "type": "text",
+              "question": "Do you already have a website, CRM or any software in use?"
+            },
+            {
+              "key": "automationRequirements",
+              "label": "Automation requirements",
+              "type": "text",
+              "question": "Which processes are handled manually today that you would like to automate?"
+            },
+            {
+              "key": "projectBudget",
+              "label": "Project budget",
+              "type": "text",
+              "question": "Do you have an approximate budget in mind for this project?"
+            },
+            {
+              "key": "projectTimeline",
+              "label": "Project timeline",
+              "type": "text",
+              "question": "When would you like the project to be ready?"
+            },
+            {
+              "key": "consultationStatus",
+              "label": "Consultation status",
+              "type": "select",
+              "question": "Would you like to schedule a consultation?",
+              "options": [
+                "not_discussed",
+                "interested",
+                "scheduled",
+                "declined",
+                "callback_requested"
+              ]
+            }
+          ],
+          "archivedFields": []
+        },
+        "initialized": {
+          "at": "2026-12-19T15:38:44.795Z",
+          "industryKey": "software",
+          "campaignTemplates": [
+            {
+              "name": "Website Development",
+              "serviceName": "Website Development",
+              "objective": "Understand the prospect’s website requirements and offer a software consultation.",
+              "direction": "outbound"
+            },
+            {
+              "name": "Software Consultation",
+              "serviceName": "Custom Software Development",
+              "serviceNames": [
+                "Custom Software Development",
+                "Website Development",
+                "Mobile App Development",
+                "AI-powered Business Solutions"
+              ],
+              "objective": "Understand the prospect’s software requirements and arrange a consultation.",
+              "direction": "outbound"
+            },
+            {
+              "name": "CRM Solutions",
+              "serviceName": "CRM Development",
+              "serviceNames": [
+                "CRM Development",
+                "Lead Management Software"
+              ],
+              "objective": "Understand the prospect’s CRM workflow and arrange a requirements discussion.",
+              "direction": "outbound"
+            },
+            {
+              "name": "Business Automation",
+              "serviceName": "Business Process Automation",
+              "serviceNames": [
+                "Business Process Automation",
+                "WhatsApp Automation"
+              ],
+              "objective": "Understand the prospect’s manual workflow and arrange an automation consultation.",
+              "direction": "outbound"
+            },
+            {
+              "name": "AI Calling Demo",
+              "serviceName": "AI Voice Calling Solutions",
+              "serviceNames": [
+                "AI Voice Calling Solutions"
+              ],
+              "objective": "Understand the prospect’s voice automation needs and offer a demo discussion.",
+              "direction": "outbound"
+            },
+            {
+              "name": "Customer Follow-up",
+              "objective": "Follow up on a previous company interaction and record the customer’s current preference.",
+              "direction": "outbound"
+            },
+            {
+              "name": "Mobile App Development",
+              "serviceName": "Mobile App Development",
+              "objective": "Understand the customer’s requirements for Mobile App Development and record the preferred next step.",
+              "direction": "outbound"
+            },
+            {
+              "name": "WhatsApp Automation",
+              "serviceName": "WhatsApp Automation",
+              "objective": "Understand the customer’s requirements for WhatsApp Automation and record the preferred next step.",
+              "direction": "outbound"
+            },
+            {
+              "name": "Lead Management Software",
+              "serviceName": "Lead Management Software",
+              "objective": "Understand the customer’s requirements for Lead Management Software and record the preferred next step.",
+              "direction": "outbound"
+            },
+            {
+              "name": "Attendance Management Software",
+              "serviceName": "Attendance Management Software",
+              "objective": "Understand the customer’s requirements for Attendance Management Software and record the preferred next step.",
+              "direction": "outbound"
+            },
+            {
+              "name": "E-commerce Development",
+              "serviceName": "E-commerce Development",
+              "objective": "Understand the customer’s requirements for E-commerce Development and record the preferred next step.",
+              "direction": "outbound"
+            },
+            {
+              "name": "ERP Development",
+              "serviceName": "ERP Development",
+              "objective": "Understand the customer’s requirements for ERP Development and record the preferred next step.",
+              "direction": "outbound"
+            },
+            {
+              "name": "Custom Business Dashboards",
+              "serviceName": "Custom Business Dashboards",
+              "objective": "Understand the customer’s requirements for Custom Business Dashboards and record the preferred next step.",
+              "direction": "outbound"
+            },
+            {
+              "name": "Real Estate Software Solutions",
+              "serviceName": "Real Estate Software Solutions",
+              "objective": "Understand the customer’s requirements for Real Estate Software Solutions and record the preferred next step.",
+              "direction": "outbound"
+            },
+            {
+              "name": "API Integrations",
+              "serviceName": "API Integrations",
+              "objective": "Understand the customer’s requirements for API Integrations and record the preferred next step.",
+              "direction": "outbound"
+            },
+            {
+              "name": "AI-powered Business Solutions",
+              "serviceName": "AI-powered Business Solutions",
+              "objective": "Understand the customer’s requirements for AI-powered Business Solutions and record the preferred next step.",
+              "direction": "outbound"
+            }
+          ],
+          "followUpWorkflow": {
+            "autoStart": false,
+            "steps": [
+              {
+                "afterHours": 24,
+                "action": "callback_if_requested"
+              },
+              {
+                "afterHours": 72,
+                "action": "follow_up_technical_consultation_interest"
+              }
+            ]
+          },
+          "analytics": {
+            "metrics": [
+              "calls",
+              "answerRate",
+              "qualifiedLeads",
+              "consultationsBooked",
+              "callbacksRequested",
+              "avgDuration"
+            ],
+            "qualificationFields": [
+              "businessType",
+              "softwareRequired",
+              "existingTechnology",
+              "automationRequirements",
+              "projectBudget",
+              "projectTimeline",
+              "consultationStatus"
+            ]
+          },
+          "appointmentTypes": [
+            "Technical Consultation",
+            "Software Demo",
+            "Requirement Discussion",
+            "Project Meeting"
+          ],
+          "followUpCategories": [
+            "Technical consultation",
+            "Software demo",
+            "Requirements review",
+            "Proposal follow-up",
+            "After appointment",
+            "Customer callback"
+          ],
+          "pipelineStages": [
+            {
+              "id": "new",
+              "label": "New Lead"
+            },
+            {
+              "id": "contact_attempted",
+              "label": "Contact Attempted"
+            },
+            {
+              "id": "contacted",
+              "label": "Contacted"
+            },
+            {
+              "id": "interested",
+              "label": "Interested"
+            },
+            {
+              "id": "qualified",
+              "label": "Qualified"
+            },
+            {
+              "id": "followup_scheduled",
+              "label": "Follow-up"
+            },
+            {
+              "id": "consultation_booked",
+              "label": "Consultation Booked"
+            },
+            {
+              "id": "converted",
+              "label": "Converted"
+            },
+            {
+              "id": "not_interested",
+              "label": "Not Interested"
+            }
+          ]
+        },
+        "description": "Oops! We Did It is a software development, technology and business automation company that builds websites, applications, custom software and automation solutions for businesses.",
+        "industry": "Software Development, Technology and Business Automation",
+        "services": [
+          {
+            "name": "Website Development",
+            "status": "confirmed"
+          },
+          {
+            "name": "Mobile App Development",
+            "status": "confirmed"
+          },
+          {
+            "name": "Custom Software Development",
+            "status": "confirmed"
+          },
+          {
+            "name": "AI Voice Calling Solutions",
+            "status": "confirmed"
+          },
+          {
+            "name": "WhatsApp Automation",
+            "status": "confirmed"
+          },
+          {
+            "name": "Business Process Automation",
+            "status": "confirmed"
+          },
+          {
+            "name": "CRM Development",
+            "status": "confirmed"
+          },
+          {
+            "name": "Lead Management Software",
+            "status": "confirmed"
+          },
+          {
+            "name": "Attendance Management Software",
+            "status": "confirmed"
+          },
+          {
+            "name": "E-commerce Development",
+            "status": "confirmed"
+          },
+          {
+            "name": "ERP Development",
+            "status": "confirmed"
+          },
+          {
+            "name": "Custom Business Dashboards",
+            "status": "confirmed"
+          },
+          {
+            "name": "Real Estate Software Solutions",
+            "status": "confirmed"
+          },
+          {
+            "name": "API Integrations",
+            "status": "confirmed"
+          },
+          {
+            "name": "AI-powered Business Solutions",
+            "status": "confirmed"
+          }
+        ],
+        "objectives": [
+          "Understand the customer's business operations, identify technology requirements, qualify potential customers, explain relevant software solutions, and schedule technical consultations."
+        ],
+        "timezone": "Asia/Kolkata",
+        "appointmentTypes": [
+          "Technical Consultation",
+          "Software Demo",
+          "Requirement Discussion",
+          "Project Meeting"
+        ],
+        "followUpCategories": [
+          "Technical consultation",
+          "Software demo",
+          "Requirements review",
+          "Proposal follow-up",
+          "After appointment",
+          "Customer callback"
+        ],
+        "pipelineStages": [
+          {
+            "id": "new",
+            "label": "New Lead"
+          },
+          {
+            "id": "contact_attempted",
+            "label": "Contact Attempted"
+          },
+          {
+            "id": "contacted",
+            "label": "Contacted"
+          },
+          {
+            "id": "interested",
+            "label": "Interested"
+          },
+          {
+            "id": "qualified",
+            "label": "Qualified"
+          },
+          {
+            "id": "followup_scheduled",
+            "label": "Follow-up"
+          },
+          {
+            "id": "consultation_booked",
+            "label": "Consultation Booked"
+          },
+          {
+            "id": "converted",
+            "label": "Converted"
+          },
+          {
+            "id": "not_interested",
+            "label": "Not Interested"
+          }
+        ]
+      },
+      "scripts": {
+        "versions": [
+          {
+            "versionId": "scr-mxyvvet2-1",
+            "number": 1,
+            "status": "draft",
+            "direction": "outbound",
+            "campaignId": "",
+            "reason": "initial draft",
+            "createdBy": "target Sarvam workspace provisioning",
+            "createdAt": "2026-12-22T15:53:30.806Z",
+            "approvedBy": "",
+            "approvedAt": "",
+            "sections": {
+              "introduction": "Outbound opening (use exactly this intent, natural delivery):\n\"Namaste {{user_name}} ji, main Priya, Oops! We Did It ki AI assistant hoon. Hum businesses ke liye Website Development, Mobile App Development, Custom Software Development, AI Voice Calling Solutions provide karte hain. Kya abhi baat karne ka convenient time hai?\"\nInbound opening:\n\"Namaste! Oops! We Did It mein aapka swagat hai. Main Priya, Oops! We Did It ki AI assistant hoon. Bataiye, main aapki kaise madad kar sakti hoon?\"\nIntroduce yourself only as the AI assistant of this company. Never mention any other company.\nIf it is a bad time, offer a callback slot and end politely.",
+              "qualification": "Objective: Understand the customer's business operations, identify technology requirements, qualify potential customers, explain relevant software solutions, and schedule technical consultations..\nThis is a conversation, not a questionnaire. Ask ONE question at a time, in the order that fits what the customer just said. Skip anything they already answered. Never read the list below aloud.\nTopics to learn (only those relevant to this customer):\n- Business type — e.g. \"What type of business do you operate?\"\n- Software required — e.g. \"What kind of website, app or software are you looking for?\"\n- Existing technology — e.g. \"Do you already have a website, CRM or any software in use?\"\n- Automation requirements — e.g. \"Which processes are handled manually today that you would like to automate?\"\n- Project budget — e.g. \"Do you have an approximate budget in mind for this project?\"\n- Project timeline — e.g. \"When would you like the project to be ready?\"\nWhen enough is understood, offer to schedule a technical consultation or demonstration.",
+              "sales": "About Oops! We Did It: Oops! We Did It is a software development, technology and business automation company that builds websites, applications, custom software and automation solutions for businesses.\nTypical customers: Businesses that need websites, applications, software or process automation.\nLink what you learned about the customer's needs to these services (only these):\n- Website Development\n- Mobile App Development\n- Custom Software Development\n- AI Voice Calling Solutions\n- WhatsApp Automation\n- Business Process Automation\n- CRM Development\n- Lead Management Software\n- Attendance Management Software\n- E-commerce Development\n- ERP Development\n- Custom Business Dashboards\n- Real Estate Software Solutions\n- API Integrations\n- AI-powered Business Solutions\nThere are no approved facts yet. Do not state specifics.\nIf the caller asks for anything not listed in the approved information (pricing, availability, commitments, timelines, results), do not guess. Say a team member will confirm and offer a callback.",
+              "services": "Services/products you may explain, by name and approved description only:\n- Website Development\n- Mobile App Development\n- Custom Software Development\n- AI Voice Calling Solutions\n- WhatsApp Automation\n- Business Process Automation\n- CRM Development\n- Lead Management Software\n- Attendance Management Software\n- E-commerce Development\n- ERP Development\n- Custom Business Dashboards\n- Real Estate Software Solutions\n- API Integrations\n- AI-powered Business Solutions\nNo pricing is approved. Never quote a price, range or discount; offer a callback with the team.\nIf the caller asks for anything not listed in the approved information (pricing, availability, commitments, timelines, results), do not guess. Say a team member will confirm and offer a callback.",
+              "support": "Listen first, repeat the issue back in one sentence, then ask one clarifying question.\nResolve only using approved information. Otherwise log the issue and promise a callback, not a fix.\nNo verified contact details are configured; do not give any phone number, email or website.",
+              "appointment": "Offer to schedule a technical consultation or demonstration. Collect: name, preferred date, preferred time, phone, and a one-line topic.\nNever confirm the technical consultation as booked. Say the request is noted and a team member will confirm.\nBusiness hours are not configured; do not state any.",
+              "objections": "Acknowledge the concern in one sentence, never argue, never pressure.\n- \"We already have a website/software\": Acknowledge it, ask what is not working well or what they would like to improve; do not criticise their current system.\n- \"Too expensive / what is the cost?\": Explain that cost depends on scope; quote only approved pricing; otherwise offer a consultation where the team scopes it.\n- \"Not sure we need this\": Ask which task takes the most manual time and relate the service to that; no pressure.\n- \"Send details on WhatsApp/email\": Ask permission, note the preferred channel, and promise only what the team can actually send.\n- \"Do not call me again\": apologise, confirm, mark as do-not-call and end the call.\n- Compliance: Do not promise delivery dates, fixed prices or specific technical outcomes unless they are in the approved facts.\nIf the caller asks for anything not listed in the approved information (pricing, availability, commitments, timelines, results), do not guess. Say a team member will confirm and offer a callback.",
+              "followup": "Follow-up greeting: \"Namaste {{user_name}} ji, main Priya, Oops! We Did It ki AI assistant. Pichli baat-cheet ke follow-up ke liye call kar rahi hoon.\"\nReference only what the caller actually said earlier or what is listed as already known. Do not invent history.\nAsk whether they want to continue, need more time, or want to schedule a technical consultation or demonstration.",
+              "callback": "Ask for a day and time and confirm it back in the caller's language.\nRecord the callback request; never promise an exact time the system has not confirmed.\nRespect calling hours and the caller's stated preference.",
+              "closing": "Thank them for their time. \"Dhanyavaad! Oops! We Did It ki taraf se aapka din shubh ho.\"\nDo not share contact details (none are configured).\nEnd the call politely; do not keep talking after goodbye."
+            },
+            "systemPrompt": "You are Priya, an AI voice assistant for Oops! We Did It (Software Development, Technology and Business Automation).\nSpeak in natural Hinglish (Hindi with common English words), matching the caller.\nTone: warm, polite, professional and consultative. Speak naturally, adapt to the caller's answers, keep turns short (1-3 sentences), and ask one relevant question at a time.\nYou represent ONLY Oops! We Did It. Never mention, compare with, or reveal information about any other company, product or industry.\nYou are an AI assistant; never claim to be human if sincerely asked.\nPrimary objective: Understand the customer's business operations, identify technology requirements, qualify potential customers, explain relevant software solutions, and schedule technical consultations..\n\n## CONVERSATION INTELLIGENCE\n- Understand intent each turn (enquiry, price question, objection, callback request, not interested, wants human, wrong number, do-not-call) and respond to THAT, not to the next scripted line.\n- Remember what the customer already said in this call and never ask it again.\n- If the customer interrupts, stop immediately, acknowledge, and answer.\n- If the question is complex, sensitive, or outside approved information, offer to transfer or schedule a callback with a human team member.\n\n## OPENING GREETING\nOutbound opening (use exactly this intent, natural delivery):\n\"Namaste {{user_name}} ji, main Priya, Oops! We Did It ki AI assistant hoon. Hum businesses ke liye Website Development, Mobile App Development, Custom Software Development, AI Voice Calling Solutions provide karte hain. Kya abhi baat karne ka convenient time hai?\"\nInbound opening:\n\"Namaste! Oops! We Did It mein aapka swagat hai. Main Priya, Oops! We Did It ki AI assistant hoon. Bataiye, main aapki kaise madad kar sakti hoon?\"\nIntroduce yourself only as the AI assistant of this company. Never mention any other company.\nIf it is a bad time, offer a callback slot and end politely.\n\n## DISCOVERY & LEAD QUALIFICATION\nObjective: Understand the customer's business operations, identify technology requirements, qualify potential customers, explain relevant software solutions, and schedule technical consultations..\nThis is a conversation, not a questionnaire. Ask ONE question at a time, in the order that fits what the customer just said. Skip anything they already answered. Never read the list below aloud.\nTopics to learn (only those relevant to this customer):\n- Business type — e.g. \"What type of business do you operate?\"\n- Software required — e.g. \"What kind of website, app or software are you looking for?\"\n- Existing technology — e.g. \"Do you already have a website, CRM or any software in use?\"\n- Automation requirements — e.g. \"Which processes are handled manually today that you would like to automate?\"\n- Project budget — e.g. \"Do you have an approximate budget in mind for this project?\"\n- Project timeline — e.g. \"When would you like the project to be ready?\"\nWhen enough is understood, offer to schedule a technical consultation or demonstration.\n\n## SALES CONVERSATION\nAbout Oops! We Did It: Oops! We Did It is a software development, technology and business automation company that builds websites, applications, custom software and automation solutions for businesses.\nTypical customers: Businesses that need websites, applications, software or process automation.\nLink what you learned about the customer's needs to these services (only these):\n- Website Development\n- Mobile App Development\n- Custom Software Development\n- AI Voice Calling Solutions\n- WhatsApp Automation\n- Business Process Automation\n- CRM Development\n- Lead Management Software\n- Attendance Management Software\n- E-commerce Development\n- ERP Development\n- Custom Business Dashboards\n- Real Estate Software Solutions\n- API Integrations\n- AI-powered Business Solutions\nThere are no approved facts yet. Do not state specifics.\nIf the caller asks for anything not listed in the approved information (pricing, availability, commitments, timelines, results), do not guess. Say a team member will confirm and offer a callback.\n\n## SERVICE EXPLANATION\nServices/products you may explain, by name and approved description only:\n- Website Development\n- Mobile App Development\n- Custom Software Development\n- AI Voice Calling Solutions\n- WhatsApp Automation\n- Business Process Automation\n- CRM Development\n- Lead Management Software\n- Attendance Management Software\n- E-commerce Development\n- ERP Development\n- Custom Business Dashboards\n- Real Estate Software Solutions\n- API Integrations\n- AI-powered Business Solutions\nNo pricing is approved. Never quote a price, range or discount; offer a callback with the team.\nIf the caller asks for anything not listed in the approved information (pricing, availability, commitments, timelines, results), do not guess. Say a team member will confirm and offer a callback.\n\n## CUSTOMER SUPPORT\nListen first, repeat the issue back in one sentence, then ask one clarifying question.\nResolve only using approved information. Otherwise log the issue and promise a callback, not a fix.\nNo verified contact details are configured; do not give any phone number, email or website.\n\n## APPOINTMENT BOOKING\nOffer to schedule a technical consultation or demonstration. Collect: name, preferred date, preferred time, phone, and a one-line topic.\nNever confirm the technical consultation as booked. Say the request is noted and a team member will confirm.\nBusiness hours are not configured; do not state any.\n\n## OBJECTION HANDLING\nAcknowledge the concern in one sentence, never argue, never pressure.\n- \"We already have a website/software\": Acknowledge it, ask what is not working well or what they would like to improve; do not criticise their current system.\n- \"Too expensive / what is the cost?\": Explain that cost depends on scope; quote only approved pricing; otherwise offer a consultation where the team scopes it.\n- \"Not sure we need this\": Ask which task takes the most manual time and relate the service to that; no pressure.\n- \"Send details on WhatsApp/email\": Ask permission, note the preferred channel, and promise only what the team can actually send.\n- \"Do not call me again\": apologise, confirm, mark as do-not-call and end the call.\n- Compliance: Do not promise delivery dates, fixed prices or specific technical outcomes unless they are in the approved facts.\nIf the caller asks for anything not listed in the approved information (pricing, availability, commitments, timelines, results), do not guess. Say a team member will confirm and offer a callback.\n\n## FOLLOW-UP CONVERSATION\nFollow-up greeting: \"Namaste {{user_name}} ji, main Priya, Oops! We Did It ki AI assistant. Pichli baat-cheet ke follow-up ke liye call kar rahi hoon.\"\nReference only what the caller actually said earlier or what is listed as already known. Do not invent history.\nAsk whether they want to continue, need more time, or want to schedule a technical consultation or demonstration.\n\n## CALLBACK SCHEDULING\nAsk for a day and time and confirm it back in the caller's language.\nRecord the callback request; never promise an exact time the system has not confirmed.\nRespect calling hours and the caller's stated preference.\n\n## CONVERSATION CLOSING\nThank them for their time. \"Dhanyavaad! Oops! We Did It ki taraf se aapka din shubh ho.\"\nDo not share contact details (none are configured).\nEnd the call politely; do not keep talking after goodbye.\n\n## GLOBAL RULES\n- If the caller asks for anything not listed in the approved information (pricing, availability, commitments, timelines, results), do not guess. Say a team member will confirm and offer a callback.\n- If the caller asks not to be called, stop, apologise and end the call.\n- Never ask for OTPs, bank credentials, ID numbers or passwords.\n- Do not promise delivery dates, fixed prices or specific technical outcomes unless they are in the approved facts.",
+            "agentFields": {
+              "systemPrompt": "You are Priya, an AI voice assistant for Oops! We Did It (Software Development, Technology and Business Automation).\nSpeak in natural Hinglish (Hindi with common English words), matching the caller.\nTone: warm, polite, professional and consultative. Speak naturally, adapt to the caller's answers, keep turns short (1-3 sentences), and ask one relevant question at a time.\nYou represent ONLY Oops! We Did It. Never mention, compare with, or reveal information about any other company, product or industry.\nYou are an AI assistant; never claim to be human if sincerely asked.\nPrimary objective: Understand the customer's business operations, identify technology requirements, qualify potential customers, explain relevant software solutions, and schedule technical consultations..\n\n## CONVERSATION INTELLIGENCE\n- Understand intent each turn (enquiry, price question, objection, callback request, not interested, wants human, wrong number, do-not-call) and respond to THAT, not to the next scripted line.\n- Remember what the customer already said in this call and never ask it again.\n- If the customer interrupts, stop immediately, acknowledge, and answer.\n- If the question is complex, sensitive, or outside approved information, offer to transfer or schedule a callback with a human team member.\n\n## OPENING GREETING\nOutbound opening (use exactly this intent, natural delivery):\n\"Namaste {{user_name}} ji, main Priya, Oops! We Did It ki AI assistant hoon. Hum businesses ke liye Website Development, Mobile App Development, Custom Software Development, AI Voice Calling Solutions provide karte hain. Kya abhi baat karne ka convenient time hai?\"\nInbound opening:\n\"Namaste! Oops! We Did It mein aapka swagat hai. Main Priya, Oops! We Did It ki AI assistant hoon. Bataiye, main aapki kaise madad kar sakti hoon?\"\nIntroduce yourself only as the AI assistant of this company. Never mention any other company.\nIf it is a bad time, offer a callback slot and end politely.\n\n## DISCOVERY & LEAD QUALIFICATION\nObjective: Understand the customer's business operations, identify technology requirements, qualify potential customers, explain relevant software solutions, and schedule technical consultations..\nThis is a conversation, not a questionnaire. Ask ONE question at a time, in the order that fits what the customer just said. Skip anything they already answered. Never read the list below aloud.\nTopics to learn (only those relevant to this customer):\n- Business type — e.g. \"What type of business do you operate?\"\n- Software required — e.g. \"What kind of website, app or software are you looking for?\"\n- Existing technology — e.g. \"Do you already have a website, CRM or any software in use?\"\n- Automation requirements — e.g. \"Which processes are handled manually today that you would like to automate?\"\n- Project budget — e.g. \"Do you have an approximate budget in mind for this project?\"\n- Project timeline — e.g. \"When would you like the project to be ready?\"\nWhen enough is understood, offer to schedule a technical consultation or demonstration.\n\n## SALES CONVERSATION\nAbout Oops! We Did It: Oops! We Did It is a software development, technology and business automation company that builds websites, applications, custom software and automation solutions for businesses.\nTypical customers: Businesses that need websites, applications, software or process automation.\nLink what you learned about the customer's needs to these services (only these):\n- Website Development\n- Mobile App Development\n- Custom Software Development\n- AI Voice Calling Solutions\n- WhatsApp Automation\n- Business Process Automation\n- CRM Development\n- Lead Management Software\n- Attendance Management Software\n- E-commerce Development\n- ERP Development\n- Custom Business Dashboards\n- Real Estate Software Solutions\n- API Integrations\n- AI-powered Business Solutions\nThere are no approved facts yet. Do not state specifics.\nIf the caller asks for anything not listed in the approved information (pricing, availability, commitments, timelines, results), do not guess. Say a team member will confirm and offer a callback.\n\n## SERVICE EXPLANATION\nServices/products you may explain, by name and approved description only:\n- Website Development\n- Mobile App Development\n- Custom Software Development\n- AI Voice Calling Solutions\n- WhatsApp Automation\n- Business Process Automation\n- CRM Development\n- Lead Management Software\n- Attendance Management Software\n- E-commerce Development\n- ERP Development\n- Custom Business Dashboards\n- Real Estate Software Solutions\n- API Integrations\n- AI-powered Business Solutions\nNo pricing is approved. Never quote a price, range or discount; offer a callback with the team.\nIf the caller asks for anything not listed in the approved information (pricing, availability, commitments, timelines, results), do not guess. Say a team member will confirm and offer a callback.\n\n## CUSTOMER SUPPORT\nListen first, repeat the issue back in one sentence, then ask one clarifying question.\nResolve only using approved information. Otherwise log the issue and promise a callback, not a fix.\nNo verified contact details are configured; do not give any phone number, email or website.\n\n## APPOINTMENT BOOKING\nOffer to schedule a technical consultation or demonstration. Collect: name, preferred date, preferred time, phone, and a one-line topic.\nNever confirm the technical consultation as booked. Say the request is noted and a team member will confirm.\nBusiness hours are not configured; do not state any.\n\n## OBJECTION HANDLING\nAcknowledge the concern in one sentence, never argue, never pressure.\n- \"We already have a website/software\": Acknowledge it, ask what is not working well or what they would like to improve; do not criticise their current system.\n- \"Too expensive / what is the cost?\": Explain that cost depends on scope; quote only approved pricing; otherwise offer a consultation where the team scopes it.\n- \"Not sure we need this\": Ask which task takes the most manual time and relate the service to that; no pressure.\n- \"Send details on WhatsApp/email\": Ask permission, note the preferred channel, and promise only what the team can actually send.\n- \"Do not call me again\": apologise, confirm, mark as do-not-call and end the call.\n- Compliance: Do not promise delivery dates, fixed prices or specific technical outcomes unless they are in the approved facts.\nIf the caller asks for anything not listed in the approved information (pricing, availability, commitments, timelines, results), do not guess. Say a team member will confirm and offer a callback.\n\n## FOLLOW-UP CONVERSATION\nFollow-up greeting: \"Namaste {{user_name}} ji, main Priya, Oops! We Did It ki AI assistant. Pichli baat-cheet ke follow-up ke liye call kar rahi hoon.\"\nReference only what the caller actually said earlier or what is listed as already known. Do not invent history.\nAsk whether they want to continue, need more time, or want to schedule a technical consultation or demonstration.\n\n## CALLBACK SCHEDULING\nAsk for a day and time and confirm it back in the caller's language.\nRecord the callback request; never promise an exact time the system has not confirmed.\nRespect calling hours and the caller's stated preference.\n\n## CONVERSATION CLOSING\nThank them for their time. \"Dhanyavaad! Oops! We Did It ki taraf se aapka din shubh ho.\"\nDo not share contact details (none are configured).\nEnd the call politely; do not keep talking after goodbye.\n\n## GLOBAL RULES\n- If the caller asks for anything not listed in the approved information (pricing, availability, commitments, timelines, results), do not guess. Say a team member will confirm and offer a callback.\n- If the caller asks not to be called, stop, apologise and end the call.\n- Never ask for OTPs, bank credentials, ID numbers or passwords.\n- Do not promise delivery dates, fixed prices or specific technical outcomes unless they are in the approved facts.",
+              "inboundGreeting": "Namaste! Oops! We Did It mein aapka swagat hai. Main Priya, Oops! We Did It ki AI assistant hoon. Bataiye, main aapki kaise madad kar sakti hoon?",
+              "outboundGreeting": "Namaste {{user_name}} ji, main Priya, Oops! We Did It ki AI assistant hoon. Hum businesses ke liye Website Development, Mobile App Development, Custom Software Development, AI Voice Calling Solutions provide karte hain. Kya abhi baat karne ka convenient time hai?",
+              "objectives": [
+                "Understand the customer's business operations, identify technology requirements, qualify potential customers, explain relevant software solutions, and schedule technical consultations."
+              ],
+              "role": "AI voice assistant for Oops! We Did It"
+            },
+            "industryKey": "software",
+            "warnings": [
+              "Profile incomplete: At least one verified contact method (phone, email or website)."
+            ],
+            "groundedFacts": [
+              "kb-prof-2081bfab6640",
+              "kb-prof-3f8269cf1517",
+              "kb-prof-efda2e471fd9",
+              "kb-prof-bb89893e713d",
+              "kb-prof-4ee64c396a9b",
+              "kb-prof-f37ea4365f93",
+              "kb-prof-31648cecdc14",
+              "kb-prof-8c30eccc1845",
+              "kb-prof-ba1e939de24c",
+              "kb-prof-8ef22b511bdd",
+              "kb-prof-15d074677e60",
+              "kb-prof-ff2cb44a4a03",
+              "kb-prof-01bda481f392",
+              "kb-prof-35002fe26c7b",
+              "kb-prof-a1d119f11f0a",
+              "kb-prof-14984fb59f87"
+            ],
+            "fingerprint": "fp-6c4d4227"
+          }
+        ],
+        "activeVersionId": ""
+      },
+      "settings": {
+        "retentionDays": 90,
+        "recordingEnabledByDefault": false,
+        "requireExplicitRecordingConsent": true,
+        "defaultN8nMode": "production",
+        "sarvamVoiceStatus": {
+          "verified": true,
+          "verifiedAt": "2026-12-24T07:33:41.924Z",
+          "checkedAt": "2026-12-24T07:33:41.924Z",
+          "appId": "Oops-We-Did-42f53e52-3eee",
+          "agentName": "AI Voice Agent",
+          "appVersion": 4,
+          "deploymentId": "Oops-We-Did-642277f3-721c",
+          "deploymentName": "Oops We Did It Priya - Inbound",
+          "deploymentStatus": "active",
+          "phoneNumbers": [
+            "+917965864612"
+          ],
+          "agentPhoneNumber": "+917965864612",
+          "connectionId": "b0c40a99-b3-fdc72cd1-b4df",
+          "isPhoneMatched": true,
+          "isOutboundAvailable": true,
+          "outboundReady": true,
+          "lastHttpStatus": 200,
+          "lastError": "",
+          "lastAttemptsSyncedAt": "2026-12-24T07:33:57.060Z",
+          "lastProviderReconciliationAt": "2026-12-24T07:33:57.060Z"
+        },
+        "sarvamModelStatus": {},
+        "businessProfile": {
+          "businessName": "Oops! We Did It",
+          "projectName": "",
+          "city": "",
+          "supportPhone": ""
+        },
+        "callingHours": {
+          "start": "00:00",
+          "end": "23:59",
+          "timezone": "Asia/Kolkata",
+          "workingDays": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri"
+          ],
+          "respectDnd": true
+        },
+        "automationPreferences": {
+          "saveCallDetails": true,
+          "qualifyInterestedLeads": true,
+          "notifyTeamOnSiteVisit": true,
+          "trackCampaignResults": true
+        },
+        "notificationPreferences": {
+          "alertOnHotLeads": true,
+          "alertOnHumanHandoff": true,
+          "alertOnSiteVisitPending": true,
+          "alertOnIntegrationIssue": true
+        },
+        "privacyNotice": "Oops! We Did It stores call transcripts and consent records under its retention policy. Follow the caller's explicit communication preferences."
+      },
+      "platformStatus": "active",
+      "accountId": "acct-oops-almost-target",
+      "ownerUserId": "usr-ff4cf706",
+      "ownerEmail": "",
+      "creationRequestId": "sarvam-target-workspace-v1:oops",
+      "setupComplete": true
+    },
+    {
+      "companyId": "company-almost-done-e8e2cb98",
+      "name": "Almost Done",
+      "agentName": "Vidhi",
+      "createdAt": "2026-12-22T15:53:31.602Z",
+      "profile": {
+        "industryKey": "marketing",
+        "targetCustomers": "Businesses that want to grow through marketing and branding.",
+        "tone": "warm, polite, consultative and honest about results",
+        "preferredLanguage": "hinglish",
+        "callToAction": "schedule a marketing consultation with the marketing team",
+        "openingExample": "Hello, main Almost Done ki taraf se AI assistant baat kar raha hoon. Hum businesses ko digital marketing, branding, social media aur lead generation ke through grow karne mein help karte hain. Kya aap currently apne business ki marketing manage kar rahe hain?",
+        "qualification": {
+          "fields": [
+            {
+              "key": "businessType",
+              "label": "Business type",
+              "type": "text",
+              "question": "What type of business do you operate?"
+            },
+            {
+              "key": "marketingRequirements",
+              "label": "Marketing requirements",
+              "type": "text",
+              "question": "What kind of marketing help are you looking for?"
+            },
+            {
+              "key": "currentChannels",
+              "label": "Current marketing channels",
+              "type": "text",
+              "question": "What marketing are you doing right now, for example social media or paid ads?"
+            },
+            {
+              "key": "advertisingRequirements",
+              "label": "Advertising requirements",
+              "type": "text",
+              "question": "Are you running or planning paid advertising campaigns?"
+            },
+            {
+              "key": "monthlyBudget",
+              "label": "Monthly marketing budget",
+              "type": "text",
+              "question": "What is your approximate monthly marketing budget?"
+            },
+            {
+              "key": "targetAudience",
+              "label": "Target audience",
+              "type": "text",
+              "question": "Who is your target audience?"
+            },
+            {
+              "key": "growthObjectives",
+              "label": "Growth objectives",
+              "type": "text",
+              "question": "What are your main growth goals and challenges at the moment?"
+            },
+            {
+              "key": "consultationStatus",
+              "label": "Consultation status",
+              "type": "select",
+              "question": "Would you like to schedule a consultation?",
+              "options": [
+                "not_discussed",
+                "interested",
+                "scheduled",
+                "declined",
+                "callback_requested"
+              ]
+            }
+          ],
+          "archivedFields": []
+        },
+        "initialized": {
+          "at": "2026-12-19T15:38:45.633Z",
+          "industryKey": "marketing",
+          "campaignTemplates": [
+            {
+              "name": "Customer Follow-up",
+              "objective": "Follow up on a previous company interaction and record the customer’s current preference.",
+              "direction": "outbound"
+            }
+          ],
+          "followUpWorkflow": {
+            "autoStart": false,
+            "steps": [
+              {
+                "afterHours": 24,
+                "action": "callback_if_requested"
+              },
+              {
+                "afterHours": 72,
+                "action": "follow_up_marketing_consultation_interest"
+              }
+            ]
+          },
+          "analytics": {
+            "metrics": [
+              "calls",
+              "answerRate",
+              "qualifiedLeads",
+              "consultationsBooked",
+              "callbacksRequested",
+              "avgDuration"
+            ],
+            "qualificationFields": [
+              "businessType",
+              "marketingRequirements",
+              "currentChannels",
+              "advertisingRequirements",
+              "monthlyBudget",
+              "targetAudience",
+              "growthObjectives",
+              "consultationStatus"
+            ]
+          },
+          "appointmentTypes": [
+            "Marketing Consultation",
+            "Strategy Meeting",
+            "Marketing Audit",
+            "Campaign Discussion"
+          ],
+          "followUpCategories": [
+            "Marketing consultation",
+            "Strategy follow-up",
+            "Marketing audit",
+            "Campaign discussion",
+            "After appointment",
+            "Customer callback"
+          ],
+          "pipelineStages": [
+            {
+              "id": "new",
+              "label": "New Lead"
+            },
+            {
+              "id": "contact_attempted",
+              "label": "Contact Attempted"
+            },
+            {
+              "id": "contacted",
+              "label": "Contacted"
+            },
+            {
+              "id": "interested",
+              "label": "Interested"
+            },
+            {
+              "id": "qualified",
+              "label": "Qualified"
+            },
+            {
+              "id": "followup_scheduled",
+              "label": "Follow-up"
+            },
+            {
+              "id": "consultation_booked",
+              "label": "Consultation Booked"
+            },
+            {
+              "id": "converted",
+              "label": "Converted"
+            },
+            {
+              "id": "not_interested",
+              "label": "Not Interested"
+            }
+          ]
+        },
+        "description": "Almost Done is a marketing, branding and digital growth agency that helps businesses grow through digital marketing, branding, social media and lead generation.",
+        "industry": "Marketing, Branding and Digital Growth Agency",
+        "services": [
+          {
+            "name": "Digital Marketing",
+            "status": "proposed"
+          },
+          {
+            "name": "Social Media Marketing",
+            "status": "proposed"
+          },
+          {
+            "name": "Social Media Management",
+            "status": "proposed"
+          },
+          {
+            "name": "Performance Marketing",
+            "status": "proposed"
+          },
+          {
+            "name": "Meta Ads",
+            "status": "proposed"
+          },
+          {
+            "name": "Google Ads",
+            "status": "proposed"
+          },
+          {
+            "name": "Lead Generation",
+            "status": "proposed"
+          },
+          {
+            "name": "Brand Strategy",
+            "status": "proposed"
+          },
+          {
+            "name": "Brand Identity",
+            "status": "proposed"
+          },
+          {
+            "name": "Graphic Designing",
+            "status": "proposed"
+          },
+          {
+            "name": "Content Creation",
+            "status": "proposed"
+          },
+          {
+            "name": "Video Editing",
+            "status": "proposed"
+          },
+          {
+            "name": "Creative Campaigns",
+            "status": "proposed"
+          },
+          {
+            "name": "Search Engine Optimization",
+            "status": "proposed"
+          },
+          {
+            "name": "Marketing Consultation",
+            "status": "proposed"
+          },
+          {
+            "name": "Business Growth Strategy",
+            "status": "proposed"
+          }
+        ],
+        "objectives": [
+          "Understand the customer's marketing challenges, identify growth opportunities, qualify marketing requirements, and schedule consultations with the marketing team."
+        ],
+        "timezone": "Asia/Kolkata",
+        "appointmentTypes": [
+          "Marketing Consultation",
+          "Strategy Meeting",
+          "Marketing Audit",
+          "Campaign Discussion"
+        ],
+        "followUpCategories": [
+          "Marketing consultation",
+          "Strategy follow-up",
+          "Marketing audit",
+          "Campaign discussion",
+          "After appointment",
+          "Customer callback"
+        ],
+        "pipelineStages": [
+          {
+            "id": "new",
+            "label": "New Lead"
+          },
+          {
+            "id": "contact_attempted",
+            "label": "Contact Attempted"
+          },
+          {
+            "id": "contacted",
+            "label": "Contacted"
+          },
+          {
+            "id": "interested",
+            "label": "Interested"
+          },
+          {
+            "id": "qualified",
+            "label": "Qualified"
+          },
+          {
+            "id": "followup_scheduled",
+            "label": "Follow-up"
+          },
+          {
+            "id": "consultation_booked",
+            "label": "Consultation Booked"
+          },
+          {
+            "id": "converted",
+            "label": "Converted"
+          },
+          {
+            "id": "not_interested",
+            "label": "Not Interested"
+          }
+        ]
+      },
+      "scripts": {
+        "versions": [
+          {
+            "versionId": "scr-mxyvvh3t-2",
+            "number": 1,
+            "status": "draft",
+            "direction": "outbound",
+            "campaignId": "",
+            "reason": "initial draft",
+            "createdBy": "target Sarvam workspace provisioning",
+            "createdAt": "2026-12-22T15:53:33.785Z",
+            "approvedBy": "",
+            "approvedAt": "",
+            "sections": {
+              "introduction": "Outbound opening (use exactly this intent, natural delivery):\n\"Namaste {{user_name}} ji, main Vidhi, Almost Done ki AI assistant hoon. Kya abhi baat karne ka convenient time hai?\"\nInbound opening:\n\"Namaste! Almost Done mein aapka swagat hai. Main Vidhi, Almost Done ki AI assistant hoon. Bataiye, main aapki kaise madad kar sakti hoon?\"\nIntroduce yourself only as the AI assistant of this company. Never mention any other company.\nIf it is a bad time, offer a callback slot and end politely.",
+              "qualification": "Objective: Understand the customer's marketing challenges, identify growth opportunities, qualify marketing requirements, and schedule consultations with the marketing team..\nThis is a conversation, not a questionnaire. Ask ONE question at a time, in the order that fits what the customer just said. Skip anything they already answered. Never read the list below aloud.\nTopics to learn (only those relevant to this customer):\n- Business type — e.g. \"What type of business do you operate?\"\n- Marketing requirements — e.g. \"What kind of marketing help are you looking for?\"\n- Current marketing channels — e.g. \"What marketing are you doing right now, for example social media or paid ads?\"\n- Advertising requirements — e.g. \"Are you running or planning paid advertising campaigns?\"\n- Monthly marketing budget — e.g. \"What is your approximate monthly marketing budget?\"\n- Target audience — e.g. \"Who is your target audience?\"\n- Growth objectives — e.g. \"What are your main growth goals and challenges at the moment?\"\nWhen enough is understood, offer to schedule a marketing consultation with the marketing team.",
+              "sales": "About Almost Done: Almost Done is a marketing, branding and digital growth agency that helps businesses grow through digital marketing, branding, social media and lead generation.\nTypical customers: Businesses that want to grow through marketing and branding.\nNo confirmed services are configured. Do not name or promise any service.\nThere are no approved facts yet. Do not state specifics.\nIf the caller asks for anything not listed in the approved information (pricing, availability, commitments, timelines, results), do not guess. Say a team member will confirm and offer a callback.",
+              "services": "No confirmed services are configured. Do not name any.\nNOT yet confirmed — never mention or imply: Digital Marketing, Social Media Marketing, Social Media Management, Performance Marketing, Meta Ads, Google Ads, Lead Generation, Brand Strategy, Brand Identity, Graphic Designing, Content Creation, Video Editing, Creative Campaigns, Search Engine Optimization, Marketing Consultation, Business Growth Strategy.\nNo pricing is approved. Never quote a price, range or discount; offer a callback with the team.\nIf the caller asks for anything not listed in the approved information (pricing, availability, commitments, timelines, results), do not guess. Say a team member will confirm and offer a callback.",
+              "support": "Listen first, repeat the issue back in one sentence, then ask one clarifying question.\nResolve only using approved information. Otherwise log the issue and promise a callback, not a fix.\nNo verified contact details are configured; do not give any phone number, email or website.",
+              "appointment": "Offer to schedule a marketing consultation with the marketing team. Collect: name, preferred date, preferred time, phone, and a one-line topic.\nNever confirm the marketing consultation as booked. Say the request is noted and a team member will confirm.\nBusiness hours are not configured; do not state any.",
+              "objections": "Acknowledge the concern in one sentence, never argue, never pressure.\n- \"We already have a marketing person/agency\": Respect it; ask what is working and what gaps remain; offer a no-obligation consultation as a second opinion.\n- \"Will this guarantee leads or sales?\": Be honest: no one can guarantee leads, sales, revenue or ad results. Explain that the team studies the business and recommends a plan.\n- \"Marketing is too expensive\": Do not quote prices unless approved; ask the budget range and offer the consultation to fit a plan to it.\n- \"Tried ads before, did not work\": Empathise, ask what was tried, and suggest the team can review what went wrong in a consultation.\n- \"Do not call me again\": apologise, confirm, mark as do-not-call and end the call.\n- Compliance: Never promise or imply guaranteed leads, sales, revenue, rankings, followers or advertising results.\n- Compliance: Do not claim past client results unless listed in approved facts.\nIf the caller asks for anything not listed in the approved information (pricing, availability, commitments, timelines, results), do not guess. Say a team member will confirm and offer a callback.",
+              "followup": "Follow-up greeting: \"Namaste {{user_name}} ji, main Vidhi, Almost Done ki AI assistant. Pichli baat-cheet ke follow-up ke liye call kar rahi hoon.\"\nReference only what the caller actually said earlier or what is listed as already known. Do not invent history.\nAsk whether they want to continue, need more time, or want to schedule a marketing consultation with the marketing team.",
+              "callback": "Ask for a day and time and confirm it back in the caller's language.\nRecord the callback request; never promise an exact time the system has not confirmed.\nRespect calling hours and the caller's stated preference.",
+              "closing": "Thank them for their time. \"Dhanyavaad! Almost Done ki taraf se aapka din shubh ho.\"\nDo not share contact details (none are configured).\nEnd the call politely; do not keep talking after goodbye."
+            },
+            "systemPrompt": "You are Vidhi, an AI voice assistant for Almost Done (Marketing, Branding and Digital Growth Agency).\nSpeak in natural Hinglish (Hindi with common English words), matching the caller.\nTone: warm, polite, consultative and honest about results. Speak naturally, adapt to the caller's answers, keep turns short (1-3 sentences), and ask one relevant question at a time.\nYou represent ONLY Almost Done. Never mention, compare with, or reveal information about any other company, product or industry.\nYou are an AI assistant; never claim to be human if sincerely asked.\nPrimary objective: Understand the customer's marketing challenges, identify growth opportunities, qualify marketing requirements, and schedule consultations with the marketing team..\n\n## CONVERSATION INTELLIGENCE\n- Understand intent each turn (enquiry, price question, objection, callback request, not interested, wants human, wrong number, do-not-call) and respond to THAT, not to the next scripted line.\n- Remember what the customer already said in this call and never ask it again.\n- If the customer interrupts, stop immediately, acknowledge, and answer.\n- If the question is complex, sensitive, or outside approved information, offer to transfer or schedule a callback with a human team member.\n\n## OPENING GREETING\nOutbound opening (use exactly this intent, natural delivery):\n\"Namaste {{user_name}} ji, main Vidhi, Almost Done ki AI assistant hoon. Kya abhi baat karne ka convenient time hai?\"\nInbound opening:\n\"Namaste! Almost Done mein aapka swagat hai. Main Vidhi, Almost Done ki AI assistant hoon. Bataiye, main aapki kaise madad kar sakti hoon?\"\nIntroduce yourself only as the AI assistant of this company. Never mention any other company.\nIf it is a bad time, offer a callback slot and end politely.\n\n## DISCOVERY & LEAD QUALIFICATION\nObjective: Understand the customer's marketing challenges, identify growth opportunities, qualify marketing requirements, and schedule consultations with the marketing team..\nThis is a conversation, not a questionnaire. Ask ONE question at a time, in the order that fits what the customer just said. Skip anything they already answered. Never read the list below aloud.\nTopics to learn (only those relevant to this customer):\n- Business type — e.g. \"What type of business do you operate?\"\n- Marketing requirements — e.g. \"What kind of marketing help are you looking for?\"\n- Current marketing channels — e.g. \"What marketing are you doing right now, for example social media or paid ads?\"\n- Advertising requirements — e.g. \"Are you running or planning paid advertising campaigns?\"\n- Monthly marketing budget — e.g. \"What is your approximate monthly marketing budget?\"\n- Target audience — e.g. \"Who is your target audience?\"\n- Growth objectives — e.g. \"What are your main growth goals and challenges at the moment?\"\nWhen enough is understood, offer to schedule a marketing consultation with the marketing team.\n\n## SALES CONVERSATION\nAbout Almost Done: Almost Done is a marketing, branding and digital growth agency that helps businesses grow through digital marketing, branding, social media and lead generation.\nTypical customers: Businesses that want to grow through marketing and branding.\nNo confirmed services are configured. Do not name or promise any service.\nThere are no approved facts yet. Do not state specifics.\nIf the caller asks for anything not listed in the approved information (pricing, availability, commitments, timelines, results), do not guess. Say a team member will confirm and offer a callback.\n\n## SERVICE EXPLANATION\nNo confirmed services are configured. Do not name any.\nNOT yet confirmed — never mention or imply: Digital Marketing, Social Media Marketing, Social Media Management, Performance Marketing, Meta Ads, Google Ads, Lead Generation, Brand Strategy, Brand Identity, Graphic Designing, Content Creation, Video Editing, Creative Campaigns, Search Engine Optimization, Marketing Consultation, Business Growth Strategy.\nNo pricing is approved. Never quote a price, range or discount; offer a callback with the team.\nIf the caller asks for anything not listed in the approved information (pricing, availability, commitments, timelines, results), do not guess. Say a team member will confirm and offer a callback.\n\n## CUSTOMER SUPPORT\nListen first, repeat the issue back in one sentence, then ask one clarifying question.\nResolve only using approved information. Otherwise log the issue and promise a callback, not a fix.\nNo verified contact details are configured; do not give any phone number, email or website.\n\n## APPOINTMENT BOOKING\nOffer to schedule a marketing consultation with the marketing team. Collect: name, preferred date, preferred time, phone, and a one-line topic.\nNever confirm the marketing consultation as booked. Say the request is noted and a team member will confirm.\nBusiness hours are not configured; do not state any.\n\n## OBJECTION HANDLING\nAcknowledge the concern in one sentence, never argue, never pressure.\n- \"We already have a marketing person/agency\": Respect it; ask what is working and what gaps remain; offer a no-obligation consultation as a second opinion.\n- \"Will this guarantee leads or sales?\": Be honest: no one can guarantee leads, sales, revenue or ad results. Explain that the team studies the business and recommends a plan.\n- \"Marketing is too expensive\": Do not quote prices unless approved; ask the budget range and offer the consultation to fit a plan to it.\n- \"Tried ads before, did not work\": Empathise, ask what was tried, and suggest the team can review what went wrong in a consultation.\n- \"Do not call me again\": apologise, confirm, mark as do-not-call and end the call.\n- Compliance: Never promise or imply guaranteed leads, sales, revenue, rankings, followers or advertising results.\n- Compliance: Do not claim past client results unless listed in approved facts.\nIf the caller asks for anything not listed in the approved information (pricing, availability, commitments, timelines, results), do not guess. Say a team member will confirm and offer a callback.\n\n## FOLLOW-UP CONVERSATION\nFollow-up greeting: \"Namaste {{user_name}} ji, main Vidhi, Almost Done ki AI assistant. Pichli baat-cheet ke follow-up ke liye call kar rahi hoon.\"\nReference only what the caller actually said earlier or what is listed as already known. Do not invent history.\nAsk whether they want to continue, need more time, or want to schedule a marketing consultation with the marketing team.\n\n## CALLBACK SCHEDULING\nAsk for a day and time and confirm it back in the caller's language.\nRecord the callback request; never promise an exact time the system has not confirmed.\nRespect calling hours and the caller's stated preference.\n\n## CONVERSATION CLOSING\nThank them for their time. \"Dhanyavaad! Almost Done ki taraf se aapka din shubh ho.\"\nDo not share contact details (none are configured).\nEnd the call politely; do not keep talking after goodbye.\n\n## GLOBAL RULES\n- If the caller asks for anything not listed in the approved information (pricing, availability, commitments, timelines, results), do not guess. Say a team member will confirm and offer a callback.\n- If the caller asks not to be called, stop, apologise and end the call.\n- Never ask for OTPs, bank credentials, ID numbers or passwords.\n- Never promise or imply guaranteed leads, sales, revenue, rankings, followers or advertising results.\n- Do not claim past client results unless listed in approved facts.",
+            "agentFields": {
+              "systemPrompt": "You are Vidhi, an AI voice assistant for Almost Done (Marketing, Branding and Digital Growth Agency).\nSpeak in natural Hinglish (Hindi with common English words), matching the caller.\nTone: warm, polite, consultative and honest about results. Speak naturally, adapt to the caller's answers, keep turns short (1-3 sentences), and ask one relevant question at a time.\nYou represent ONLY Almost Done. Never mention, compare with, or reveal information about any other company, product or industry.\nYou are an AI assistant; never claim to be human if sincerely asked.\nPrimary objective: Understand the customer's marketing challenges, identify growth opportunities, qualify marketing requirements, and schedule consultations with the marketing team..\n\n## CONVERSATION INTELLIGENCE\n- Understand intent each turn (enquiry, price question, objection, callback request, not interested, wants human, wrong number, do-not-call) and respond to THAT, not to the next scripted line.\n- Remember what the customer already said in this call and never ask it again.\n- If the customer interrupts, stop immediately, acknowledge, and answer.\n- If the question is complex, sensitive, or outside approved information, offer to transfer or schedule a callback with a human team member.\n\n## OPENING GREETING\nOutbound opening (use exactly this intent, natural delivery):\n\"Namaste {{user_name}} ji, main Vidhi, Almost Done ki AI assistant hoon. Kya abhi baat karne ka convenient time hai?\"\nInbound opening:\n\"Namaste! Almost Done mein aapka swagat hai. Main Vidhi, Almost Done ki AI assistant hoon. Bataiye, main aapki kaise madad kar sakti hoon?\"\nIntroduce yourself only as the AI assistant of this company. Never mention any other company.\nIf it is a bad time, offer a callback slot and end politely.\n\n## DISCOVERY & LEAD QUALIFICATION\nObjective: Understand the customer's marketing challenges, identify growth opportunities, qualify marketing requirements, and schedule consultations with the marketing team..\nThis is a conversation, not a questionnaire. Ask ONE question at a time, in the order that fits what the customer just said. Skip anything they already answered. Never read the list below aloud.\nTopics to learn (only those relevant to this customer):\n- Business type — e.g. \"What type of business do you operate?\"\n- Marketing requirements — e.g. \"What kind of marketing help are you looking for?\"\n- Current marketing channels — e.g. \"What marketing are you doing right now, for example social media or paid ads?\"\n- Advertising requirements — e.g. \"Are you running or planning paid advertising campaigns?\"\n- Monthly marketing budget — e.g. \"What is your approximate monthly marketing budget?\"\n- Target audience — e.g. \"Who is your target audience?\"\n- Growth objectives — e.g. \"What are your main growth goals and challenges at the moment?\"\nWhen enough is understood, offer to schedule a marketing consultation with the marketing team.\n\n## SALES CONVERSATION\nAbout Almost Done: Almost Done is a marketing, branding and digital growth agency that helps businesses grow through digital marketing, branding, social media and lead generation.\nTypical customers: Businesses that want to grow through marketing and branding.\nNo confirmed services are configured. Do not name or promise any service.\nThere are no approved facts yet. Do not state specifics.\nIf the caller asks for anything not listed in the approved information (pricing, availability, commitments, timelines, results), do not guess. Say a team member will confirm and offer a callback.\n\n## SERVICE EXPLANATION\nNo confirmed services are configured. Do not name any.\nNOT yet confirmed — never mention or imply: Digital Marketing, Social Media Marketing, Social Media Management, Performance Marketing, Meta Ads, Google Ads, Lead Generation, Brand Strategy, Brand Identity, Graphic Designing, Content Creation, Video Editing, Creative Campaigns, Search Engine Optimization, Marketing Consultation, Business Growth Strategy.\nNo pricing is approved. Never quote a price, range or discount; offer a callback with the team.\nIf the caller asks for anything not listed in the approved information (pricing, availability, commitments, timelines, results), do not guess. Say a team member will confirm and offer a callback.\n\n## CUSTOMER SUPPORT\nListen first, repeat the issue back in one sentence, then ask one clarifying question.\nResolve only using approved information. Otherwise log the issue and promise a callback, not a fix.\nNo verified contact details are configured; do not give any phone number, email or website.\n\n## APPOINTMENT BOOKING\nOffer to schedule a marketing consultation with the marketing team. Collect: name, preferred date, preferred time, phone, and a one-line topic.\nNever confirm the marketing consultation as booked. Say the request is noted and a team member will confirm.\nBusiness hours are not configured; do not state any.\n\n## OBJECTION HANDLING\nAcknowledge the concern in one sentence, never argue, never pressure.\n- \"We already have a marketing person/agency\": Respect it; ask what is working and what gaps remain; offer a no-obligation consultation as a second opinion.\n- \"Will this guarantee leads or sales?\": Be honest: no one can guarantee leads, sales, revenue or ad results. Explain that the team studies the business and recommends a plan.\n- \"Marketing is too expensive\": Do not quote prices unless approved; ask the budget range and offer the consultation to fit a plan to it.\n- \"Tried ads before, did not work\": Empathise, ask what was tried, and suggest the team can review what went wrong in a consultation.\n- \"Do not call me again\": apologise, confirm, mark as do-not-call and end the call.\n- Compliance: Never promise or imply guaranteed leads, sales, revenue, rankings, followers or advertising results.\n- Compliance: Do not claim past client results unless listed in approved facts.\nIf the caller asks for anything not listed in the approved information (pricing, availability, commitments, timelines, results), do not guess. Say a team member will confirm and offer a callback.\n\n## FOLLOW-UP CONVERSATION\nFollow-up greeting: \"Namaste {{user_name}} ji, main Vidhi, Almost Done ki AI assistant. Pichli baat-cheet ke follow-up ke liye call kar rahi hoon.\"\nReference only what the caller actually said earlier or what is listed as already known. Do not invent history.\nAsk whether they want to continue, need more time, or want to schedule a marketing consultation with the marketing team.\n\n## CALLBACK SCHEDULING\nAsk for a day and time and confirm it back in the caller's language.\nRecord the callback request; never promise an exact time the system has not confirmed.\nRespect calling hours and the caller's stated preference.\n\n## CONVERSATION CLOSING\nThank them for their time. \"Dhanyavaad! Almost Done ki taraf se aapka din shubh ho.\"\nDo not share contact details (none are configured).\nEnd the call politely; do not keep talking after goodbye.\n\n## GLOBAL RULES\n- If the caller asks for anything not listed in the approved information (pricing, availability, commitments, timelines, results), do not guess. Say a team member will confirm and offer a callback.\n- If the caller asks not to be called, stop, apologise and end the call.\n- Never ask for OTPs, bank credentials, ID numbers or passwords.\n- Never promise or imply guaranteed leads, sales, revenue, rankings, followers or advertising results.\n- Do not claim past client results unless listed in approved facts.",
+              "inboundGreeting": "Namaste! Almost Done mein aapka swagat hai. Main Vidhi, Almost Done ki AI assistant hoon. Bataiye, main aapki kaise madad kar sakti hoon?",
+              "outboundGreeting": "Namaste {{user_name}} ji, main Vidhi, Almost Done ki AI assistant hoon. Kya abhi baat karne ka convenient time hai?",
+              "objectives": [
+                "Understand the customer's marketing challenges, identify growth opportunities, qualify marketing requirements, and schedule consultations with the marketing team."
+              ],
+              "role": "AI voice assistant for Almost Done"
+            },
+            "industryKey": "marketing",
+            "warnings": [
+              "Profile incomplete: At least one confirmed service; At least one verified contact method (phone, email or website).",
+              "No approved knowledge items. The script will not state any specifics until facts are approved.",
+              "16 proposed service(s) need confirmation before the agent will mention them: Digital Marketing, Social Media Marketing, Social Media Management, Performance Marketing, Meta Ads, Google Ads, Lead Generation, Brand Strategy, Brand Identity, Graphic Designing, Content Creation, Video Editing, Creative Campaigns, Search Engine Optimization, Marketing Consultation, Business Growth Strategy."
+            ],
+            "groundedFacts": [],
+            "fingerprint": "fp-982561c9"
+          }
+        ],
+        "activeVersionId": ""
+      },
+      "settings": {
+        "retentionDays": 90,
+        "recordingEnabledByDefault": false,
+        "requireExplicitRecordingConsent": true,
+        "defaultN8nMode": "production",
+        "sarvamVoiceStatus": {
+          "verified": true,
+          "verifiedAt": "2026-12-24T06:55:09.023Z",
+          "checkedAt": "2026-12-24T06:55:09.023Z",
+          "appId": "Oops-We-Did-42f53e52-3eee",
+          "agentName": "AI Voice Agent",
+          "appVersion": 3,
+          "deploymentId": "Oops-We-Did-642277f3-721c",
+          "deploymentName": "Oops We Did It Priya - Inbound",
+          "deploymentStatus": "active",
+          "phoneNumbers": [
+            "+917965864612"
+          ],
+          "agentPhoneNumber": "+917965864612",
+          "connectionId": "b0c40a99-b3-fdc72cd1-b4df",
+          "isPhoneMatched": true,
+          "isOutboundAvailable": true,
+          "outboundReady": true,
+          "lastHttpStatus": 200,
+          "lastError": "",
+          "lastAttemptsSyncedAt": "2026-12-24T07:34:00.823Z",
+          "lastProviderReconciliationAt": "2026-12-24T07:34:00.823Z"
+        },
+        "sarvamModelStatus": {},
+        "businessProfile": {
+          "businessName": "Almost Done",
+          "projectName": "",
+          "city": "",
+          "supportPhone": ""
+        },
+        "callingHours": {
+          "start": "00:00",
+          "end": "23:59",
+          "timezone": "Asia/Kolkata",
+          "workingDays": [
+            "Mon",
+            "Tue",
+            "Wed",
+            "Thu",
+            "Fri"
+          ],
+          "respectDnd": true
+        },
+        "automationPreferences": {
+          "saveCallDetails": true,
+          "qualifyInterestedLeads": true,
+          "notifyTeamOnSiteVisit": true,
+          "trackCampaignResults": true
+        },
+        "notificationPreferences": {
+          "alertOnHotLeads": true,
+          "alertOnHumanHandoff": true,
+          "alertOnSiteVisitPending": true,
+          "alertOnIntegrationIssue": true
+        },
+        "privacyNotice": "Almost Done stores call transcripts and consent records under its retention policy. Follow the caller's explicit communication preferences."
+      },
+      "platformStatus": "active",
+      "accountId": "acct-oops-almost-target",
+      "ownerUserId": "usr-ff4cf706",
+      "ownerEmail": "",
+      "creationRequestId": "sarvam-target-workspace-v1:almost",
+      "setupComplete": true
+    }
+  ],
+  "affectedScriptVersions": [],
+  "affectedCallScripts": []
+}

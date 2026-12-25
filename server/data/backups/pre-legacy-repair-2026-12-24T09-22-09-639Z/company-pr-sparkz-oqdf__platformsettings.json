@@ -1,0 +1,82 @@
+[
+  {
+    "_id": "6b0946ddb2112f2cc5039336",
+    "key": "default",
+    "retentionDays": 90,
+    "recordingEnabledByDefault": false,
+    "requireExplicitRecordingConsent": true,
+    "defaultN8nMode": "production",
+    "businessProfile": {
+      "businessName": "M2W Realty",
+      "projectName": "Bambora Farms",
+      "city": "Udaipur / Rajasthan",
+      "supportPhone": "+917965860856"
+    },
+    "callingHours": {
+      "start": "00:00",
+      "end": "23:59",
+      "timezone": "Asia/Kolkata",
+      "workingDays": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "respectDnd": true
+    },
+    "automationPreferences": {
+      "saveCallDetails": true,
+      "qualifyInterestedLeads": true,
+      "notifyTeamOnSiteVisit": true,
+      "trackCampaignResults": true
+    },
+    "notificationPreferences": {
+      "alertOnHotLeads": true,
+      "alertOnHumanHandoff": true,
+      "alertOnSiteVisitPending": true,
+      "alertOnIntegrationIssue": true
+    },
+    "telephonyConfig": {
+      "provider": "sarvam_samvaad",
+      "callerId": "+917965860856",
+      "inboundRoutingMode": "sarvam_vobiz_managed",
+      "ivrProviderNote": "Single active Sarvam-rented Vobiz number (+917965860856) used exclusively for inbound and outbound calls."
+    },
+    "sarvamVoiceStatus": {
+      "verified": false,
+      "verifiedAt": "",
+      "appId": "M2w-real-es-1ca006c2-df81",
+      "deploymentId": "M2W-Realty--9492d89e-2e05",
+      "appVersion": 2,
+      "connectionId": "a7971842-48-58f2c77f-db32",
+      "agentPhoneNumber": "+917965860856",
+      "deploymentStatus": "unverified",
+      "lastError": "Live Sarvam Voice Agents deployment verification has not succeeded yet."
+    },
+    "sarvamMcpAuth": {
+      "status": "not_connected",
+      "authMethod": "none",
+      "mcpUrl": "https://mcp.sarvam.ai/voice-agents",
+      "accessToken": "",
+      "refreshToken": "",
+      "tokenType": "Bearer",
+      "clientId": "",
+      "redirectUri": "",
+      "obtainedAt": "",
+      "expiresAt": "",
+      "lastVerifiedAt": "",
+      "lastError": "",
+      "verifiedWorkspace": null
+    },
+    "liveCompanyId": "",
+    "sarvamScriptOwnerCompanyId": "",
+    "privacyNotice": "M2W Realty stores call transcripts and lead consent flags subject to retention policy. Never treat WhatsApp detail requests as marketing consent without explicit approval.",
+    "updatedAt": "2026-11-27T09:01:17.288Z",
+    "companies": [],
+    "createdAt": "2026-11-27T09:01:17.288Z",
+    "__v": 0
+  }
+]

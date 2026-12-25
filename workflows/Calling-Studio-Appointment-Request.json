@@ -1,0 +1,83 @@
+{
+  "name": "Calling Studio | Appointment Request Verification",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "calling-studio-appointment-request",
+        "responseMode": "responseNode",
+        "options": {},
+        "authentication": "none"
+      },
+      "id": "wf-c-webhook-01",
+      "name": "Appointment Request Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        -600,
+        200
+      ],
+      "webhookId": "calling-studio-appointment-request"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "const raw = $input.first().json;\nconst headers = raw.headers && typeof raw.headers === 'object' ? raw.headers : {};\nconst payload = raw.body && typeof raw.body === 'object' ? raw.body : raw;\nif (!payload || typeof payload !== 'object' || Array.isArray(payload)) {\n  throw new Error('Invalid appointment webhook payload: expected JSON object');\n}\n// Existing HMAC header names remain supported for remote workflow compatibility.\nconst signatureHeader = String(headers['x-m2w-signature'] || headers['X-M2W-Signature'] || '');\nconst eventHeader = String(headers['x-m2w-event'] || headers['X-M2W-Event'] || payload.event_type || 'appointment.requested');\nconst companyName = String(payload.business || payload.company_name || 'Company').slice(0, 120);\nconst leadName = String(payload.leadName || payload.customer_name || 'Prospect').slice(0, 120);\nconst requestedTime = String(payload.requestedTime || payload.preferred_appointment_time || payload.preferred_visit_time || 'To be coordinated').slice(0, 200);\nreturn [{\n  json: {\n    ok: true,\n    workflow: 'appointment_request_verification',\n    event_type: eventHeader,\n    authenticatedSignaturePresent: signatureHeader.startsWith('sha256='),\n    company_id: String(payload.company_id || payload.companyId || '').slice(0, 120),\n    company: companyName,\n    call_id: String(payload.call_id || payload.callId || 'call-' + Date.now()).slice(0, 120),\n    appointment_type: String(payload.appointment_type || payload.appointmentType || 'consultation').slice(0, 120),\n    leadName,\n    requestedTime,\n    appointment_confirmed: false,\n    verificationStatus: 'pending_human_confirmation',\n    coordinatorAlertMessage: 'New appointment request for ' + companyName + ' from ' + leadName + ' (' + requestedTime + '). Verify availability and confirm the slot with the customer.',\n    processedAt: new Date().toISOString()\n  }\n}];"
+      },
+      "id": "wf-c-code-02",
+      "name": "Enforce Manual Appointment Confirmation",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -320,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "firstIncomingItem",
+        "options": {
+          "responseCode": 200
+        }
+      },
+      "id": "wf-c-respond-03",
+      "name": "Return Appointment Status",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        -40,
+        200
+      ]
+    }
+  ],
+  "connections": {
+    "Appointment Request Webhook": {
+      "main": [
+        [
+          {
+            "node": "Enforce Manual Appointment Confirmation",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Enforce Manual Appointment Confirmation": {
+      "main": [
+        [
+          {
+            "node": "Return Appointment Status",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false,
+  "pinData": {},
+  "tags": []
+}

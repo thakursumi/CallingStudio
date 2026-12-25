@@ -1,0 +1,34 @@
+[
+  {
+    "_id": "6b2acd38fd5ecb83b565e6c3",
+    "transcriptId": "tr-9e8b16a6",
+    "callId": "out-241fc869-f",
+    "interactionId": "20261223/30144248-00:49:05-aw11b3dd",
+    "customerId": "cust-cf499042",
+    "source": "sarvam_attempts_sync",
+    "language": "hi-IN",
+    "turns": [
+      {
+        "role": "assistant",
+        "speaker": "assistant",
+        "text": "Namaste ji, main Priya, Oops! We Did It se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+        "en_text": "",
+        "indic_text": "",
+        "timestamp": "2026-12-22T19:19:05.000Z"
+      }
+    ],
+    "fullText": "AI Agent: Namaste ji, main Priya, Oops! We Did It se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+    "rawPayload": [
+      {
+        "turn_id": 1,
+        "role": "assistant",
+        "content": "Namaste ji, main Priya, Oops! We Did It se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+        "language_name": "Hindi"
+      }
+    ],
+    "isSample": false,
+    "createdAt": "2026-12-22T19:19:20.641Z",
+    "updatedAt": "2026-12-22T19:19:20.641Z",
+    "__v": 0
+  }
+]

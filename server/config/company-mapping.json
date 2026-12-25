@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "note": "Explicit company-id mapping applied by migration 001. Company IDs never change; only display names do. Edit and re-run to correct the mapping (idempotent).",
+  "mappings": [
+    { "label": "M2W Realty", "companyId": "company-m2w", "newName": "M2W Realty" },
+    { "label": "PR Sparkz", "companyId": "company-pr-sparkz-oqdf", "newName": "PR Sparkz" },
+    { "label": "Oops! We Did It", "companyId": "company-oops-we-did-it-2f99dd6d", "newName": "Oops! We Did It" },
+    { "label": "Almost Done", "companyId": "company-almost-done-e8e2cb98", "newName": "Almost Done" }
+  ]
+}

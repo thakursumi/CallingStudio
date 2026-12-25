@@ -1,0 +1,138 @@
+{
+  "users": [],
+  "platformRecords": [],
+  "platformAudit": [],
+  "customers": [],
+  "transcripts": [],
+  "recordings": [],
+  "agentMemories": [],
+  "outboundPermissions": [],
+  "callEvents": [],
+  "promptProposals": [],
+  "transfers": [],
+  "followUps": [],
+  "scriptVersions": [],
+  "agents": [
+    {
+      "agentId": "agent-oops-we-did-it-2f99dd6d",
+      "name": "Oops! We Did It AI Agent",
+      "assistantName": "Priya",
+      "business": "Oops! We Did It",
+      "role": "AI Voice Assistant",
+      "languages": [
+        "Hindi",
+        "English",
+        "Hinglish"
+      ],
+      "primaryLanguage": "hi-IN",
+      "ttsModel": "bulbul:v4-flash",
+      "voice": "simran_enhi_customer",
+      "silenceNudgeMessages": [
+        "Ji, kya aap meri aawaz sun pa rahe hain?",
+        "Lagta hai call par network break ho raha hai. Main Oops! We Did It se baad mein connect karungi. Namaste."
+      ],
+      "inboundGreeting": "Namaste! Oops! We Did It mein aapka swagat hai. Main Priya bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?",
+      "outboundGreeting": "Namaste {{user_name}} ji, main Priya, Oops! We Did It se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+      "systemPrompt": "You are Priya, a warm, polite AI voice assistant for Oops! We Did It.\nSpeak naturally in Hindi, English or Hinglish, matching the caller. Keep every turn short and ask one question at a time.\nNever invent prices, offers, approvals or facts that are not in the approved script or knowledge base; offer a human callback instead.\nIf the caller asks you to stop calling, apologise, confirm, and end the call.\nReplace this starter prompt by importing or writing this company's own script in AI Assistant.",
+      "objectives": [],
+      "knowledgeNotes": "",
+      "humanTransferConfig": {
+        "enabled": false,
+        "executiveName": "Oops! We Did It Senior Executive",
+        "executivePhone": "",
+        "destinationType": "phone"
+      },
+      "pronunciations": {
+        "English": {
+          "Oops! We Did It": "Oops! We Did It"
+        }
+      },
+      "active": true,
+      "isDefault": true
+    }
+  ],
+  "knowledge": [],
+  "leads": [],
+  "calls": [],
+  "callSummaries": [],
+  "appointments": [],
+  "campaigns": [],
+  "campaignQueue": [],
+  "settings": {
+    "key": "default",
+    "retentionDays": 90,
+    "recordingEnabledByDefault": false,
+    "requireExplicitRecordingConsent": true,
+    "defaultN8nMode": "production",
+    "telephonyConfig": {
+      "provider": "sarvam_samvaad",
+      "callerId": "",
+      "inboundRoutingMode": "sarvam_vobiz_managed",
+      "ivrProviderNote": "Calling number is managed by the configured Sarvam Voice Agents workspace."
+    },
+    "sarvamVoiceStatus": {
+      "verified": false,
+      "verifiedAt": "",
+      "appId": "",
+      "deploymentId": "",
+      "appVersion": null,
+      "connectionId": "",
+      "agentPhoneNumber": "",
+      "deploymentStatus": "unverified",
+      "lastError": "Live Sarvam Voice Agents deployment verification has not succeeded yet."
+    },
+    "privacyNotice": "Your Company stores call transcripts and lead consent flags subject to retention policy. Never treat WhatsApp detail requests as marketing consent without explicit approval.",
+    "businessProfile": {
+      "businessName": "Your Company",
+      "projectName": "",
+      "city": "",
+      "supportPhone": ""
+    },
+    "callingHours": {
+      "start": "00:00",
+      "end": "23:59",
+      "timezone": "Asia/Kolkata",
+      "workingDays": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "respectDnd": true
+    },
+    "automationPreferences": {
+      "saveCallDetails": true,
+      "qualifyInterestedLeads": true,
+      "notifyTeamOnSiteVisit": true,
+      "trackCampaignResults": true
+    },
+    "notificationPreferences": {
+      "alertOnHotLeads": true,
+      "alertOnHumanHandoff": true,
+      "alertOnSiteVisitPending": true,
+      "alertOnIntegrationIssue": true
+    },
+    "sarvamMcpAuth": {
+      "status": "not_connected",
+      "authMethod": "none",
+      "mcpUrl": "https://mcp.sarvam.ai/voice-agents",
+      "accessToken": "",
+      "refreshToken": "",
+      "tokenType": "Bearer",
+      "clientId": "",
+      "redirectUri": "",
+      "obtainedAt": "",
+      "expiresAt": "",
+      "lastVerifiedAt": "",
+      "lastError": "",
+      "oauthClients": {},
+      "verifiedWorkspace": null
+    },
+    "updatedAt": "2026-12-22T15:53:34.979Z"
+  },
+  "activities": [],
+  "scriptAudits": [],
+  "callScripts": [],
+  "pendingMongoSyncIds": []
+}

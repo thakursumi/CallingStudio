@@ -1,0 +1,40 @@
+{
+  "name": "Oops We Did It Priya - Inbound",
+  "deployment_id": "Oops-We-Did-642277f3-721c",
+  "status": "active",
+  "description": null,
+  "app_id": "Oops-We-Did-42f53e52-3eee",
+  "app_version": 3,
+  "connection_configs": [
+    {
+      "connection_id": "b0c40a99-b3-fdc72cd1-b4df",
+      "phone_numbers": [
+        "+917965864612"
+      ]
+    }
+  ],
+  "channel_direction": "inbound_outbound",
+  "inbound_config": {
+    "start_time": "00:00:00",
+    "end_time": "23:59:00",
+    "allowed_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "timezone": "Asia/Kolkata"
+  },
+  "webhook_config": {
+    "url": null,
+    "webhook_id": "Oops-We-Did-82f63871-ae3f",
+    "metadata": null
+  },
+  "created_by": "shreyash55661@gmail.com",
+  "created_at": "2026-12-22T17:07:32.518927Z",
+  "updated_by": "api-key:sk_samvaad_hb7lf4oj",
+  "updated_at": "2026-12-24T08:39:12.505956Z"
+}

@@ -1,0 +1,146 @@
+ M .env.example
+ M .gitignore
+ M DEPLOYMENT_RAILWAY_VERCEL.md
+ M README.md
+ M client/src/App.jsx
+ M client/src/components/AuthGate.jsx
+ M client/src/components/CompanySwitcher.jsx
+ D client/src/components/agents/AgentStatusHeader.jsx
+ D client/src/components/agents/BasicSetupTab.jsx
+ M client/src/components/agents/CallingScriptTab.jsx
+ D client/src/components/agents/HumanTransferHistoryPanel.jsx
+ M client/src/components/agents/PublishChangesModal.jsx
+ D client/src/components/agents/SalesScriptTab.jsx
+ D client/src/components/agents/SarvamKnowledgeSyncCard.jsx
+ D client/src/components/agents/SimpleConversationModal.jsx
+ M client/src/components/agents/TestAssistantModal.jsx
+ D client/src/components/agents/TestPublishTab.jsx
+ M client/src/components/agents/VersionHistoryTab.jsx
+ M client/src/components/dashboard/RecentCallsTable.jsx
+ M client/src/lib/activeCall.js
+ M client/src/lib/api.js
+ M client/src/lib/friendlyErrors.js
+ M client/src/pages/AgentsPage.jsx
+ M client/src/pages/CampaignsPage.jsx
+ M client/src/pages/MyCompaniesPage.jsx
+ M client/src/pages/OverviewPage.jsx
+ M client/src/pages/WorkspaceAdminPage.jsx
+ M client/src/pages/calls/CallDetailsPage.jsx
+ M client/src/pages/calls/CallHistoryDrawer.jsx
+ M client/src/pages/calls/CallHistoryPage.jsx
+ M client/src/pages/calls/CallRecordingsPage.jsx
+ M client/src/pages/calls/OutboundCallsPage.jsx
+ M client/src/pages/calls/RecordingsTabView.jsx
+ M client/src/pages/crm/AppointmentsPage.jsx
+ M client/src/pages/crm/FollowupsPage.jsx
+ M client/src/pages/crm/LeadsPage.jsx
+ M client/src/pages/operations/AnalyticsPage.jsx
+ M package-lock.json
+ M railway.toml
+ M server/config/company-mapping.json
+ M server/config/company-profiles.json
+ M server/package.json
+ M server/src/app.js
+ M server/src/config/env.js
+ M server/src/db/companies.js
+ M server/src/db/migrateLocalToMongo.js
+ M server/src/db/migrations/001_rebrand_companies.js
+ M server/src/db/migrations/002_business_transformation.js
+ M server/src/db/migrations/005_repair_agent_configuration.js
+ M server/src/db/models.js
+ M server/src/db/store.js
+ M server/src/index.js
+ M server/src/middleware/auth.js
+ M server/src/routes/agents.js
+ M server/src/routes/appointments.js
+ M server/src/routes/auth.js
+ M server/src/routes/calls.js
+ M server/src/routes/campaigns.js
+ M server/src/routes/companies.js
+ M server/src/routes/integrations.js
+ M server/src/routes/masterAdmin.js
+ M server/src/routes/masterCompanies.js
+ M server/src/routes/masterOperations.js
+ M server/src/routes/samvaad.js
+ M server/src/services/callSummary.js
+ M server/src/services/companyAgentDraft.js
+ M server/src/services/companyAgentIdentity.js
+ M server/src/services/n8n.js
+ M server/src/services/platformOverview.js
+ M server/src/services/publishedCompanyScript.js
+ M server/src/services/queue.js
+ M server/src/services/samvaad.js
+ M server/src/services/sarvam.js
+ M server/src/services/sarvamMcp.js
+ M server/src/services/sarvamMcpOAuth.js
+ M server/src/services/scriptEngine.js
+ M server/src/services/scriptLifecycle.js
+ M server/src/services/sharedLineLease.js
+ M server/src/services/telephony.js
+ M server/src/validation/schemas.js
+ M server/test/agentConfigurationSafety.test.js
+ M server/test/agentRepairMigration.test.js
+ M server/test/businessTransformation.test.js
+ M server/test/companies.test.js
+ M server/test/mongoPersistence.test.js
+ M server/test/multiCompany.test.js
+ M server/test/outboundPage.test.js
+ M server/test/platform.test.js
+ M server/test/productionGoLive.test.js
+ M server/test/samvaad.test.js
+ M server/test/scriptLifecycle.test.js
+?? ALL_COMPANIES_VERIFICATION_MATRIX.md
+?? API_PERFORMANCE_COMPARISON.md
+?? BACKUP_AND_RESTORE_GUIDE.md
+?? CLIENT_HANDOVER_CHECKLIST.md
+?? CLIENT_INSTALLATION_GUIDE.md
+?? COMPANY_VERIFICATION_MATRIX.md
+?? COMPLETE_FUNCTIONAL_TEST_MATRIX.md
+?? COMPLETE_ISSUE_REGISTER.md
+?? DATABASE_INTEGRITY_REPORT.md
+?? DEPLOYMENT_READINESS_REPORT.md
+?? DUPLICATE_CUSTOMER_REVIEW.md
+?? FINAL_ISSUE_REGISTER.md
+?? FINAL_SYSTEM_AUDIT_REPORT.md
+?? GO_LIVE_ACCEPTANCE_CHECKLIST.md
+?? LEGACY_COMPANY_REPAIR_REPORT.md
+?? LEGACY_COMPANY_ROOT_CAUSE_REPORT.md
+?? MASTER_SYSTEM_AUDIT_REPORT.md
+?? MONGODB_SETUP_GUIDE.md
+?? ORPHANED_COLLECTION_REVIEW.md
+?? PERFORMANCE_AUDIT_REPORT.md
+?? PHASE_16_CRITICAL_REPAIR_REPORT.md
+?? PHASE_17_RELIABILITY_REPAIR_REPORT.md
+?? PHASE_18_DATA_INTEGRITY_REPORT.md
+?? PHASE_19_WHITE_LABEL_READINESS_REPORT.md
+?? PRIORITIZED_REPAIR_ROADMAP.md
+?? PRODUCTION_DEPLOYMENT_GUIDE.md
+?? PRODUCTION_ENVIRONMENT_CHECKLIST.md
+?? REMAINING_ISSUES_REGISTER.md
+?? ROLLBACK_AND_RECOVERY_GUIDE.md
+?? SARVAM_SETUP_GUIDE.md
+?? SECURITY_AUDIT_REPORT.md
+?? SECURITY_CONFIGURATION_GUIDE.md
+?? SYSTEM_AUDIT_REPORT.md
+?? TEST_COVERAGE_GAPS.md
+?? TROUBLESHOOTING_GUIDE.md
+?? WHITE_LABEL_CONFIGURATION_GUIDE.md
+?? WHITE_LABEL_INSTALLATION_CERTIFICATION.md
+?? client/src/components/admin/
+?? server/src/db/migrations/007_repair_legacy_company_configurations.js
+?? server/src/routes/branding.js
+?? server/src/routes/inboundRouting.js
+?? server/src/scripts/
+?? server/src/services/branding.js
+?? server/src/services/inboundRouting.js
+?? server/src/services/leadMerge.js
+?? server/src/services/nativeWorkflows.js
+?? server/src/services/providerAppMigration.js
+?? server/src/services/sessionCleanup.js
+?? server/src/utils/sarvamErrors.js
+?? server/test/auditRepairRegressions.test.js
+?? server/test/inboundRouting.test.js
+?? server/test/legacyCompanyRepair.test.js
+?? server/test/phase17Reliability.test.js
+?? server/test/phase18DataIntegrity.test.js
+?? server/test/phase19WhiteLabel.test.js

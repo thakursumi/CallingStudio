@@ -1,0 +1,56 @@
+[
+  {
+    "_id": "6b2a9cfb38bdfbc85d34599d",
+    "agentId": "agent-almost-done-e8e2cb98",
+    "name": "Almost Done AI Agent",
+    "business": "Almost Done",
+    "assistantName": "Vidhi",
+    "role": "AI voice assistant for Almost Done",
+    "languages": [
+      "Hindi",
+      "English",
+      "Hinglish"
+    ],
+    "primaryLanguage": "hi-IN",
+    "ttsModel": "bulbul:v4-flash",
+    "voice": "simran_enhi_customer",
+    "sarvamVoiceInternalId": "01a0cf17-12bd-7de3-9df0-f607db604d52",
+    "voicePace": 1.03,
+    "voicePitch": 0,
+    "voiceLoudness": 1,
+    "interruptionEnabled": true,
+    "interruptionSensitivity": "medium",
+    "silenceDetectionMs": 850,
+    "minSpeechDurationMs": 180,
+    "silenceNudgeMessages": [
+      "Ji, kya aap meri aawaz sun pa rahe hain?",
+      "Lagta hai call par network break ho raha hai. Main Almost Done se baad mein connect karungi. Namaste."
+    ],
+    "inboundGreeting": "Namaste! Almost Done mein aapka swagat hai. Main Vidhi bol rahi hoon, bataiye main aapki kaise madad kar sakti hoon?",
+    "outboundGreeting": "Namaste {{user_name}} ji, main Vidhi, Almost Done se baat kar rahi hoon. Kya abhi do minute baat kar sakte hain?",
+    "systemPrompt": "You are Vidhi, a warm, polite AI voice assistant for Almost Done.\nSpeak naturally in Hindi, English or Hinglish, matching the caller. Keep every turn short and ask one question at a time.\nNever invent prices, offers, approvals or facts that are not in the approved script or knowledge base; offer a human callback instead.\nIf the caller asks you to stop calling, apologise, confirm, and end the call.\nReplace this starter prompt by importing or writing this company's own script in AI Assistant.\n\n### KNOWLEDGE UPDATES\nCompany Name: Almost Done",
+    "objectives": [],
+    "knowledgeNotes": "Company Name: Almost Done",
+    "maxDurationSeconds": 420,
+    "silenceTimeoutSeconds": 12,
+    "maxSilencePrompts": 2,
+    "transferFallbackBehavior": "schedule_callback",
+    "fallbackPhone": "",
+    "humanTransferConfig": {
+      "enabled": false,
+      "executiveName": "Almost Done Senior Executive",
+      "executivePhone": "",
+      "destinationType": "phone"
+    },
+    "pronunciations": {
+      "English": {
+        "Almost Done": "Almost Done"
+      }
+    },
+    "active": true,
+    "isDefault": true,
+    "__v": 0,
+    "createdAt": "2026-12-22T15:53:31.718Z",
+    "updatedAt": "2026-12-24T06:11:16.726Z"
+  }
+]

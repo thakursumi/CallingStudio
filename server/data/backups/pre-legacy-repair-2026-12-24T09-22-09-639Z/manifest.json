@@ -1,0 +1,140 @@
+{
+  "capturedAt": "2026-12-24T09:22:09.981Z",
+  "collections": {
+    "platformsettings": 1,
+    "platformrecords": 51,
+    "agents": 3,
+    "agentscriptversions": 13,
+    "callscripts": 2,
+    "knowledgeitems": 34,
+    "company-pr-sparkz-oqdf__platformsettings": 1,
+    "company-pr-sparkz-oqdf__agents": 1,
+    "company-pr-sparkz-oqdf__agentscriptversions": 6,
+    "company-pr-sparkz-oqdf__callscripts": 1,
+    "company-oops-we-did-it-2f99dd6d__agents": 1,
+    "company-oops-we-did-it-2f99dd6d__agentscriptversions": 2,
+    "company-oops-we-did-it-2f99dd6d__callscripts": 1,
+    "company-almost-done-e8e2cb98__agents": 1,
+    "company-almost-done-e8e2cb98__agentscriptversions": 2,
+    "company-almost-done-e8e2cb98__callscripts": 1
+  },
+  "counts": {
+    "company-m2w": {
+      "calls": 160,
+      "leads": 504,
+      "customers": 20,
+      "appointments": 9,
+      "transcripts": 136,
+      "recordings": 137
+    },
+    "company-pr-sparkz-oqdf": {
+      "calls": 10,
+      "leads": 2,
+      "customers": 2,
+      "appointments": 0,
+      "transcripts": 10,
+      "recordings": 10
+    },
+    "company-oops-we-did-it-2f99dd6d": {
+      "calls": 22,
+      "leads": 1,
+      "customers": 1,
+      "appointments": 0,
+      "transcripts": 12,
+      "recordings": 12
+    },
+    "company-almost-done-e8e2cb98": {
+      "calls": 7,
+      "leads": 1,
+      "customers": 1,
+      "appointments": 0,
+      "transcripts": 2,
+      "recordings": 2
+    }
+  },
+  "publishedRefs": {
+    "company-m2w": {
+      "agentId": "agent-bambora-sales",
+      "versionId": "ver-8332ef62",
+      "versionNumber": 47,
+      "sarvamAppId": "M2w-real-es-1ca006c2-df81",
+      "sarvamAppVersion": 46,
+      "contentChecksum": "efa4b837cdcd2818",
+      "lifecycleStatus": "live",
+      "lastPublishStatus": "live_verified"
+    },
+    "company-pr-sparkz-oqdf": {
+      "agentId": "agent-pr-sparkz-oqdf",
+      "versionId": "ver-825917d0",
+      "versionNumber": 7,
+      "sarvamAppId": "M2w-real-es-1ca006c2-df81",
+      "sarvamAppVersion": 59,
+      "contentChecksum": "4f64638a5ea85e4c",
+      "lifecycleStatus": "live",
+      "lastPublishStatus": "live_verified"
+    },
+    "company-oops-we-did-it-2f99dd6d": {
+      "agentId": "agent-oops-we-did-it-2f99dd6d",
+      "versionId": "ver-a7400d25",
+      "versionNumber": 3,
+      "sarvamAppId": "Oops-We-Did-42f53e52-3eee",
+      "sarvamAppVersion": 3,
+      "contentChecksum": "3684728c5714b392",
+      "lifecycleStatus": "live",
+      "lastPublishStatus": "live_verified"
+    },
+    "company-almost-done-e8e2cb98": {
+      "agentId": "agent-almost-done-e8e2cb98",
+      "versionId": "ver-7a97aff3",
+      "versionNumber": 3,
+      "sarvamAppId": "Oops-We-Did-42f53e52-3eee",
+      "sarvamAppVersion": 4,
+      "contentChecksum": "f27830f5babed08c",
+      "lifecycleStatus": "live",
+      "lastPublishStatus": "outbound_verified"
+    }
+  },
+  "remote": {
+    "deployment": {
+      "deployment_id": "Oops-We-Did-642277f3-721c",
+      "app_id": "Oops-We-Did-42f53e52-3eee",
+      "app_version": 3,
+      "status": "active",
+      "channel_direction": "inbound_outbound",
+      "updated_at": "2026-12-24T08:39:12.505956Z",
+      "updated_by": "api-key:sk_samvaad_hb7lf4oj",
+      "webhook_config": {
+        "url": null,
+        "webhook_id": "Oops-We-Did-82f63871-ae3f",
+        "metadata": null
+      }
+    },
+    "draftInspection": {
+      "draftOk": false,
+      "draftErr": "agents(operation='get') params are invalid: include.2: String should match pattern '^(config|prompt|prompt_text|variables|intro|languages|voice|call_handling|versions|tools|code|tts|tool_specs)(\\.[A-Za-z0-9_]+)*$'",
+      "draftSnapshotOk": true,
+      "draftVersionNumber": null,
+      "draftTopKeys": [
+        "ok",
+        "error"
+      ],
+      "draftPromptLen": 2421,
+      "draftPromptSha": "397a755d006fed0c",
+      "draftPromptHead": "You are Vidhi, a warm, polite AI voice assistant for Almost Done.\nSpeak naturally in Hindi, English or Hinglish, matching the caller. Keep every turn short and ask one question at a time.\nNever invent prices, offers, app",
+      "v6Ok": false,
+      "v6PromptLen": 0,
+      "v6PromptSha": "",
+      "v5Ok": false,
+      "v5PromptLen": 0,
+      "v5PromptSha": "",
+      "draftEqualsV6Prompt": false,
+      "draftEqualsV5Prompt": false,
+      "draftMentionsOops": false,
+      "draftMentionsAlmostDone": true,
+      "draftMentionsM2W": false,
+      "draftMentionsPrSparkz": false,
+      "draftRawPreview": "{\"ok\":false,\"error\":{\"code\":\"bad_request\",\"detail\":\"agents(operation='get') params are invalid: include.2: String should match pattern '^(config|prompt|prompt_text|variables|intro|languages|voice|call_handling|versions|tools|code|tts|tool_specs)(\\\\.[A-Za-z0-9_]+)*$'\",\"retryable\":false,\"schema\":{\"additionalProperties\":false,\"description\":\"``agents(operation=\\\"get\\\")`` — one agent, plus the parts asked for.\\n\\n``include`` is why this is one operation instead of five: reading an\\nagent's config, its committed versions, its tools and its pronunciations\\nused to be separate calls.\",\"properties\":{\"app_version\":{\"anyOf\":[{\"exclusiveMinimum\":0,\"type\":\"integer\"},{\"type\":\"null\"}],\"default\":null,\"description\":\"Read one pinned version instead of the draft, e.g. 14. List the versions with include=['versions']; the draft carries a number too, and pinning it reads the same record the bare call does. Writes are unaffected: they always target the draft.\",\"title\":\"App Version\"},\"include\":{\"description\":\"Which parts of the agent to return, as a list or one value. 'prompt' is the prompt summary (the default: sizes, prompt_sha and section headings); 'prompt_text' the prompt text of each state and the s",
+      "v6RawPreview": "{\"ok\":false,\"error\":{\"code\":\"bad_request\",\"detail\":\"agents(operation='get') params are invalid: include.2: String should match pattern '^(config|prompt|prompt_text|variables|intro|languages|voice|call_handling|versions|tools|code|tts|tool_specs)(\\\\.[A-Za-z0-9_]+)*$'\",\"retryable\":false,\"schema\":{\"additionalProperties\":false,\"description\":\"``agents(operation=\\\"get\\\")`` — one agent, plus the parts asked for.\\n\\n``include`` is why this is one operation instead of five: reading an\\nagent's config, its committed versions, its tools and its pronunciations\\nused to be separate calls.\",\"properties\":{\"a"
+    }
+  }
+}

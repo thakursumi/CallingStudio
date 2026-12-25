@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Central design tokens. Existing teal utilities remain as a compatibility alias
+   for the product's violet primary color while the app moves to semantic classes. */
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --color-teal-50: #f5f3ff;
+  --color-teal-100: #ede9fe;
+  --color-teal-200: #ddd6fe;
+  --color-teal-300: #c4b5fd;
+  --color-teal-400: #a78bfa;
+  --color-teal-500: #8173f2;
+  --color-teal-600: #6254e8;
+  --color-teal-700: #5145cd;
+  --color-teal-800: #4338a8;
+  --color-teal-900: #37308a;
+  --color-teal-950: #241d5f;
+  --color-slate-50: #f7f8fc;
+  --color-slate-100: #f2f4f7;
+  --color-slate-200: #e5e7eb;
+  --color-slate-400: #98a2b3;
+  --color-slate-500: #667085;
+  --color-slate-900: #111827;
+  --color-slate-950: #0b1020;
+}
+
+:root {
+  color-scheme: light;
+  --app-primary: #6254e8;
+  --app-primary-hover: #5145cd;
+  --app-background: #f7f8fc;
+  --app-surface: #ffffff;
+  --app-text: #111827;
+  --app-muted: #667085;
+  --app-border: #e5e7eb;
+  --chart-grid: #e5e7eb;
+  --chart-text: #667085;
+  font-family: var(--font-sans);
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+.dark {
+  color-scheme: dark;
+  --app-primary: #8b80ff;
+  --app-primary-hover: #a69eff;
+  --app-background: #0b1020;
+  --app-surface: #151c2e;
+  --app-text: #f8fafc;
+  --app-muted: #94a3b8;
+  --app-border: #293246;
+  --chart-grid: #293246;
+  --chart-text: #94a3b8;
+}
+
+@layer base {
+  html { min-width: 320px; background: var(--app-background); }
+  body {
+    min-width: 320px;
+    margin: 0;
+    background: var(--app-background);
+    color: var(--app-text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  button, input, select, textarea { font: inherit; }
+  button, a, input, select, textarea, [tabindex]:not([tabindex='-1']) { -webkit-tap-highlight-color: transparent; }
+  :focus-visible { outline: 2px solid var(--app-primary); outline-offset: 2px; }
+  ::selection { background: #ddd6fe; color: #211b55; }
+  h1, h2, h3, .font-display { font-family: var(--font-display); }
+}
+
+@layer components {
+  .app-surface {
+    background: var(--app-surface);
+    border-color: var(--app-border);
+  }
+  .app-text-muted { color: var(--app-muted); }
+  .app-border { border-color: var(--app-border); }
+  .app-page-enter { animation: page-enter 180ms ease-out both; }
+  .app-popover-enter { animation: popover-enter 140ms ease-out both; }
+  .app-dialog-enter { animation: dialog-enter 160ms ease-out both; }
+  .app-nav-item { transition: color 140ms ease, background-color 140ms ease, transform 140ms ease; }
+  .app-nav-item:hover { transform: translateX(1px); }
+  .app-skeleton {
+    background: linear-gradient(90deg, #eef0f6 20%, #f8f9fc 40%, #eef0f6 60%);
+    background-size: 220% 100%;
+    animation: skeleton-shift 1.2s ease-in-out infinite;
+  }
+  .dark .app-skeleton {
+    background: linear-gradient(90deg, #192236 20%, #222c42 40%, #192236 60%);
+    background-size: 220% 100%;
+  }
+}
+
+@keyframes page-enter {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes popover-enter {
+  from { opacity: 0; transform: translateY(-4px) scale(.99); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes dialog-enter {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes skeleton-shift { to { background-position: -220% 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "ok": false,
+  "httpStatus": 200,
+  "sessionId": "",
+  "authStatus": "mcp_tool_error",
+  "errorCode": "bad_request",
+  "requiresSarvamSso": false,
+  "error": "agents(operation='get') params are invalid: include.2: String should match pattern '^(config|prompt|prompt_text|variables|intro|languages|voice|call_handling|versions|tools|code|tts|tool_specs)(\\.[A-Za-z0-9_]+)*$'",
+  "result": {
+    "ok": false,
+    "error": {
+      "code": "bad_request",
+      "detail": "agents(operation='get') params are invalid: include.2: String should match pattern '^(config|prompt|prompt_text|variables|intro|languages|voice|call_handling|versions|tools|code|tts|tool_specs)(\\.[A-Za-z0-9_]+)*$'",
+      "retryable": false,
+      "schema": {
+        "additionalProperties": false,
+        "description": "``agents(operation=\"get\")`` — one agent, plus the parts asked for.\n\n``include`` is why this is one operation instead of five: reading an\nagent's config, its committed versions, its tools and its pronunciations\nused to be separate calls.",
+        "properties": {
+          "app_version": {
+            "anyOf": [
+              {
+                "exclusiveMinimum": 0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Read one pinned version instead of the draft, e.g. 14. List the versions with include=['versions']; the draft carries a number too, and pinning it reads the same record the bare call does. Writes are unaffected: they always target the draft.",
+            "title": "App Version"
+          },
+          "include": {
+            "description": "Which parts of the agent to return, as a list or one value. 'prompt' is the prompt summary (the default: sizes, prompt_sha and section headings); 'prompt_text' the prompt text of each state and the shared prompt; 'variables' the agent variables; 'intro' the English intro; 'languages' the initial and supported languages; 'voice' the voice and speech settings; 'call_handling' call transfer, call limits, voicemail and silence nudges; 'versions' the committed version list; 'tools' the tools the agent may call; 'tts' the pronunciation overrides; 'tool_specs' each tool's parameter schema; 'config' the draft's whole settings, which are large. A section may be narrowed to a dotted path, e.g. 'prompt_text.states.start' returns only that state. Ask for only the sections you need.",
+            "items": {
+              "pattern": "^(config|prompt|prompt_text|variables|intro|languages|voice|call_handling|versions|tools|code|tts|tool_specs)(\\.[A-Za-z0-9_]+)*$",
+              "type": "string"
+            },
+            "title": "Include",
+            "type": "array"
+          }
+        },
+        "title": "GetAgent",
+        "type": "object"
+      },
+      "read": "sarvam://playbooks/agents"
+    }
+  },
+  "rawText": "{\"ok\":false,\"error\":{\"code\":\"bad_request\",\"detail\":\"agents(operation='get') params are invalid: include.2: String should match pattern '^(config|prompt|prompt_text|variables|intro|languages|voice|call_handling|versions|tools|code|tts|tool_specs)(\\\\.[A-Za-z0-9_]+)*$'\",\"retryable\":false,\"schema\":{\"additionalProperties\":false,\"description\":\"``agents(operation=\\\"get\\\")`` — one agent, plus the parts asked for.\\n\\n``include`` is why this is one operation instead of five: reading an\\nagent's config, its committed versions, its tools and its pronunciations\\nused to be separate calls.\",\"properties\":{\"app_version\":{\"anyOf\":[{\"exclusiveMinimum\":0,\"type\":\"integer\"},{\"type\":\"null\"}],\"default\":null,\"description\":\"Read one pinned version instead of the draft, e.g. 14. List the versions with include=['versions']; the draft carries a number too, and pinning it reads the same record the bare call does. Writes are unaffected: they always target the draft.\",\"title\":\"App Version\"},\"include\":{\"description\":\"Which parts of the agent to return, as a list or one value. 'prompt' is the prompt summary (the default: sizes, prompt_sha and section headings); 'prompt_text' the prompt text of each state and the shared prompt; 'variables' the agent variables; 'intro' the English intro; 'languages' the initial and supported languages; 'voice' the voice and speech settings; 'call_handling' call transfer, call limits, voicemail and silence nudges; 'versions' the committed version list; 'tools' the tools the agent may call; 'tts' the pronunciation overrides; 'tool_specs' each tool's parameter schema; 'config' the draft's whole settings, which are large. A section may be narrowed to a dotted path, e.g. 'prompt_text.states.start' returns only that state. Ask for only the sections you need.\",\"items\":{\"pattern\":\"^(config|prompt|prompt_text|variables|intro|languages|voice|call_handling|versions|tools|code|tts|tool_specs)(\\\\.[A-Za-z0-9_]+)*$\",\"type\":\"string\"},\"title\":\"Include\",\"type\":\"array\"}},\"title\":\"GetAgent\",\"type\":\"object\"},\"read\":\"sarvam://playbooks/agents\"}}"
+}

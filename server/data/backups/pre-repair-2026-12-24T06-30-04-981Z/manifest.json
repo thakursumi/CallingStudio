@@ -1,0 +1,31 @@
+{
+  "createdAt": "2026-12-24T06:30:04.984Z",
+  "dbName": "m2w_calling_studio",
+  "collections": {
+    "callrecords": 159,
+    "transcripts": 136,
+    "recordings": 137,
+    "callsummaries": 167,
+    "followups": 0,
+    "appointments": 9,
+    "callevents": 3673,
+    "customers": 20,
+    "leads": 504,
+    "company-pr-sparkz-oqdf__callrecords": 10,
+    "company-pr-sparkz-oqdf__callsummaries": 9,
+    "company-pr-sparkz-oqdf__transcripts": 10,
+    "company-pr-sparkz-oqdf__recordings": 10,
+    "company-oops-we-did-it-2f99dd6d__callrecords": 6,
+    "company-oops-we-did-it-2f99dd6d__customers": 1,
+    "company-oops-we-did-it-2f99dd6d__leads": 1,
+    "company-oops-we-did-it-2f99dd6d__transcripts": 1,
+    "company-oops-we-did-it-2f99dd6d__recordings": 1,
+    "company-oops-we-did-it-2f99dd6d__callsummaries": 1,
+    "company-oops-we-did-it-2f99dd6d__callevents": 13,
+    "company-almost-done-e8e2cb98__callrecords": 3,
+    "company-almost-done-e8e2cb98__callevents": 7,
+    "platformsettings": 1,
+    "platformrecords": 34,
+    "users": 2
+  }
+}
